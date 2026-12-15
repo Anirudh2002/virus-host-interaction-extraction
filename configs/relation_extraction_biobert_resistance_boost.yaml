@@ -1,0 +1,82 @@
+# Experiment: does pushing the resistance loss weight further than plain
+# inverse-frequency help, on top of what's already active by default?
+#
+# Two mitigations were already tried and both left resistance F1 at 0.0:
+#   - inverse-frequency class weighting alone (default, always on -- see
+#     8_1_biobert_relation_extraction.py section 24.1)
+#   - 5x oversampling of resistance training rows ON TOP of that weighting
+#     (see runs/20260817T161804Z) -- made macro-F1 worse, not better
+#
+# This config tries a third, distinct lever: multiplying the resistance
+# loss weight by an extra factor without touching batch composition
+# (oversampling duplicates rows; this only changes the gradient magnitude
+# per resistance example). Otherwise identical to
+# relation_extraction_biobert.yaml for a clean comparison.
+#
+# Usage: python3 8_1_biobert_relation_extraction.py configs/relation_extraction_biobert_resistance_boost.yaml
+#
+# RESULT (runs/20260819T114020Z, extra_resistance_weight_multiplier=4.0,
+# effective resistance loss weight ~67x): made it WORSE, not better.
+# Accuracy/macro-F1 both rose slightly (0.709/0.465 vs baseline
+# 0.683/0.448) but purely from infection/unknown improving -- resistance
+# recall/precision/F1 stayed at 0.0, and the model now predicts
+# "resistance" ZERO times anywhere in the 344-row validation set (the
+# unweighted baseline at least predicted it 7 times, just never on a true
+# resistance row). Pushing the weight higher didn't help the model find a
+# decision boundary; it pushed the optimizer to abandon the class outright.
+# Combined with the already-failed 5x oversampling attempt
+# (runs/20260817T161804Z), this points at a genuine data-scarcity/
+# diversity ceiling, not a loss-function tuning problem: resistance was,
+# at the time of this run, only 58 weakly-labelled rows from 32 unique
+# PMIDs / ~35 unique sentences
+# and several of those
+# sentences are near-duplicates reused across different virus/host pairs
+# (e.g. the same "crmB protein" and "mice genetically resistant to
+# mousepox" sentences appear attached to a dozen+ different pairs). No
+# reweighting scheme can teach the model phrasing patterns it was never
+# exposed to. The real fix is more/more-diverse labelled resistance data,
+# not further loss-function tuning -- worth stating this plainly in the
+# dissertation rather than trying a fourth reweighting variant.
+#
+# STALE COUNT, read before quoting the 58 above. That figure is the
+# pre-fix weak-label count, correct on 2026-08-19 when this run was made.
+# The virus-phrase mask fix of 2026-08-20, plus the negation and
+# false-positive fixes, changed the upstream labels: the committed
+# classified_relation_results.csv now carries 35 RESISTANCE *rows* (not to
+# be confused with the "~35 unique sentences" above, which is a different
+# quantity on the older label set), and 35 is the figure the dissertation
+# reports throughout. This run was never repeated against the newer
+# labels, so everything above is left exactly as it was recorded rather
+# than retro-fitted to counts it was not computed on.
+
+seed: 42
+
+model:
+  name: dmis-lab/biobert-base-cased-v1.2
+  max_length: 256
+
+relations:
+  - infection
+  - resistance
+  - unknown
+
+context_window_sentences: 2
+
+training:
+  num_train_epochs: 5
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 4
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+  eval_strategy: epoch
+  save_strategy: epoch
+  metric_for_best_model: macro_f1
+  fp16: false
+
+split:
+  strategy: paper_level
+  test_size: 0.20
+
+class_balancing:
+  resistance_oversample_multiplier: 1
+  extra_resistance_weight_multiplier: 4.0

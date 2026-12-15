@@ -1,0 +1,58 @@
+# Config for prepare_gold_annotation.py.
+#
+# Three-class scheme (infection/resistance/unknown) as of 2026-08-17, per domain-expert
+# guidance -- collapsed from an interim six-class scheme.
+#
+# double_annotation_fraction and the adjudication procedure are resolved (2026-08-17,
+# domain expert): 1-10% double-annotation is normal at this dataset size (20% is too much),
+# and there is exactly one expert annotator -- there is no multi-annotator
+# adjudication workflow to design, double-annotation here is a self-consistency check.
+#
+# PLACEHOLDER VALUES: sampling.total_target and sampling.resistance_oversample_multiplier
+# are still provisional defaults, NOT approved annotation policy. See README.md "Open
+# decisions before real annotation" before treating any export built from this config as
+# the actual gold-set request.
+
+seed: 42
+
+relation_source:
+  input_path: outputs/tables/classified_relation_results.csv
+  label_column: relation_type
+  pmid_column: PMID
+  sentence_number_column: sentence_number
+  virus_column: virus
+  host_column: host
+  sentence_text_column: evidence_sentence
+  confidence_column: confidence
+  dedup_keys: [PMID, sentence_number, virus, host]
+  classes: [infection, resistance, unknown]
+  resistance_class: resistance
+
+ner_source:
+  input_path: outputs/tables/4_5_ner_entity_expert_review.csv
+  entity_type_column: predicted_entity_type
+  pmid_column: PMID
+  sentence_number_column: sentence_number
+  entity_text_column: predicted_entity
+  sentence_text_column: sentence
+  dedup_keys: [PMID, sentence_number, predicted_entity, predicted_entity_type]
+  classes: [virus, host]
+
+sampling:
+  total_target: 300                        # PLACEHOLDER -- gold-set size is an open decision
+  min_per_class: 5
+  resistance_oversample_multiplier: 3.0    # PLACEHOLDER -- open decision
+
+annotation:
+  double_annotation_fraction: 0.1          # RESOLVED 2026-08-17 (domain expert): 1-10% is normal
+                                            # at this dataset size; used as a self-consistency
+                                            # check since there is only one expert annotator.
+  retain_sentence_context_locally: true    # PLACEHOLDER -- open decision; true is the only
+                                            # currently-feasible option (no fetch_corpus.py yet)
+
+output:
+  relation_working_path: outputs/tables/gold_relation_annotation_working.csv
+  relation_provenance_path: outputs/tables/gold_relation_annotation_provenance.csv
+  ner_working_path: outputs/tables/gold_ner_annotation_working.csv
+  ner_provenance_path: outputs/tables/gold_ner_annotation_provenance.csv
+  run_log_dir: runs

@@ -1,0 +1,38 @@
+# Loaded directly by 8_1_biobert_relation_extraction.py at import time -- this
+# file IS the source of truth for these hyperparameters, not just a reference.
+# Edit here to change a run; nothing in the script overrides these values.
+
+seed: 42
+
+model:
+  name: dmis-lab/biobert-base-cased-v1.2  # fixed by the project brief
+  max_length: 256
+
+relations:
+  - infection
+  - resistance
+  - unknown
+
+context_window_sentences: 2  # WINDOW_SIZE in the script
+
+training:
+  num_train_epochs: 5
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 4
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+  eval_strategy: epoch
+  save_strategy: epoch
+  metric_for_best_model: macro_f1
+  fp16: false
+
+split:
+  strategy: paper_level  # split by PMID, not by row, to avoid leakage
+  test_size: 0.20
+
+class_balancing:
+  # Tried 5x oversampling of resistance training rows (see runs/20260817T161804Z) --
+  # it did not move resistance recall off zero and made overall accuracy/macro-F1
+  # worse than the plain stratified-split run (runs/20260817T152801Z) by pushing
+  # the model to overpredict infection. Reverted to 1 (no oversampling).
+  resistance_oversample_multiplier: 1

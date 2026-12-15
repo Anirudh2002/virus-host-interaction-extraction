@@ -1,0 +1,80 @@
+# OS junk
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Secrets
+.env
+
+# Source data containing PubMed abstract text -- never committed.
+# PMIDs, offsets, and labels only. See fetch_corpus.py (TODO) to rebuild.
+poxviruses_papers.xlsx
+data/raw/
+data/interim/
+data/processed/cleaned_virus_host_dataset.csv
+
+# Experiment logs and large model artefacts (fine-tuned checkpoints, ~50GB
+# total across the base BioBERT run and the PubMedBERT/SciBERT/resistance-boost
+# comparator runs -- all regenerable by rerunning 8_1_biobert_relation_extraction.py
+# per README's "Regenerating the model" section, never commit these)
+# Per-run artefacts: config/metrics/summary carry no abstract text and are cited by
+# Section 4.4.1, Section 4.5 and Appendix C, so they are committed. predictions.csv
+# has context/text columns and must never be committed (R14).
+runs/*/predictions.csv
+outputs/8_1_biobert_relation_model/
+outputs/8_1_relation_model_*/
+
+# Gold-annotation *working* exports contain sentence/entity text pulled from
+# abstracts -- never commit these. The matching *_provenance.csv files
+# (offsets + labels + metadata only, no text) are safe to commit and are NOT
+# ignored. See README.md "Gold-standard annotation preparation".
+outputs/tables/gold_relation_annotation_working.csv
+outputs/tables/gold_ner_annotation_working.csv
+
+
+outputs/tables/9_1_relation_expert_review.csv
+outputs/tables/gold_dev_split.csv
+outputs/tables/gold_test_split.csv
+outputs/tables/9_4_gold_dev_predictions.csv
+outputs/tables/9_4_gold_test_predictions.csv
+
+outputs/tables/4_10_sentence_level_ner_review.csv
+outputs/tables/4_5_ner_entity_expert_review.csv
+outputs/tables/4_5_sentence_level_ner_review.csv
+outputs/tables/8_1_expert_review.csv
+outputs/tables/8_1_expert_review_biobert_resistance_boost.csv
+outputs/tables/8_1_expert_review_pubmedbert.csv
+outputs/tables/8_1_expert_review_scibert.csv
+outputs/tables/8_1_relation_results.csv
+outputs/tables/8_1_relation_results_biobert_resistance_boost.csv
+outputs/tables/8_1_relation_results_pubmedbert.csv
+outputs/tables/8_1_relation_results_scibert.csv
+outputs/tables/9_1_ner_expert_review.csv
+outputs/tables/9_2_ner_error_analysis.csv
+outputs/tables/9_2_relation_error_analysis.csv
+outputs/tables/classified_relation_results.csv
+outputs/tables/classified_relation_results_baseline.csv
+outputs/tables/final_organism_detection_results.csv
+outputs/tables/organism_detection_results.csv
+outputs/tables/relation_evaluation_set.csv
+outputs/tables/relation_examples.csv
+outputs/tables/relation_expert_review.csv
+outputs/tables/relation_expert_review_sample.csv
+outputs/tables/relation_extraction_dataset.csv
+outputs/tables/resistance_interactions.csv
+outputs/tables/susceptibility_interactions.csv
+
+# Editor / tooling
+.vscode/
+
+
+# Local data and outputs are not part of this public repo
+data/processed/
+outputs/
+runs/
