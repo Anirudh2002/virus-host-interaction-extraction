@@ -1,0 +1,2482 @@
+PMID,sentence_number,virus,host,relation_type,confidence,is_multi_entity_sentence,matched_keywords
+61718,3,vaccinia virus,okapia johnstoni,unknown,0.0,True,
+61718,3,variola virus,okapia johnstoni,unknown,0.0,True,
+63379,1,vaccinia virus,mus musculus,infection,0.85,False,infect; infection; infection of
+80446,6,vaccinia virus,homo sapiens,infection,0.6,False,growth of; growth; sensitive
+93731,1,vaccinia virus,mus musculus,infection,0.7,False,replication
+94967,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+167685,2,yaba monkey tumor virus,homo sapiens,unknown,0.0,False,
+167685,7,vaccinia virus,homo sapiens,infection,0.3,False,growth
+173075,1,sheeppox virus,ovis aries,infection,0.55,False,culture; cultured
+179952,1,vaccinia virus,mus musculus,infection,0.85,False,infect; infection; virus infection; pathogenesis
+180189,2,vaccinia virus,mus musculus,infection,0.4,True,transmissible
+180189,2,vaccinia virus,oryctolagus cuniculus,infection,0.4,True,transmissible
+180189,2,vaccinia virus,sus scrofa,infection,0.4,True,transmissible
+180189,2,vaccinia virus,felis catus,infection,0.4,True,transmissible
+186210,3,monkeypox virus,macaca fascicularis,infection,0.85,False,infect; infected
+186210,4,monkeypox virus,homo sapiens,infection,0.85,False,infect; infection
+186210,6,vaccinia virus,homo sapiens,unknown,0.0,True,
+186210,6,monkeypox virus,homo sapiens,unknown,0.0,True,
+186210,6,variola virus,homo sapiens,unknown,0.0,True,
+189895,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+191209,1,vaccinia virus,papio cynocephalus,unknown,0.0,True,
+191209,1,monkeypox virus,papio cynocephalus,unknown,0.0,True,
+191209,1,variola virus,papio cynocephalus,unknown,0.0,True,
+192653,1,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection
+212503,4,vaccinia virus,mus musculus,unknown,0.0,False,
+225049,4,cowpox virus,rattus norvegicus,unknown,0.0,True,
+225049,4,variola virus,rattus norvegicus,unknown,0.0,True,
+225418,1,pseudocowpox virus,homo sapiens,infection,0.55,True,infect; infected; infection; lesion
+225418,1,pseudocowpox virus,bos taurus,infection,0.55,True,infect; infected; infection; lesion
+225418,1,pseudocowpox virus,ovis aries,infection,0.55,True,infect; infected; infection; lesion
+225418,1,orf virus,homo sapiens,infection,0.55,True,infect; infected; infection; lesion
+225418,1,orf virus,bos taurus,infection,0.55,True,infect; infected; infection; lesion
+225418,1,orf virus,ovis aries,infection,0.55,True,infect; infected; infection; lesion
+270525,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+270526,2,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected
+270526,4,myxoma virus,oryctolagus cuniculus,infection,0.5,False,cause
+282007,3,vaccinia virus,mus musculus,infection,0.55,False,inoculated; culture
+302316,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+316740,1,variola virus,homo sapiens,infection,0.0,True,inoculated
+316740,1,variola virus,pan troglodytes,infection,0.0,True,inoculated
+404993,1,vaccinia virus,macaca fascicularis,unknown,0.0,False,
+541670,4,monkeypox virus,homo sapiens,infection,0.3,False,outbreak
+686707,2,vaccinia virus,mus musculus,infection,0.7,False,replication
+701788,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+723792,1,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected
+811713,1,variola virus,homo sapiens,infection,0.0,True,epidemic
+811713,1,variola virus,gerbilliscus kempi,infection,0.0,True,epidemic
+811713,3,vaccinia virus,mus musculus,infection,0.0,True,culture
+811713,3,cowpox virus,mus musculus,infection,0.0,True,culture
+811713,3,monkeypox virus,mus musculus,infection,0.0,True,culture
+811713,3,ectromelia virus,mus musculus,infection,0.0,True,culture
+811713,4,variola virus,oryctolagus cuniculus,resistance,0.7,False,failed to grow
+811713,5,monkeypox virus,macaca mulatta,infection,0.7,False,cause; inoculated
+811713,6,variola virus,homo sapiens,infection,0.85,False,infect; infection; spread
+1025839,1,sheeppox virus,bos taurus,infection,0.0,True,culture
+1025839,1,sheeppox virus,ovis aries,infection,0.0,True,culture
+1054058,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected; contact
+1056963,1,myxoma virus,oryctolagus cuniculus,resistance,0.7,False,resistance
+1058245,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected; transmitted; transmit
+1080375,1,vaccinia virus,macaca mulatta,infection,0.3,False,inoculated
+1080375,2,vaccinia virus,homo sapiens,infection,0.3,False,disease
+1146441,7,vaccinia virus,oryctolagus cuniculus,infection,0.0,True,immunization
+1146441,7,variola virus,oryctolagus cuniculus,infection,0.0,True,immunization
+1302044,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+1324887,1,sheeppox virus,ovis aries,infection,0.7,False,induce; inoculated
+1325943,2,sheeppox virus,ovis aries,unknown,0.0,False,
+1337572,1,vaccinia virus,bos taurus,infection,0.4,True,replication
+1337572,1,vaccinia virus,ovis aries,infection,0.4,True,replication
+1347794,1,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection
+1360762,1,cowpox virus,felis catus,infection,0.85,False,infect; infection; infection of; susceptibility; disease
+1360762,4,cowpox virus,felis catus,unknown,0.0,False,
+1368937,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+1373550,1,vaccinia virus,bos taurus,infection,0.3,False,sensitivity
+1373550,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+1373550,5,vaccinia virus,homo sapiens,unknown,0.0,False,
+1373554,5,vaccinia virus,homo sapiens,unknown,0.0,True,
+1373554,5,vaccinia virus,mus musculus,unknown,0.0,True,
+1376136,1,vaccinia virus,mus musculus,infection,0.3,False,immunized
+1433262,2,vaccinia virus,macaca fascicularis,infection,0.3,False,immunized
+1437556,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+1456889,8,vaccinia virus,mus musculus,infection,0.85,False,infect; infected
+1464313,4,vaccinia virus,homo sapiens,unknown,0.0,False,
+1508676,3,vaccinia virus,homo sapiens,unknown,0.0,True,
+1508676,3,vaccinia virus,bos taurus,unknown,0.0,True,
+1512466,5,vaccinia virus,homo sapiens,unknown,0.0,True,
+1512466,5,vaccinia virus,oryctolagus cuniculus,unknown,0.0,True,
+1529541,1,volepox virus,mus musculus,infection,0.0,True,lesion
+1529541,1,volepox virus,procyon lotor,infection,0.0,True,lesion
+1322655,1,cowpox virus,felis catus,unknown,0.0,False,
+1322655,3,cowpox virus,felis catus,unknown,0.0,False,
+1322655,5,cowpox virus,felis catus,unknown,0.0,False,
+1322655,7,cowpox virus,felis catus,unknown,0.0,False,
+394510,1,variola virus,homo sapiens,infection,0.7,False,infect; disease
+55454,1,ectromelia virus,mus musculus,infection,0.85,False,infect; infected
+1529542,1,vaccinia virus,procyon lotor,unknown,0.0,True,
+1529542,1,orf virus,procyon lotor,unknown,0.0,True,
+1536839,1,vaccinia virus,mus musculus,infection,0.55,True,infect; infected
+1536839,1,vaccinia virus,rattus norvegicus,infection,0.55,True,infect; infected
+1547225,1,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected
+1547225,1,vaccinia virus,rattus norvegicus,infection,0.55,True,infect; infected
+1562287,2,vaccinia virus,oryctolagus cuniculus,infection,0.3,False,inoculated
+1597532,1,orf virus,ovis aries,unknown,0.0,True,
+1597532,1,orf virus,capra hircus,unknown,0.0,True,
+1602536,6,vaccinia virus,mus musculus,infection,0.85,False,infect; infection; infection of
+1602585,1,lumpy skin disease virus,oryx leucoryx,infection,0.7,False,cause; disease
+1602585,5,lumpy skin disease virus,oryx leucoryx,infection,0.3,False,disease
+1628614,6,vaccinia virus,homo sapiens,unknown,0.0,False,
+1645899,2,vaccinia virus,oryctolagus cuniculus,infection,0.55,True,induced; induce
+1645899,2,vaccinia virus,ovis aries,infection,0.55,True,induced; induce
+1645899,4,vaccinia virus,ovis aries,infection,0.85,False,infect; infected
+1645899,5,vaccinia virus,ovis aries,infection,0.85,False,infect; infected; infection
+1650802,1,orf virus,capra hircus,infection,0.3,False,outbreak
+1651982,1,vaccinia virus,ovis aries,infection,0.3,False,titres
+1659999,3,vaccinia virus,meleagris gallopavo,infection,0.7,False,infect
+1688549,12,vaccinia virus,rattus norvegicus,infection,0.7,False,infect
+1711082,1,vaccinia virus,rattus norvegicus,infection,0.3,False,immunized
+1713724,1,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection; virus infection; induced; induce
+1719690,2,orf virus,mus musculus,infection,0.85,False,replication; virus replication; induce; immunization
+1768463,1,vaccinia virus,mus musculus,infection,0.3,False,immunization
+1845830,4,vaccinia virus,sus scrofa,infection,0.85,False,infect; infection; causes; cause
+1847269,6,vaccinia virus,rattus norvegicus,unknown,0.0,False,
+1873489,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+1890303,5,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected
+1890303,5,vaccinia virus,mus musculus,infection,0.55,True,infect; infected
+1898086,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+1905814,3,vaccinia virus,homo sapiens,infection,0.0,True,culture
+1905814,3,vaccinia virus,rattus norvegicus,infection,0.0,True,culture
+1906605,2,orf virus,mus musculus,unknown,0.0,False,
+1919528,1,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected
+1919528,1,vaccinia virus,oryctolagus cuniculus,infection,0.55,True,infect; infected
+1923499,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+1949568,1,orf virus,ovis aries,infection,0.85,False,infect; infection
+1949568,3,orf virus,ovis aries,unknown,0.0,False,
+1949568,10,orf virus,ovis aries,unknown,0.0,False,
+1962447,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+1965577,1,lumpy skin disease virus,bos taurus,infection,0.55,False,disease; outbreak
+1965577,2,lumpy skin disease virus,bos taurus,infection,0.3,False,outbreak
+1965577,4,lumpy skin disease virus,bos taurus,infection,0.3,False,inoculated
+1966705,1,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected
+1974203,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+1996409,3,vaccinia virus,bos taurus,infection,0.85,False,infect; infected
+2050122,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+2059372,1,vaccinia virus,macaca fascicularis,infection,0.3,False,immunization
+2113696,7,vaccinia virus,homo sapiens,unknown,0.0,False,
+2114104,2,vaccinia virus,homo sapiens,unknown,0.0,True,
+2114104,2,vaccinia virus,mus musculus,unknown,0.0,True,
+2114104,2,vaccinia virus,gallus gallus,unknown,0.0,True,
+2114104,2,variola virus,homo sapiens,unknown,0.0,True,
+2114104,2,variola virus,mus musculus,unknown,0.0,True,
+2114104,2,variola virus,gallus gallus,unknown,0.0,True,
+2114104,2,monkeypox virus,homo sapiens,unknown,0.0,True,
+2114104,2,monkeypox virus,mus musculus,unknown,0.0,True,
+2114104,2,monkeypox virus,gallus gallus,unknown,0.0,True,
+2114104,2,fowlpox virus,homo sapiens,unknown,0.0,True,
+2114104,2,fowlpox virus,mus musculus,unknown,0.0,True,
+2114104,2,fowlpox virus,gallus gallus,unknown,0.0,True,
+2115170,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+2123458,2,lumpy skin disease virus,bos taurus,infection,0.4,True,susceptibility; disease
+2123458,2,lumpy skin disease virus,equus caballus,infection,0.4,True,susceptibility; disease
+2123458,2,lumpy skin disease virus,sus scrofa,infection,0.4,True,susceptibility; disease
+2157895,1,vaccinia virus,equus caballus,unknown,0.0,False,
+2161748,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+2162057,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+2166093,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+2166810,2,vaccinia virus,bos taurus,infection,0.85,False,infect; infection; infection of; induced; induce; immunized
+2169139,5,swinepox virus,sus scrofa,unknown,0.0,False,
+2169188,3,orf virus,ovis aries,unknown,0.0,False,
+2170745,3,swinepox virus,gallus gallus,unknown,0.0,True,
+2170745,3,swinepox virus,sus scrofa,unknown,0.0,True,
+2171207,2,vaccinia virus,homo sapiens,infection,0.7,False,replication; host range
+2171207,3,vaccinia virus,homo sapiens,infection,0.7,False,replication
+2171207,4,vaccinia virus,homo sapiens,infection,0.3,True,replication; host range
+2171207,4,cowpox virus,homo sapiens,infection,0.3,True,replication; host range
+2171207,4,orf virus,homo sapiens,infection,0.3,True,replication; host range
+2171207,5,vaccinia virus,oryctolagus cuniculus,infection,0.4,True,replication; host range
+2171207,5,vaccinia virus,sus scrofa,infection,0.4,True,replication; host range
+2172452,1,vaccinia virus,mus musculus,unknown,0.0,False,
+2172452,5,vaccinia virus,mus musculus,infection,0.45,False,induce; sensitivity; immunization
+2173255,1,myxoma virus,oryctolagus cuniculus,infection,0.4,True,induce; disease
+2173255,1,rabbit fibroma virus,oryctolagus cuniculus,infection,0.4,True,induce; disease
+2173617,2,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected
+2173778,1,orf virus,bos taurus,unknown,0.0,False,
+2186175,1,vaccinia virus,chlorocebus aethiops,infection,0.85,False,infect; infected
+2187593,1,vaccinia virus,homo sapiens,infection,0.7,False,infect
+2219103,7,orf virus,ovis aries,infection,0.85,False,infect; infection; virus infection
+2294000,1,vaccinia virus,homo sapiens,unknown,0.0,True,
+2294000,1,vaccinia virus,bos taurus,unknown,0.0,True,
+2378601,1,orf virus,ovis aries,infection,0.55,False,lesion; culture
+2378601,2,orf virus,ovis aries,infection,0.85,False,infect; infected; lesion
+2389555,2,vaccinia virus,mus musculus,unknown,0.0,True,
+2389555,2,vaccinia virus,gallus gallus,unknown,0.0,True,
+2389555,2,variola virus,mus musculus,unknown,0.0,True,
+2389555,2,variola virus,gallus gallus,unknown,0.0,True,
+2389555,2,monkeypox virus,mus musculus,unknown,0.0,True,
+2389555,2,monkeypox virus,gallus gallus,unknown,0.0,True,
+2389555,2,fowlpox virus,mus musculus,unknown,0.0,True,
+2389555,2,fowlpox virus,gallus gallus,unknown,0.0,True,
+2423858,3,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+2424142,1,variola virus,homo sapiens,infection,0.7,False,infect; disease
+2448946,1,orf virus,ovis aries,infection,0.85,False,infect; infected; infection; virus infection
+2454643,3,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected
+2457809,5,vaccinia virus,homo sapiens,infection,0.7,False,cause; immunized
+2459842,10,vaccinia virus,mus musculus,infection,0.3,False,inoculated
+2466365,2,orf virus,homo sapiens,infection,0.0,True,outbreak
+2466365,2,orf virus,ovis aries,infection,0.0,True,outbreak
+2501655,9,vaccinia virus,homo sapiens,infection,0.7,False,infect; culture
+2510402,2,vaccinia virus,mus musculus,infection,0.7,False,induce
+2510402,3,vaccinia virus,mus musculus,infection,0.85,False,induced; induce
+2510402,4,vaccinia virus,mus musculus,infection,0.85,False,induced; induce; lesion
+2534005,1,orf virus,ovis aries,infection,0.85,False,infect; infected
+2542089,6,vaccinia virus,mus musculus,infection,0.85,False,infect; infection; infection of
+2544721,6,vaccinia virus,mus musculus,unknown,0.0,False,
+2550665,1,vaccinia virus,equus caballus,unknown,0.0,False,
+2550665,5,vaccinia virus,sus scrofa,infection,0.55,True,induced; induce
+2550665,5,vaccinia virus,cavia porcellus,infection,0.55,True,induced; induce
+2550665,7,vaccinia virus,equus caballus,infection,0.85,False,infect; infection; virus infection
+2552712,2,monkeypox virus,homo sapiens,infection,0.7,False,spread
+2552712,3,monkeypox virus,homo sapiens,infection,0.3,False,disease
+2552712,4,monkeypox virus,homo sapiens,infection,0.4,True,infect; contact
+2552712,4,variola virus,homo sapiens,infection,0.4,True,infect; contact
+2552712,5,monkeypox virus,homo sapiens,unknown,0.0,False,
+2576753,4,sheeppox virus,bos taurus,unknown,0.0,False,
+2582742,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+2609722,2,vaccinia virus,bos taurus,unknown,0.0,False,
+2763430,1,vaccinia virus,bos taurus,unknown,0.0,True,
+2763430,1,vaccinia virus,sus scrofa,unknown,0.0,True,
+2781688,1,vaccinia virus,bos taurus,infection,0.85,False,infect; infected
+2781688,2,vaccinia virus,bos taurus,infection,0.3,False,lesion
+2789433,3,vaccinia virus,mus musculus,infection,0.3,False,immunized
+2803520,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+2803520,3,vaccinia virus,homo sapiens,unknown,0.0,True,
+2803520,3,vaccinia virus,mus musculus,unknown,0.0,True,
+2809199,1,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected; growth
+2809199,1,vaccinia virus,mus musculus,infection,0.55,True,infect; infected; growth
+2820094,4,monkeypox virus,funisciurus anerythrus,infection,0.4,True,transmission
+2820094,4,monkeypox virus,homo sapiens,infection,0.4,True,transmission
+2820094,6,monkeypox virus,homo sapiens,infection,0.85,False,infect; infected; infection
+2820094,9,monkeypox virus,homo sapiens,infection,0.7,False,transmission
+2823142,3,vaccinia virus,mus musculus,infection,0.85,False,induced; induce
+2825518,1,monkeypox virus,homo sapiens,unknown,0.0,True,
+2825518,1,vaccinia virus,homo sapiens,unknown,0.0,True,
+2825518,1,variola virus,homo sapiens,unknown,0.0,True,
+2825518,9,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+2825518,9,variola virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+2835862,4,vaccinia virus,felis catus,unknown,0.0,False,
+2838573,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+2838573,6,vaccinia virus,bos taurus,unknown,0.0,False,
+2842961,1,vaccinia virus,homo sapiens,unknown,0.0,True,
+2842961,1,vaccinia virus,oryctolagus cuniculus,unknown,0.0,True,
+2848378,1,vaccinia virus,oryctolagus cuniculus,infection,0.85,False,infect; infected
+2848378,5,vaccinia virus,oryctolagus cuniculus,resistance,0.7,False,not induce
+2853813,2,rabbitpox virus,mus musculus,unknown,0.0,True,
+2853813,2,vaccinia virus,mus musculus,unknown,0.0,True,
+2853813,7,vaccinia virus,mus musculus,infection,0.3,False,immunization
+2888283,3,vaccinia virus,mus musculus,infection,0.3,False,lesion
+2905993,4,vaccinia virus,mus musculus,infection,0.3,False,immunized
+2907258,1,monkeypox virus,homo sapiens,unknown,0.0,False,
+2907258,5,monkeypox virus,homo sapiens,unknown,0.0,False,
+2907258,6,monkeypox virus,homo sapiens,unknown,0.0,False,
+2907258,7,monkeypox virus,homo sapiens,unknown,0.0,False,
+2907258,10,monkeypox virus,homo sapiens,unknown,0.0,True,
+2907258,10,variola virus,homo sapiens,unknown,0.0,True,
+2923548,1,cowpox virus,felis catus,infection,0.55,False,pathogenesis; disease; clinical disease; inoculated
+2923548,2,cowpox virus,felis catus,infection,0.7,False,cause; lesion
+2923548,10,vaccinia virus,felis catus,infection,0.05,True,infect; clinical signs
+2923548,10,ectromelia virus,felis catus,infection,0.05,True,infect; clinical signs
+2992305,1,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; virus infection; cause
+2992305,1,variola virus,homo sapiens,infection,0.55,True,infect; infection; virus infection; cause
+2992305,4,monkeypox virus,homo sapiens,infection,0.0,True,disease
+2992305,4,variola virus,homo sapiens,infection,0.0,True,disease
+2992305,7,monkeypox virus,homo sapiens,infection,0.85,False,infect; infection
+2993613,12,vaccinia virus,mus musculus,unknown,0.0,False,
+2998003,1,monkeypox virus,homo sapiens,unknown,0.0,True,
+2998003,1,monkeypox virus,procyon lotor,unknown,0.0,True,
+2998003,1,vaccinia virus,homo sapiens,unknown,0.0,True,
+2998003,1,vaccinia virus,procyon lotor,unknown,0.0,True,
+2998003,1,cowpox virus,homo sapiens,unknown,0.0,True,
+2998003,1,cowpox virus,procyon lotor,unknown,0.0,True,
+2998003,1,variola virus,homo sapiens,unknown,0.0,True,
+2998003,1,variola virus,procyon lotor,unknown,0.0,True,
+2998003,1,ectromelia virus,homo sapiens,unknown,0.0,True,
+2998003,1,ectromelia virus,procyon lotor,unknown,0.0,True,
+2998003,1,camelpox virus,homo sapiens,unknown,0.0,True,
+2998003,1,camelpox virus,procyon lotor,unknown,0.0,True,
+2998003,10,variola virus,camelus dromedarius,unknown,0.0,False,
+2998033,2,vaccinia virus,oryctolagus cuniculus,unknown,0.0,True,
+2998033,2,myxoma virus,oryctolagus cuniculus,unknown,0.0,True,
+3018882,6,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection
+3018882,13,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected
+3023681,2,vaccinia virus,homo sapiens,unknown,0.0,True,
+3023681,2,vaccinia virus,mus musculus,unknown,0.0,True,
+3023681,2,vaccinia virus,gallus gallus,unknown,0.0,True,
+3027164,5,pseudocowpox virus,homo sapiens,infection,0.3,False,disease
+3030862,4,orf virus,mus musculus,unknown,0.0,False,
+3030862,10,orf virus,bos taurus,unknown,0.0,True,
+3030862,10,orf virus,oryctolagus cuniculus,unknown,0.0,True,
+3033075,1,vaccinia virus,mus musculus,infection,0.7,False,induce; immunization
+3035274,1,ectromelia virus,mus musculus,infection,0.85,False,infect; infection; susceptible; pathogenesis
+3035274,9,ectromelia virus,mus musculus,infection,0.85,False,infect; infection; transmission; susceptibility; lesion
+3035276,2,ectromelia virus,mus musculus,infection,0.85,False,infect; infected; culture
+3035276,3,ectromelia virus,mus musculus,unknown,0.0,False,
+3059670,1,vaccinia virus,homo sapiens,infection,0.7,False,pathogenic; disease
+3063231,4,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection; virus infection; disease
+3072795,1,vaccinia virus,rattus norvegicus,infection,0.85,False,induced; induce; immunization
+3072795,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+3072795,7,vaccinia virus,homo sapiens,unknown,0.0,True,
+3072795,7,vaccinia virus,rattus norvegicus,unknown,0.0,True,
+3080547,1,lumpy skin disease virus,ovis aries,infection,0.0,True,disease
+3080547,1,lumpy skin disease virus,capra hircus,infection,0.0,True,disease
+3080547,1,sheeppox virus,ovis aries,infection,0.0,True,disease
+3080547,1,sheeppox virus,capra hircus,infection,0.0,True,disease
+3109410,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+3118219,6,vaccinia virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+3118219,6,vaccinia virus,mus musculus,infection,0.55,True,infect; infection; virus infection
+3135846,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+3178493,1,vaccinia virus,ovis aries,infection,0.55,True,infect; infection
+3178493,1,orf virus,ovis aries,infection,0.55,True,infect; infection
+3178493,4,vaccinia virus,ovis aries,unknown,0.0,False,
+3239835,2,vaccinia virus,bos taurus,infection,0.85,False,infect; pathogenic
+3239835,4,vaccinia virus,bos taurus,infection,0.3,False,inoculated
+3239835,7,vaccinia virus,bos taurus,infection,0.35,False,pathogenic; contact
+3291388,1,vaccinia virus,procyon lotor,infection,0.7,False,infect
+3314144,2,vaccinia virus,mus musculus,infection,0.0,True,culture
+3314144,2,vaccinia virus,rattus norvegicus,infection,0.0,True,culture
+3334743,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+3411600,2,vaccinia virus,bos taurus,infection,0.55,True,replication; virus replication
+3411600,2,vaccinia virus,mus musculus,infection,0.55,True,replication; virus replication
+3422478,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+3426396,1,orf virus,bos taurus,infection,0.7,False,replication; growth
+3456179,2,cowpox virus,homo sapiens,unknown,0.0,False,
+3461450,1,vaccinia virus,homo sapiens,infection,0.3,False,host range
+3498252,1,orf virus,ovis aries,infection,0.85,False,infect; infection; infecting; secondary infection
+3498904,3,vaccinia virus,mus musculus,infection,0.85,False,infect; infected; infection; virus infection; disease
+3545022,1,orf virus,ovis aries,unknown,0.0,True,
+3545022,1,orf virus,capra hircus,unknown,0.0,True,
+3594492,3,vaccinia virus,mus musculus,infection,0.85,False,infect; infected
+3614092,3,variola virus,oryctolagus cuniculus,infection,0.0,True,contact
+3614092,3,variola virus,sus scrofa,infection,0.0,True,contact
+3614092,3,variola virus,felis catus,infection,0.0,True,contact
+3614092,3,variola virus,cavia porcellus,infection,0.0,True,contact
+3614092,4,vaccinia virus,oryctolagus cuniculus,unknown,0.0,True,
+3614092,4,vaccinia virus,felis catus,unknown,0.0,True,
+3614092,4,vaccinia virus,okapia johnstoni,unknown,0.0,True,
+3614092,4,cowpox virus,oryctolagus cuniculus,unknown,0.0,True,
+3614092,4,cowpox virus,felis catus,unknown,0.0,True,
+3614092,4,cowpox virus,okapia johnstoni,unknown,0.0,True,
+3614092,4,ectromelia virus,oryctolagus cuniculus,unknown,0.0,True,
+3614092,4,ectromelia virus,felis catus,unknown,0.0,True,
+3614092,4,ectromelia virus,okapia johnstoni,unknown,0.0,True,
+3700615,1,vaccinia virus,bos taurus,infection,0.3,False,lesion
+3700615,8,vaccinia virus,bos taurus,infection,0.55,False,inoculated; contact
+3700615,10,vaccinia virus,bos taurus,infection,0.3,False,inoculated
+3700615,12,vaccinia virus,bos taurus,unknown,0.0,True,
+3700615,12,vaccinia virus,oryctolagus cuniculus,unknown,0.0,True,
+3754979,1,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection; infection of
+3754979,4,vaccinia virus,chlorocebus aethiops,unknown,0.0,False,
+3762696,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+3764100,1,vaccinia virus,bos taurus,infection,0.0,True,inoculated
+3764100,1,vaccinia virus,ovis aries,infection,0.0,True,inoculated
+3764100,6,vaccinia virus,bos taurus,infection,0.4,True,induce
+3764100,6,vaccinia virus,ovis aries,infection,0.4,True,induce
+3809738,1,lumpy skin disease virus,ovis aries,infection,0.0,True,disease
+3809738,1,sheeppox virus,ovis aries,infection,0.0,True,disease
+3871916,3,vaccinia virus,homo sapiens,infection,0.3,False,growth
+3883947,2,orf virus,homo sapiens,infection,0.3,False,disease
+3883947,3,orf virus,ovis aries,infection,0.55,False,lesion; contact
+3883947,7,orf virus,ovis aries,infection,0.3,False,immunized
+3883947,8,orf virus,ovis aries,infection,0.85,False,infect; infected; lesion
+3895568,1,orf virus,ovis aries,infection,0.0,True,disease
+3895568,1,orf virus,capra hircus,infection,0.0,True,disease
+3907143,1,vaccinia virus,equus caballus,unknown,0.0,False,
+3981538,2,vaccinia virus,bos taurus,infection,0.4,True,replication
+3981538,2,vaccinia virus,mus musculus,infection,0.4,True,replication
+3981539,1,vaccinia virus,bos taurus,infection,0.85,False,replication; virus replication
+3989335,1,vaccinia virus,homo sapiens,infection,0.55,True,infect; infection
+3989335,1,vaccinia virus,bos taurus,infection,0.55,True,infect; infection
+3989335,2,vaccinia virus,bos taurus,unknown,0.0,False,
+4045429,4,ectromelia virus,mus musculus,infection,0.85,False,infect; infected; replication; virus replication
+4045429,6,ectromelia virus,mus musculus,infection,0.2,False,culture
+4095874,1,cowpox virus,felis catus,infection,0.85,False,infect; infection; infection of
+4095874,6,cowpox virus,felis catus,infection,0.3,False,titres
+4200542,1,vaccinia virus,homo sapiens,unknown,0.0,True,
+4200542,1,vaccinia virus,sus scrofa,unknown,0.0,True,
+4200542,1,vaccinia virus,cavia porcellus,unknown,0.0,True,
+4308335,4,variola virus,macaca fascicularis,infection,0.85,False,infect; infection; transmission; contact
+4311800,3,vaccinia virus,mus musculus,infection,0.85,False,infect; infection; infection of
+4317468,2,variola virus,homo sapiens,unknown,0.0,False,
+4317468,5,variola virus,macaca fascicularis,infection,0.85,False,infect; infection; experimental infection; susceptible; disease
+4331719,9,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected; infection; culture
+4340216,1,monkeypox virus,homo sapiens,infection,0.85,False,infect; infection
+4340219,4,monkeypox virus,homo sapiens,infection,0.85,False,infect; infection
+4340219,7,variola virus,pan troglodytes,unknown,0.0,False,
+4340219,8,monkeypox virus,sus scrofa,infection,0.0,True,culture
+4340219,8,vaccinia virus,sus scrofa,infection,0.0,True,culture
+4340219,8,variola virus,sus scrofa,infection,0.0,True,culture
+4340220,1,monkeypox virus,macaca fascicularis,infection,0.0,True,outbreak
+4340220,1,monkeypox virus,pan troglodytes,infection,0.0,True,outbreak
+4340220,2,monkeypox virus,macaca fascicularis,infection,0.55,True,infect; infected
+4340220,2,monkeypox virus,pan troglodytes,infection,0.55,True,infect; infected
+4340220,5,variola virus,mus musculus,infection,0.85,False,pathogenic; pathogenicity
+4340220,6,monkeypox virus,macaca fascicularis,unknown,0.0,False,
+4359680,7,monkeypox virus,homo sapiens,unknown,0.0,True,
+4359680,7,variola virus,homo sapiens,unknown,0.0,True,
+4359680,8,monkeypox virus,oryctolagus cuniculus,infection,0.3,False,sensitivity
+4404669,2,vaccinia virus,mus musculus,unknown,0.0,False,
+4404669,6,vaccinia virus,mus musculus,unknown,0.0,False,
+4506785,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+4518348,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+5285938,4,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+6099662,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+6132084,1,monkeypox virus,pan troglodytes,infection,0.85,False,infect; infection
+6145344,7,vaccinia virus,ovis aries,infection,0.0,True,immunization
+6145344,7,vaccinia virus,capra hircus,infection,0.0,True,immunization
+6151351,1,sheeppox virus,capra hircus,unknown,0.0,False,
+6151351,2,sheeppox virus,capra hircus,unknown,0.0,False,
+6151351,3,sheeppox virus,capra hircus,unknown,0.0,False,
+6151360,3,cowpox virus,homo sapiens,infection,0.55,True,infect; infected; infection; infection of; contact
+6151360,3,cowpox virus,bos taurus,infection,0.55,True,infect; infected; infection; infection of; contact
+6155433,1,vaccinia virus,homo sapiens,unknown,0.0,True,
+6155433,1,vaccinia virus,macaca mulatta,unknown,0.0,True,
+6161603,1,ectromelia virus,mus musculus,unknown,0.0,False,
+6170256,1,ectromelia virus,mus musculus,infection,0.85,False,infect; infection; viral infection
+6170256,2,ectromelia virus,mus musculus,infection,0.85,False,infect; infection; viral infection
+6175277,1,vaccinia virus,homo sapiens,infection,0.55,True,infect; infection; lesion
+6175277,1,vaccinia virus,macaca mulatta,infection,0.55,True,infect; infection; lesion
+6266157,1,variola virus,homo sapiens,unknown,0.0,False,
+6273605,6,pseudocowpox virus,bos taurus,infection,0.55,True,transmission; cause; lesion
+6273605,6,pseudocowpox virus,ovis aries,infection,0.55,True,transmission; cause; lesion
+6275765,3,orf virus,ovis aries,infection,0.85,False,infect; infection; infection of; responsible for
+6281560,1,ectromelia virus,mus musculus,unknown,0.0,False,
+6281560,3,ectromelia virus,mus musculus,infection,0.3,False,lesion
+6281560,7,vaccinia virus,mus musculus,infection,0.2,False,disease; immunized
+6311733,1,ectromelia virus,mus musculus,infection,0.85,False,infect; infection
+6311733,9,ectromelia virus,mus musculus,resistance,0.85,False,resistant; resistance
+6320164,4,vaccinia virus,oryctolagus cuniculus,infection,0.3,False,titer
+6320164,6,vaccinia virus,oryctolagus cuniculus,unknown,0.0,False,
+6320164,8,vaccinia virus,mus musculus,infection,0.3,False,immunization
+6324465,2,vaccinia virus,homo sapiens,resistance,0.4,True,resistant
+6324465,2,vaccinia virus,mus musculus,resistance,0.4,True,resistant
+6324475,1,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected
+6324475,1,vaccinia virus,mus musculus,infection,0.55,True,infect; infected
+6539075,2,orf virus,ovis aries,infection,0.4,True,responsible for
+6539075,2,orf virus,capra hircus,infection,0.4,True,responsible for
+6571964,1,orf virus,ovis aries,unknown,0.0,False,
+6707008,7,vaccinia virus,mus musculus,infection,0.3,False,culture
+6736637,2,myxoma virus,oryctolagus cuniculus,resistance,0.7,False,resistance
+6836897,1,cowpox virus,felis catus,infection,0.85,False,infect; infection; virus infection
+7057030,6,cowpox virus,bos taurus,unknown,0.0,False,
+7059666,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+7177597,1,lumpy skin disease virus,bos taurus,infection,0.85,False,infect; infected; disease; lesion
+7332492,4,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; cause; disease; sensitivity
+7479825,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+7483292,1,vaccinia virus,procyon lotor,infection,0.85,False,infect; infected
+7483292,3,vaccinia virus,procyon lotor,unknown,0.0,False,
+7500037,3,vaccinia virus,mus musculus,unknown,0.0,False,
+7506575,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+7506575,7,vaccinia virus,homo sapiens,unknown,0.0,False,
+7509377,3,vaccinia virus,bos taurus,infection,0.3,False,culture
+7519370,1,orf virus,mus musculus,unknown,0.0,False,
+6279055,1,orf virus,ovis aries,unknown,0.0,False,
+7528106,1,vaccinia virus,mus musculus,infection,0.55,True,infect; infection; virus infection
+7528106,1,ectromelia virus,mus musculus,infection,0.55,True,infect; infection; virus infection
+7544048,1,vaccinia virus,mus musculus,unknown,0.0,False,
+7584504,2,vaccinia virus,ovis aries,infection,0.85,False,infect; infection
+7585061,1,vaccinia virus,macaca mulatta,infection,0.3,False,immunized
+7585501,1,vaccinia virus,mus musculus,unknown,0.0,False,
+7586678,5,orf virus,ovis aries,infection,0.85,False,infect; infection; titres; sensitivity
+7609027,4,camelpox virus,homo sapiens,unknown,0.0,True,
+7609027,4,camelpox virus,bos taurus,unknown,0.0,True,
+7609027,4,camelpox virus,mus musculus,unknown,0.0,True,
+7609027,4,camelpox virus,rattus norvegicus,unknown,0.0,True,
+7609027,4,vaccinia virus,homo sapiens,unknown,0.0,True,
+7609027,4,vaccinia virus,bos taurus,unknown,0.0,True,
+7609027,4,vaccinia virus,mus musculus,unknown,0.0,True,
+7609027,4,vaccinia virus,rattus norvegicus,unknown,0.0,True,
+7609027,4,cowpox virus,homo sapiens,unknown,0.0,True,
+7609027,4,cowpox virus,bos taurus,unknown,0.0,True,
+7609027,4,cowpox virus,mus musculus,unknown,0.0,True,
+7609027,4,cowpox virus,rattus norvegicus,unknown,0.0,True,
+7609027,5,vaccinia virus,homo sapiens,infection,0.55,True,replication; virus replication
+7609027,5,vaccinia virus,mus musculus,infection,0.55,True,replication; virus replication
+7609027,5,cowpox virus,homo sapiens,infection,0.55,True,replication; virus replication
+7609027,5,cowpox virus,mus musculus,infection,0.55,True,replication; virus replication
+7609027,5,camelpox virus,homo sapiens,infection,0.55,True,replication; virus replication
+7609027,5,camelpox virus,mus musculus,infection,0.55,True,replication; virus replication
+7624861,2,vaccinia virus,bos taurus,unknown,0.0,True,
+7624861,2,orf virus,bos taurus,unknown,0.0,True,
+7624861,5,orf virus,canis lupus familiaris,infection,0.45,False,cause
+7624861,7,orf virus,canis lupus familiaris,infection,0.55,False,titer; immunized
+7624861,9,orf virus,canis lupus familiaris,infection,0.85,False,replication; virus replication; disease
+7629885,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+7636966,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected; pathogenic; induce; induces
+7636966,2,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; infection of
+7639016,1,vaccinia virus,mus musculus,infection,0.55,False,growth; culture
+7641833,1,cowpox virus,homo sapiens,infection,0.55,True,infect; infection
+7641833,1,cowpox virus,felis catus,infection,0.55,True,infect; infection
+7641833,3,cowpox virus,mus musculus,unknown,0.0,True,
+7641833,3,cowpox virus,microtus agrestis,unknown,0.0,True,
+7641833,3,cowpox virus,apodemus sylvaticus,unknown,0.0,True,
+7641833,3,cowpox virus,myodes glareolus,unknown,0.0,True,
+7641833,4,cowpox virus,mus musculus,unknown,0.0,False,
+7654264,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+7685119,5,vaccinia virus,mus musculus,infection,0.85,False,induced; induce; immunization
+7688519,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+7721880,3,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected
+7726007,1,ectromelia virus,mus musculus,infection,0.85,False,infect; infection; etiological agent
+7733823,1,lumpy skin disease virus,bos taurus,infection,0.55,False,disease; clinical signs; inoculated
+7733823,10,lumpy skin disease virus,bos taurus,infection,0.3,False,sensitivity
+7740763,1,vaccinia virus,vulpes vulpes,unknown,0.0,False,
+7745681,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+7745694,3,vaccinia virus,mus musculus,infection,0.0,True,immunized
+7745694,3,orf virus,mus musculus,infection,0.0,True,immunized
+7745694,4,orf virus,mus musculus,unknown,0.0,False,
+7759953,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; induce; induces; disease
+7768529,2,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected
+7768529,2,vaccinia virus,mus musculus,infection,0.55,True,infect; infected
+7768529,2,vaccinia virus,oryctolagus cuniculus,infection,0.55,True,infect; infected
+7768529,2,vaccinia virus,rattus norvegicus,infection,0.55,True,infect; infected
+7769688,4,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected
+7769688,4,orf virus,homo sapiens,infection,0.55,True,infect; infected
+7797579,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+7801537,1,vaccinia virus,ovis aries,unknown,0.0,False,
+7819286,4,vaccinia virus,sus scrofa,unknown,0.0,False,
+7831964,7,ectromelia virus,mus musculus,infection,0.85,False,infect; infected
+7867740,1,lumpy skin disease virus,bos taurus,infection,0.85,False,infect; infected; disease; clinical signs
+7881636,4,vaccinia virus,mus musculus,infection,0.7,False,induce
+7895731,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+7906707,4,vaccinia virus,mus musculus,infection,0.3,False,sensitivity
+7961985,6,vaccinia virus,homo sapiens,unknown,0.0,False,
+7975844,4,vaccinia virus,mus musculus,infection,0.7,False,replication; inoculated; immunized
+7999588,1,cowpox virus,homo sapiens,infection,0.85,False,infect; infection
+8009827,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+8009891,4,vaccinia virus,homo sapiens,unknown,0.0,True,
+8009891,4,orf virus,homo sapiens,unknown,0.0,True,
+8034697,1,cowpox virus,homo sapiens,unknown,0.0,False,
+8057485,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+8077921,1,vaccinia virus,chlorocebus aethiops,unknown,0.0,False,
+8091673,5,lumpy skin disease virus,bos taurus,infection,0.3,False,disease
+8091843,2,vaccinia virus,homo sapiens,infection,0.3,False,sensitive
+8107209,8,vaccinia virus,equus caballus,infection,0.85,False,infect; infected; cause
+8107246,1,vaccinia virus,macaca mulatta,infection,0.3,False,immunization
+8114674,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+8128561,1,vaccinia virus,sus scrofa,infection,0.0,True,disease
+8128561,1,swinepox virus,sus scrofa,infection,0.0,True,disease
+8178441,4,vaccinia virus,homo sapiens,resistance,0.4,True,not replicate
+8178441,4,vaccinia virus,mus musculus,resistance,0.4,True,not replicate
+8178441,4,orf virus,homo sapiens,resistance,0.4,True,not replicate
+8178441,4,orf virus,mus musculus,resistance,0.4,True,not replicate
+8186108,1,orf virus,ovis aries,infection,0.4,True,cause; disease
+8186108,1,orf virus,capra hircus,infection,0.4,True,cause; disease
+8186108,3,orf virus,homo sapiens,infection,0.85,False,infect; infection; virus infection
+8186108,7,orf virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+8186108,7,orf virus,ovis aries,infection,0.55,True,infect; infection; virus infection
+8193137,4,vaccinia virus,homo sapiens,unknown,0.0,True,
+8193137,4,vaccinia virus,mus musculus,unknown,0.0,True,
+8207390,5,vaccinia virus,procyon lotor,unknown,0.0,False,
+8207390,7,vaccinia virus,oryctolagus cuniculus,infection,0.55,False,inoculated; titres
+8207814,4,vaccinia virus,bos taurus,infection,0.55,True,induced; induce; immunization
+8207814,4,vaccinia virus,mus musculus,infection,0.55,True,induced; induce; immunization
+8207824,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+8212580,1,fowlpox virus,gallus gallus,infection,0.85,False,spread; causes; cause; disease
+8226744,1,vaccinia virus,rattus norvegicus,unknown,0.0,False,
+8236484,2,orf virus,capra hircus,infection,0.85,False,infect; infected; infection; infection of; lesion
+8236484,4,orf virus,capra hircus,infection,0.3,False,lesion
+8236484,6,orf virus,capra hircus,infection,0.85,False,infect; infection; virus infection; lesion; developed lesions
+8236484,9,orf virus,capra hircus,unknown,0.0,False,
+8237197,1,orf virus,ovis aries,infection,0.55,True,infect; infection
+8237197,1,orf virus,capra hircus,infection,0.55,True,infect; infection
+8245869,1,vaccinia virus,homo sapiens,unknown,0.0,True,
+8245869,1,vaccinia virus,mus musculus,unknown,0.0,True,
+8254780,1,orf virus,homo sapiens,infection,0.0,True,growth
+8254780,1,orf virus,ovis aries,infection,0.0,True,growth
+8254780,1,orf virus,capra hircus,infection,0.0,True,growth
+8262133,4,vaccinia virus,homo sapiens,unknown,0.0,False,
+8277292,1,vaccinia virus,mus musculus,infection,0.85,False,induced; induce; immunized
+8280707,1,vaccinia virus,homo sapiens,unknown,0.0,True,
+8280707,1,vaccinia virus,mus musculus,unknown,0.0,True,
+8303253,1,orf virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+8303253,1,orf virus,ovis aries,infection,0.55,True,infect; infection; virus infection
+8303253,1,orf virus,capra hircus,infection,0.55,True,infect; infection; virus infection
+8303253,2,orf virus,homo sapiens,infection,0.85,False,infect; infection; virus infection; causes; cause; lesion
+8303253,3,orf virus,homo sapiens,infection,0.85,False,infect; infection; virus infection
+8318017,2,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected
+8318017,2,vaccinia virus,mus musculus,infection,0.55,True,infect; infected
+8318017,2,vaccinia virus,rattus norvegicus,infection,0.55,True,infect; infected
+8324079,2,vaccinia virus,mus musculus,infection,0.85,False,induced; induce
+8337817,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; causes; cause
+8342321,4,lumpy skin disease virus,bos taurus,infection,0.3,False,disease
+8374050,10,vaccinia virus,homo sapiens,unknown,0.0,False,
+8381248,1,vaccinia virus,bos taurus,unknown,0.0,False,
+8382189,1,vaccinia virus,bos taurus,unknown,0.0,False,
+8383181,7,vaccinia virus,oryctolagus cuniculus,infection,0.85,False,infect; infected
+8383232,4,vaccinia virus,bos taurus,infection,0.85,False,infect; infected
+8383384,1,vaccinia virus,rattus norvegicus,infection,0.7,False,replicating; sensitivity
+8384466,2,vaccinia virus,macaca mulatta,infection,0.85,False,infect; infected
+8385700,1,vaccinia virus,bos taurus,unknown,0.0,False,
+8394205,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+8411350,12,vaccinia virus,homo sapiens,infection,0.7,False,susceptible
+8437215,5,vaccinia virus,bos taurus,infection,0.7,False,infect
+8437230,1,vaccinia virus,homo sapiens,unknown,0.0,True,
+8437230,1,vaccinia virus,mus musculus,unknown,0.0,True,
+8456545,1,vaccinia virus,bos taurus,unknown,0.0,False,
+8456545,4,vaccinia virus,bos taurus,infection,0.35,False,transmission; clinical signs
+8456545,7,vaccinia virus,bos taurus,infection,0.3,False,inoculated
+8460155,4,vaccinia virus,mus musculus,unknown,0.0,False,
+8460155,7,vaccinia virus,mus musculus,infection,0.85,False,infect; infection; culture; immunized
+8464875,4,vaccinia virus,mus musculus,unknown,0.0,False,
+8464875,5,vaccinia virus,homo sapiens,unknown,0.0,True,
+8464875,5,vaccinia virus,mus musculus,unknown,0.0,True,
+8464875,5,vaccinia virus,rattus norvegicus,unknown,0.0,True,
+8470333,1,vaccinia virus,ovis aries,infection,0.85,False,induced; induce; sensitivity
+8546801,1,vaccinia virus,bos taurus,unknown,0.0,False,
+8546801,3,vaccinia virus,bos taurus,unknown,0.0,False,
+8553583,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; induce; induces
+8604544,1,orf virus,camelus dromedarius,unknown,0.0,False,
+8604544,4,orf virus,ovis aries,unknown,0.0,False,
+8604544,5,orf virus,camelus dromedarius,infection,0.85,False,infect; infection
+8609492,1,orf virus,ovis aries,infection,0.85,False,infect; infection; replication; viral replication; lesion
+8613379,3,vaccinia virus,mus musculus,unknown,0.0,False,
+8615027,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,causes; cause; disease
+8615027,6,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected; replication; host range
+8620914,2,cowpox virus,felis catus,unknown,0.0,False,
+8627780,1,orf virus,bos taurus,unknown,0.0,False,
+8627780,7,vaccinia virus,oryctolagus cuniculus,unknown,0.0,False,
+8644435,5,orf virus,ovis aries,infection,0.3,False,culture
+8647114,3,vaccinia virus,homo sapiens,infection,0.7,False,susceptible
+8654047,1,camelpox virus,camelus dromedarius,unknown,0.0,False,
+8654047,6,camelpox virus,camelus dromedarius,infection,0.85,False,infect; infection; virus infection
+8676463,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; pathogenic; induce; induces; disease; lesion
+8676463,5,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; infection of; replicate; replicated
+8676463,6,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; infection of
+8677620,4,orf virus,ovis aries,infection,0.85,False,infect; infection; virus infection; lesion; developed lesions; titres
+8691433,4,vaccinia virus,homo sapiens,unknown,0.0,False,
+8702652,1,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection
+8719525,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+8719525,3,vaccinia virus,oryctolagus cuniculus,infection,0.55,False,inoculated; titres
+8764013,1,myxoma virus,oryctolagus cuniculus,infection,0.3,False,disease
+8764013,4,myxoma virus,oryctolagus cuniculus,infection,0.85,False,induced; induce; immunization
+8794352,3,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection; virus infection
+8847502,1,orf virus,bos taurus,unknown,0.0,False,
+8876138,5,fowlpox virus,gallus gallus,infection,0.3,False,disease
+8876138,6,canarypox virus,felis catus,infection,0.3,True,replication; disease
+8876138,6,canarypox virus,canis lupus familiaris,infection,0.3,True,replication; disease
+8876138,7,canarypox virus,homo sapiens,unknown,0.0,False,
+8876138,8,vaccinia virus,homo sapiens,unknown,0.0,False,
+8884153,4,cowpox virus,felis catus,infection,0.85,False,infect; infection; culture; contact
+8898356,4,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection
+8903019,1,orf virus,ovis aries,infection,0.85,False,transmission; susceptible; disease
+8903019,7,orf virus,ovis aries,infection,0.85,False,infect; infected; spread; spread to; disease; lesion
+8903019,8,orf virus,ovis aries,infection,0.85,False,infect; infection; lesion
+8906826,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+8918539,4,vaccinia virus,oryctolagus cuniculus,infection,0.55,True,infect; infected; infection
+8918539,4,orf virus,oryctolagus cuniculus,infection,0.55,True,infect; infected; infection
+8918539,15,vaccinia virus,bos taurus,infection,0.85,False,infect; infected
+8920982,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+8948091,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+8988872,1,orf virus,ovis aries,infection,0.7,False,infect
+9014816,1,orf virus,ovis aries,infection,0.85,False,infect; infection
+9027132,3,vaccinia virus,felis catus,infection,0.55,True,infect; cause
+9027132,3,cowpox virus,felis catus,infection,0.55,True,infect; cause
+9027132,3,variola virus,felis catus,infection,0.55,True,infect; cause
+9027132,4,vaccinia virus,equus caballus,unknown,0.0,False,
+9027132,7,cowpox virus,bos taurus,infection,0.7,False,cause; lesion
+9027132,23,vaccinia virus,bos taurus,infection,0.3,False,propagated
+9076598,2,cowpox virus,mus musculus,infection,0.7,False,susceptible
+9101410,6,vaccinia virus,mus musculus,infection,0.3,False,immunized
+9101410,8,vaccinia virus,homo sapiens,infection,0.0,True,immunization
+9101410,8,vaccinia virus,mus musculus,infection,0.0,True,immunization
+9109196,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+9109201,5,myxoma virus,oryctolagus cuniculus,infection,0.85,False,induce; causes; cause
+9109207,7,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+9132583,1,monkeypox virus,homo sapiens,infection,0.55,True,transmitted; transmit; cause
+9132583,1,variola virus,homo sapiens,infection,0.55,True,transmitted; transmit; cause
+9132583,3,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+9132583,3,variola virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+9132583,6,monkeypox virus,homo sapiens,infection,0.7,False,transmission
+9151886,1,orf virus,homo sapiens,infection,0.4,True,infect
+9151886,1,orf virus,ovis aries,infection,0.4,True,infect
+9151886,1,orf virus,capra hircus,infection,0.4,True,infect
+9152424,1,vaccinia virus,bos taurus,unknown,0.0,True,
+9152424,1,vaccinia virus,mus musculus,unknown,0.0,True,
+9171461,2,vaccinia virus,homo sapiens,infection,0.7,False,replicate; culture
+9227370,2,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; infection of; replication; viral replication; cause; disease; titres
+9234808,8,vaccinia virus,homo sapiens,infection,0.0,True,immunized
+9234808,8,vaccinia virus,mus musculus,infection,0.0,True,immunized
+9266983,1,vaccinia virus,homo sapiens,unknown,0.0,True,
+9266983,1,vaccinia virus,bos taurus,unknown,0.0,True,
+9266983,1,vaccinia virus,ovis aries,unknown,0.0,True,
+9268498,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+9280386,1,orf virus,ovis aries,infection,0.4,True,infect
+9280386,1,orf virus,capra hircus,infection,0.4,True,infect
+9330761,1,vaccinia virus,bos taurus,infection,0.85,False,infect; infection; infection of; replication; propagation; disease; culture
+9352558,2,lumpy skin disease virus,bos taurus,infection,0.4,True,infect; disease
+9352558,2,lumpy skin disease virus,equus caballus,infection,0.4,True,infect; disease
+9364786,2,cowpox virus,microtus agrestis,unknown,0.0,True,
+9364786,2,cowpox virus,apodemus sylvaticus,unknown,0.0,True,
+9364786,2,cowpox virus,mus musculus,unknown,0.0,True,
+9364786,2,cowpox virus,myodes glareolus,unknown,0.0,True,
+9371609,4,vaccinia virus,oryctolagus cuniculus,infection,0.85,False,infect; infected
+9394784,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+9399586,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+9400970,1,vaccinia virus,bos taurus,unknown,0.0,False,
+9409901,13,vaccinia virus,felis catus,infection,0.4,True,cause; titres
+9409901,13,cowpox virus,felis catus,infection,0.4,True,cause; titres
+9413523,2,orf virus,bos taurus,unknown,0.0,True,
+9413523,2,orf virus,ovis aries,unknown,0.0,True,
+9413523,2,orf virus,capra hircus,unknown,0.0,True,
+9413523,14,orf virus,homo sapiens,infection,0.85,False,infect; infection; infection of; disease
+9413523,18,orf virus,ovis aries,unknown,0.0,False,
+9449725,3,vaccinia virus,mus musculus,unknown,0.0,False,
+9451946,1,orf virus,capra hircus,infection,0.85,False,infect; infection
+9508767,6,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected
+9520474,1,vaccinia virus,homo sapiens,infection,0.0,True,immunized
+9520474,1,vaccinia virus,mus musculus,infection,0.0,True,immunized
+9520474,4,vaccinia virus,mus musculus,unknown,0.0,False,
+9524074,1,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection; virus infection
+9568038,1,swinepox virus,sus scrofa,unknown,0.0,False,
+9568038,8,vaccinia virus,sus scrofa,unknown,0.0,False,
+9623762,1,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected
+9638815,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+9638815,3,myxoma virus,oryctolagus cuniculus,infection,0.85,False,causes; cause
+9638815,4,myxoma virus,oryctolagus cuniculus,infection,0.85,False,causes; cause; disease
+9640243,1,orf virus,ovis aries,resistance,0.7,False,resistant
+9656450,6,orf virus,ovis aries,unknown,0.0,False,
+9672847,6,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected
+9672847,6,vaccinia virus,mus musculus,infection,0.55,True,infect; infected
+9675635,1,vaccinia virus,homo sapiens,infection,0.55,True,infect; infection; virus infection; culture
+9675635,1,molluscum contagiosum virus,homo sapiens,infection,0.55,True,infect; infection; virus infection; culture
+9682391,1,vaccinia virus,bos taurus,infection,0.3,False,immunized
+9682397,1,vaccinia virus,macaca mulatta,infection,0.3,False,immunization
+9689744,1,orf virus,ovis aries,infection,0.55,True,induce; induces; lesion
+9689744,1,orf virus,capra hircus,infection,0.55,True,induce; induces; lesion
+9689744,7,vaccinia virus,ovis aries,resistance,0.7,False,resistance
+9705389,8,cowpox virus,homo sapiens,infection,0.55,True,infect; infection
+9705389,8,cowpox virus,felis catus,infection,0.55,True,infect; infection
+9706551,5,myxoma virus,oryctolagus cuniculus,infection,0.85,False,cause; responsible for; disease
+9712031,3,vaccinia virus,mus musculus,unknown,0.0,False,
+9712031,6,vaccinia virus,homo sapiens,unknown,0.0,False,
+9721232,2,vaccinia virus,bos taurus,unknown,0.0,True,
+9721232,2,vaccinia virus,mus musculus,unknown,0.0,True,
+9721232,2,vaccinia virus,oryctolagus cuniculus,unknown,0.0,True,
+9721232,2,vaccinia virus,rattus norvegicus,unknown,0.0,True,
+9725795,1,cowpox virus,homo sapiens,unknown,0.0,True,
+9725795,1,cowpox virus,felis catus,unknown,0.0,True,
+9725795,2,vaccinia virus,homo sapiens,unknown,0.0,True,
+9725795,2,cowpox virus,homo sapiens,unknown,0.0,True,
+9732698,7,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected
+9733819,17,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected; infection; infection of
+9733819,21,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+9741332,2,vaccinia virus,mus musculus,infection,0.85,False,infect; infected
+9743560,3,vaccinia virus,mus musculus,infection,0.3,False,immunized
+9747733,6,vaccinia virus,felis catus,infection,0.85,False,infect; infected
+9769246,1,vaccinia virus,homo sapiens,infection,0.7,False,transmission
+9770431,3,vaccinia virus,homo sapiens,infection,0.4,True,cause
+9770431,3,myxoma virus,homo sapiens,infection,0.4,True,cause
+9770431,3,rabbitpox virus,homo sapiens,infection,0.4,True,cause
+9806017,5,vaccinia virus,rattus norvegicus,infection,0.3,False,immunization
+9811759,5,vaccinia virus,mus musculus,infection,0.85,False,induced; induce
+9837798,6,vaccinia virus,homo sapiens,infection,0.85,False,replication; propagation; spread; cause
+9857983,1,vaccinia virus,homo sapiens,infection,0.2,True,infect
+9857983,1,vaccinia virus,ovis aries,infection,0.2,True,infect
+9857983,1,vaccinia virus,capra hircus,infection,0.2,True,infect
+9857983,1,orf virus,homo sapiens,infection,0.2,True,infect
+9857983,1,orf virus,ovis aries,infection,0.2,True,infect
+9857983,1,orf virus,capra hircus,infection,0.2,True,infect
+9892640,4,vaccinia virus,homo sapiens,infection,0.0,True,growth
+9892640,4,vaccinia virus,mus musculus,infection,0.0,True,growth
+9917089,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+9917089,6,vaccinia virus,homo sapiens,unknown,0.0,False,
+9930187,1,orf virus,mus musculus,unknown,0.0,False,
+9930187,8,seal parapoxvirus,bos taurus,unknown,0.0,True,
+9930187,8,seal parapoxvirus,ovis aries,unknown,0.0,True,
+9987178,3,vaccinia virus,bos taurus,unknown,0.0,True,
+9987178,3,vaccinia virus,ovis aries,unknown,0.0,True,
+9987178,4,vaccinia virus,bos taurus,infection,0.3,False,inoculated
+9987178,5,vaccinia virus,bos taurus,unknown,0.0,False,
+9987178,11,vaccinia virus,bos taurus,resistance,0.3,False,inhibited
+9987178,13,vaccinia virus,bos taurus,unknown,0.0,False,
+10047584,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+10072559,7,vaccinia virus,mus musculus,infection,0.85,False,induced; induce; immunization
+10085412,1,vaccinia virus,mus musculus,unknown,0.0,False,
+10094205,3,vaccinia virus,mus musculus,unknown,0.0,False,
+10191189,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,causes; cause; disease
+10216456,1,camelpox virus,camelus dromedarius,infection,0.85,False,infect; infected
+10216456,5,camelpox virus,camelus dromedarius,infection,0.85,False,infect; infection
+10226615,2,cowpox virus,gallus gallus,infection,0.85,False,induced; induce; lesion
+10231757,7,ectromelia virus,mus musculus,infection,0.85,False,infect; infection
+10233932,6,vaccinia virus,sus scrofa,unknown,0.0,True,
+10233932,6,vaccinia virus,cavia porcellus,unknown,0.0,True,
+10329553,3,vaccinia virus,bos taurus,infection,0.55,True,infect; infected
+10329553,3,vaccinia virus,mus musculus,infection,0.55,True,infect; infected
+10353355,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+10359209,2,fowlpox virus,homo sapiens,resistance,0.5,False,restricted
+10359209,4,fowlpox virus,homo sapiens,infection,0.7,False,infect; culture; cultured
+10359209,10,fowlpox virus,homo sapiens,resistance,0.7,False,restricted
+10399068,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected; replicate
+10423130,2,vaccinia virus,bos taurus,unknown,0.0,False,
+10440063,1,cowpox virus,homo sapiens,unknown,0.0,True,
+10440063,1,cowpox virus,felis catus,unknown,0.0,True,
+10440063,3,cowpox virus,homo sapiens,unknown,0.0,True,
+10440063,3,cowpox virus,felis catus,unknown,0.0,True,
+10077638,1,orf virus,homo sapiens,unknown,0.0,True,
+10077638,1,orf virus,ovis aries,unknown,0.0,True,
+10077638,1,orf virus,capra hircus,unknown,0.0,True,
+9890036,6,swinepox virus,sus scrofa,infection,0.85,False,replication; virus replication; growth of; growth; culture
+9890036,8,swinepox virus,sus scrofa,infection,0.85,False,infect; infection; infection of
+9813035,2,orf virus,homo sapiens,infection,0.0,True,lesion
+9813035,2,orf virus,ovis aries,infection,0.0,True,lesion
+9813035,2,orf virus,capra hircus,infection,0.0,True,lesion
+9773469,6,orf virus,ovis aries,unknown,0.0,False,
+9725176,3,cowpox virus,felis catus,unknown,0.0,False,
+9656445,1,ectromelia virus,mus musculus,infection,0.85,False,infect; infection; causes; cause; disease
+10444338,8,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+10444338,9,myxoma virus,oryctolagus cuniculus,infection,0.85,False,pathogenic; pathogenicity
+10452370,4,vaccinia virus,sus scrofa,unknown,0.0,True,
+10452370,4,vaccinia virus,cavia porcellus,unknown,0.0,True,
+10452370,5,vaccinia virus,sus scrofa,infection,0.4,True,infect
+10452370,5,vaccinia virus,cavia porcellus,infection,0.4,True,infect
+10455347,2,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected
+10459650,3,cowpox virus,mus musculus,infection,0.85,False,infect; infection
+10485266,1,lumpy skin disease virus,bos taurus,infection,0.7,False,cause; disease
+10485266,8,vaccinia virus,ovis aries,infection,0.55,True,infect; infected
+10485266,8,orf virus,ovis aries,infection,0.55,True,infect; infected
+10493523,5,vaccinia virus,homo sapiens,unknown,0.0,False,
+10493523,8,vaccinia virus,mus musculus,unknown,0.0,False,
+10506402,2,variola virus,equus caballus,unknown,0.0,False,
+10519409,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+10542126,4,myxoma virus,oryctolagus cuniculus,infection,0.55,False,pathogenesis; lesion; clinical signs; inoculated
+10559323,2,vaccinia virus,mus musculus,unknown,0.0,False,
+10562494,8,myxoma virus,bos taurus,unknown,0.0,False,
+10614496,4,orf virus,ovis aries,unknown,0.0,False,
+10614496,6,orf virus,ovis aries,unknown,0.0,False,
+10627521,1,myxoma virus,oryctolagus cuniculus,infection,0.55,False,disease; immunization
+10627542,1,orf virus,ovis aries,unknown,0.0,False,
+10627542,4,orf virus,homo sapiens,unknown,0.0,False,
+10648181,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+10697892,11,vaccinia virus,mus musculus,infection,0.3,False,immunized
+10712805,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; lesion
+10738224,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+10748239,4,vaccinia virus,mus musculus,infection,0.85,False,induced; induce; immunization
+10749666,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+10754316,1,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected
+10775592,11,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection
+10829571,1,sheeppox virus,ovis aries,unknown,0.0,False,
+10844261,1,orf virus,ovis aries,infection,0.3,False,disease
+10883279,4,vaccinia virus,mus musculus,unknown,0.0,False,
+10930670,1,myxoma virus,oryctolagus cuniculus,infection,0.7,False,transmissible; disease
+10930670,2,myxoma virus,oryctolagus cuniculus,infection,0.7,False,transmissible; disease
+10941750,3,myxoma virus,sylvilagus bachmani,unknown,0.0,True,
+10941750,3,myxoma virus,oryctolagus cuniculus,unknown,0.0,True,
+10954546,2,ectromelia virus,mus musculus,infection,0.85,False,causes; cause
+10996645,1,fowlpox virus,bos taurus,unknown,0.0,True,
+10996645,1,fowlpox virus,ovis aries,unknown,0.0,True,
+10996645,1,fowlpox virus,capra hircus,unknown,0.0,True,
+10996645,1,vaccinia virus,bos taurus,unknown,0.0,True,
+10996645,1,vaccinia virus,ovis aries,unknown,0.0,True,
+10996645,1,vaccinia virus,capra hircus,unknown,0.0,True,
+11021596,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+11022792,2,orf virus,homo sapiens,infection,0.55,True,infect; transmissible
+11022792,2,orf virus,ovis aries,infection,0.55,True,infect; transmissible
+11022792,2,orf virus,capra hircus,infection,0.55,True,infect; transmissible
+11022792,5,orf virus,ovis aries,unknown,0.0,False,
+11022792,9,orf virus,ovis aries,unknown,0.0,False,
+11022792,10,orf virus,mus musculus,unknown,0.0,True,
+11022792,10,orf virus,ovis aries,unknown,0.0,True,
+11022792,11,orf virus,ovis aries,infection,0.85,False,infect; infected; infection; infection of
+11062038,1,myxoma virus,oryctolagus cuniculus,resistance,0.7,False,resistance
+11062038,3,myxoma virus,oryctolagus cuniculus,resistance,0.7,False,resistance
+11097303,1,vaccinia virus,bos taurus,unknown,0.0,True,
+11097303,1,vaccinia virus,canis lupus familiaris,unknown,0.0,True,
+11097303,4,vaccinia virus,mus musculus,unknown,0.0,False,
+11107620,4,sheeppox virus,ovis aries,unknown,0.0,False,
+11145885,1,cowpox virus,homo sapiens,unknown,0.0,True,
+11145885,1,cowpox virus,mus musculus,unknown,0.0,True,
+11145885,1,ectromelia virus,homo sapiens,unknown,0.0,True,
+11145885,1,ectromelia virus,mus musculus,unknown,0.0,True,
+11145885,4,cowpox virus,homo sapiens,unknown,0.0,True,
+11145885,4,cowpox virus,mus musculus,unknown,0.0,True,
+11145885,4,ectromelia virus,homo sapiens,unknown,0.0,True,
+11145885,4,ectromelia virus,mus musculus,unknown,0.0,True,
+11155357,1,variola virus,homo sapiens,infection,0.85,False,infect; infection; virus infection
+11166895,3,vaccinia virus,mus musculus,infection,0.85,False,infect; infection
+11312341,3,orf virus,ovis aries,infection,0.55,True,causes; cause; disease
+11312341,3,orf virus,capra hircus,infection,0.55,True,causes; cause; disease
+11349983,1,lumpy skin disease virus,bos taurus,infection,0.85,False,infect; infected; transmission; susceptible; disease
+11349983,2,lumpy skin disease virus,bos taurus,infection,0.85,False,infect; infected; transmit; susceptible; lesion
+11368335,4,vaccinia virus,mus musculus,infection,0.85,False,infect; infected
+11369757,2,myxoma virus,oryctolagus cuniculus,infection,0.85,False,induced; induce
+11369885,1,myxoma virus,oryctolagus cuniculus,infection,0.3,False,disease
+11369885,9,orf virus,oryctolagus cuniculus,infection,0.85,False,infect; infected; infection
+11384521,1,monkeypox virus,homo sapiens,infection,0.55,True,spread; susceptible; cause; disease
+11384521,1,variola virus,homo sapiens,infection,0.55,True,spread; susceptible; cause; disease
+11413334,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+11435593,1,lumpy skin disease virus,bos taurus,infection,0.3,False,disease
+11443914,3,vaccinia virus,bos taurus,infection,0.3,False,growth
+11453925,1,monkeypox virus,homo sapiens,unknown,0.0,True,
+11453925,1,cowpox virus,homo sapiens,unknown,0.0,True,
+11453925,1,variola virus,homo sapiens,unknown,0.0,True,
+11453925,2,cowpox virus,homo sapiens,infection,0.85,False,infect; infection; cause
+11499923,1,vaccinia virus,bos taurus,infection,0.85,False,infect; infected
+11504419,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+11514717,2,ectromelia virus,mus musculus,infection,0.7,False,induce
+11559827,1,molluscum contagiosum virus,homo sapiens,infection,0.85,False,causes; cause
+11585094,1,lumpy skin disease virus,ovis aries,infection,0.3,False,disease
+11676616,9,orf virus,ovis aries,infection,0.85,False,infect; infection; infection of; virus infection
+11687905,4,vaccinia virus,homo sapiens,infection,0.4,True,growth of; growth; immunized
+11687905,4,vaccinia virus,mus musculus,infection,0.4,True,growth of; growth; immunized
+11730927,1,orf virus,ovis aries,infection,0.85,False,infect; infected; infection; lesion
+11733513,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+11734207,1,monkeypox virus,homo sapiens,infection,0.55,True,transmission; causes; cause; disease
+11734207,1,variola virus,homo sapiens,infection,0.55,True,transmission; causes; cause; disease
+11734207,2,monkeypox virus,homo sapiens,infection,0.7,False,causing; disease; outbreak
+11740739,3,vaccinia virus,mus musculus,infection,0.3,False,immunization
+11040094,1,sheeppox virus,ovis aries,infection,0.55,False,lesion; culture
+10802292,1,orf virus,ovis aries,infection,0.85,False,infect; infection
+10802292,2,orf virus,ovis aries,unknown,0.0,False,
+10802292,11,orf virus,ovis aries,infection,0.85,False,infect; infection; lesion; titres
+10802292,12,orf virus,ovis aries,infection,0.85,False,infect; infected; replication; viral replication
+10705388,1,cowpox virus,mus musculus,infection,0.85,False,infect; infected; infection; virus infection; transmitted; transmit; disease
+10584336,1,cowpox virus,apodemus sylvaticus,infection,0.55,True,infect; infection; virus infection; transmission; susceptible
+10584336,1,cowpox virus,mus musculus,infection,0.55,True,infect; infected; infection; virus infection; transmission; susceptible
+10584336,1,cowpox virus,myodes glareolus,infection,0.55,True,infect; infected; infection; virus infection; transmission; susceptible
+10500212,1,molluscum contagiosum virus,homo sapiens,infection,0.85,False,causes; cause; lesion
+10486159,1,orf virus,ovis aries,infection,0.85,False,infect; infected
+10486159,5,orf virus,ovis aries,unknown,0.0,False,
+11742030,1,monkeypox virus,macaca fascicularis,unknown,0.0,False,
+11742030,14,monkeypox virus,mus musculus,unknown,0.0,True,
+11742030,14,monkeypox virus,oryctolagus cuniculus,unknown,0.0,True,
+11742030,14,vaccinia virus,mus musculus,unknown,0.0,True,
+11742030,14,vaccinia virus,oryctolagus cuniculus,unknown,0.0,True,
+11744431,1,orf virus,ovis aries,unknown,0.0,True,
+11744431,1,orf virus,capra hircus,unknown,0.0,True,
+11744431,2,orf virus,homo sapiens,infection,0.55,True,causes; cause; lesion
+11744431,2,orf virus,ovis aries,infection,0.55,True,causes; cause; lesion
+11744431,2,orf virus,capra hircus,infection,0.55,True,causes; cause; lesion
+11752160,1,molluscum contagiosum virus,homo sapiens,infection,0.85,False,induced; induce
+11752168,1,swinepox virus,sus scrofa,infection,0.3,False,disease
+11782922,11,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected; lesion
+11782922,11,vaccinia virus,oryctolagus cuniculus,infection,0.55,True,infect; infected; lesion
+11808015,4,variola virus,homo sapiens,infection,0.4,True,cause
+11808015,4,variola virus,equus caballus,infection,0.4,True,cause
+11808015,6,cowpox virus,bos taurus,infection,0.3,False,disease
+11808015,7,variola virus,homo sapiens,infection,0.85,False,infect; infection
+11808015,10,cowpox virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+11808015,10,cowpox virus,felis catus,infection,0.55,True,infect; infection; virus infection
+11842259,4,vaccinia virus,mus musculus,unknown,0.0,False,
+11861064,5,vaccinia virus,oryctolagus cuniculus,unknown,0.0,False,
+11861858,2,myxoma virus,oryctolagus cuniculus,infection,0.7,False,responsible for
+11878896,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+11911596,2,orf virus,ovis aries,infection,0.0,True,disease
+11911596,2,orf virus,capra hircus,infection,0.0,True,disease
+11932387,4,vaccinia virus,mus musculus,infection,0.6,False,transmission; immunized
+11959564,8,cowpox virus,mus musculus,infection,0.85,False,infect; infected
+11959564,9,cowpox virus,mus musculus,infection,0.85,False,infect; infection; virus infection
+11961259,1,orf virus,homo sapiens,infection,0.0,True,lesion
+11961259,1,orf virus,ovis aries,infection,0.0,True,lesion
+11961259,1,orf virus,capra hircus,infection,0.0,True,lesion
+11961259,4,orf virus,mus musculus,unknown,0.0,False,
+11961259,8,orf virus,homo sapiens,unknown,0.0,False,
+11961259,9,orf virus,ovis aries,unknown,0.0,False,
+11983261,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+11983264,5,vaccinia virus,mus musculus,infection,0.85,False,induce; induces; immunization
+12002554,1,lumpy skin disease virus,bos taurus,infection,0.85,False,infect; infection; disease
+12002554,5,lumpy skin disease virus,bos taurus,infection,0.55,False,disease; clinical disease
+12021338,1,sheeppox virus,ovis aries,infection,0.0,True,disease
+12021338,1,sheeppox virus,capra hircus,infection,0.0,True,disease
+12021338,1,goatpox virus,ovis aries,infection,0.0,True,disease
+12021338,1,goatpox virus,capra hircus,infection,0.0,True,disease
+12021338,8,sheeppox virus,bos taurus,infection,0.3,False,host range
+12034095,3,lumpy skin disease virus,bos taurus,infection,0.3,False,disease
+12057600,1,myxoma virus,oryctolagus cuniculus,infection,0.7,False,responsible for
+12057600,2,myxoma virus,felis catus,infection,0.7,False,pathogenic
+12057600,4,myxoma virus,felis catus,infection,0.6,False,infect; infected
+12057600,5,myxoma virus,felis catus,infection,0.3,False,disease
+12057600,6,myxoma virus,felis catus,infection,0.7,False,transmission
+12057600,7,myxoma virus,felis catus,unknown,0.0,False,
+12072518,5,vaccinia virus,macaca mulatta,unknown,0.0,False,
+12081009,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,causes; cause; disease
+12081009,2,myxoma virus,sylvilagus brasiliensis,infection,0.55,True,causes; cause; disease
+12081009,2,myxoma virus,oryctolagus cuniculus,infection,0.55,True,causes; cause; disease
+12081009,6,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection
+12081009,7,myxoma virus,oryctolagus cuniculus,resistance,0.7,False,resistance
+12088830,4,vaccinia virus,bos taurus,infection,0.4,True,replication; disease
+12088830,4,vaccinia virus,sus scrofa,infection,0.4,True,replication; disease
+12097563,4,vaccinia virus,mus musculus,unknown,0.0,False,
+12097563,6,vaccinia virus,mus musculus,unknown,0.0,False,
+12127941,10,vaccinia virus,homo sapiens,unknown,0.0,False,
+12181449,4,vaccinia virus,homo sapiens,unknown,0.0,False,
+12212730,1,pseudocowpox virus,bos taurus,infection,0.7,False,susceptibility
+12235215,2,variola virus,homo sapiens,infection,0.55,True,causes; cause; disease
+12235215,2,ectromelia virus,homo sapiens,infection,0.55,True,causes; cause; disease
+12297324,1,orf virus,homo sapiens,infection,0.55,True,causes; cause; disease
+12297324,1,orf virus,ovis aries,infection,0.55,True,causes; cause; disease
+12297324,1,orf virus,capra hircus,infection,0.55,True,causes; cause; disease
+12297324,4,orf virus,ovis aries,infection,0.85,False,infect; infection; lesion
+12297325,2,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+12297325,3,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected
+12297325,6,myxoma virus,oryctolagus cuniculus,resistance,0.7,False,resistant
+12297325,7,myxoma virus,oryctolagus cuniculus,infection,0.85,False,susceptibility; pathogenic
+12355360,4,vaccinia virus,mus musculus,infection,0.3,False,immunized
+12457984,1,orf virus,homo sapiens,infection,0.55,True,causes; cause; lesion
+12457984,1,orf virus,ovis aries,infection,0.55,True,causes; cause; lesion
+12457984,1,orf virus,capra hircus,infection,0.55,True,causes; cause; lesion
+12486029,2,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected
+12486029,5,vaccinia virus,gallus gallus,infection,0.85,False,infect; infected
+12498670,1,cowpox virus,rattus norvegicus,infection,0.3,False,lesion
+12498670,2,cowpox virus,rattus norvegicus,unknown,0.0,False,
+12498670,3,cowpox virus,homo sapiens,infection,0.4,True,transmission
+12498670,3,cowpox virus,rattus norvegicus,infection,0.4,True,transmission
+12562331,2,vaccinia virus,bos taurus,unknown,0.0,True,
+12562331,2,fowlpox virus,bos taurus,unknown,0.0,True,
+12607106,5,orf virus,ovis aries,unknown,0.0,False,
+12613753,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+12613753,3,myxoma virus,oryctolagus cuniculus,infection,0.85,False,susceptible; susceptibility
+12613755,1,myxoma virus,oryctolagus cuniculus,infection,0.7,False,spread
+12625512,1,ectromelia virus,mus musculus,unknown,0.0,False,
+12625512,4,vaccinia virus,mus musculus,infection,0.7,False,replication
+12669378,1,variola virus,homo sapiens,unknown,0.0,False,
+12692274,1,orf virus,homo sapiens,infection,0.55,True,induce; induces; lesion
+12692274,1,orf virus,ovis aries,infection,0.55,True,induce; induces; lesion
+12692274,1,orf virus,capra hircus,infection,0.55,True,induce; induces; lesion
+12692274,4,orf virus,mus musculus,unknown,0.0,False,
+12692274,9,orf virus,mus musculus,infection,0.85,False,induced; induce; culture; cultured
+12728678,1,variola virus,homo sapiens,infection,0.85,False,transmission; cause
+12734406,5,myxoma virus,oryctolagus cuniculus,infection,0.7,False,pathogenic
+12743287,3,vaccinia virus,macaca mulatta,infection,0.7,False,replication
+12782365,1,orf virus,capra hircus,infection,0.3,False,lesion
+12782365,5,pseudocowpox virus,homo sapiens,unknown,0.0,True,
+12782365,5,bovine papular stomatitis virus,homo sapiens,unknown,0.0,True,
+12782365,7,orf virus,capra hircus,infection,0.85,False,susceptibility; induced; induce; lesion
+12820184,2,vaccinia virus,bos taurus,infection,0.4,True,causing
+12820184,2,vaccinia virus,mus musculus,infection,0.4,True,causing
+12820184,2,ectromelia virus,bos taurus,infection,0.4,True,causing
+12820184,2,ectromelia virus,mus musculus,infection,0.4,True,causing
+12864968,4,vaccinia virus,mus musculus,infection,0.85,False,infect; infected
+12867628,4,lumpy skin disease virus,mus musculus,unknown,0.0,True,
+12867628,4,lumpy skin disease virus,oryctolagus cuniculus,unknown,0.0,True,
+12885892,3,vaccinia virus,mus musculus,unknown,0.0,False,
+12898638,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+12933572,2,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected
+12960315,3,vaccinia virus,mus musculus,infection,0.7,False,growth of; growth; immunization
+13416474,3,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+13416474,6,myxoma virus,oryctolagus cuniculus,unknown,0.0,True,
+13416474,6,myxoma virus,sus scrofa,unknown,0.0,True,
+13895287,1,vaccinia virus,sus scrofa,infection,0.55,True,infect; infection; experimental infection; sensitivity
+13895287,1,vaccinia virus,cavia porcellus,infection,0.55,True,infect; infection; experimental infection; sensitivity
+14043336,1,pseudocowpox virus,bos taurus,infection,0.55,False,lesion; culture
+14339266,5,vaccinia virus,mus musculus,infection,0.85,False,infect; infected
+14507312,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+14522932,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+14529828,7,vaccinia virus,mus musculus,infection,0.3,False,immunization
+14535541,1,orf virus,homo sapiens,infection,0.3,False,disease
+14535541,3,orf virus,capra hircus,unknown,0.0,False,
+14535541,7,orf virus,capra hircus,infection,0.3,False,lesion
+14535541,10,orf virus,ovis aries,infection,0.3,False,lesion
+14535541,11,orf virus,capra hircus,unknown,0.0,False,
+14535541,12,orf virus,ovis aries,unknown,0.0,False,
+14535541,13,orf virus,capra hircus,infection,0.7,False,susceptibility
+14557287,1,vaccinia virus,homo sapiens,infection,0.55,True,infect; infection; virus infection; culture
+14557287,1,variola virus,homo sapiens,infection,0.55,True,infect; infection; virus infection; culture
+14557287,1,cowpox virus,homo sapiens,infection,0.55,True,infect; infection; virus infection; culture
+14557287,1,orf virus,homo sapiens,infection,0.55,True,infect; infection; virus infection; culture
+14557287,1,molluscum contagiosum virus,homo sapiens,infection,0.55,True,infect; infection; virus infection; culture
+14609625,1,swinepox virus,sus scrofa,infection,0.6,False,infect; host range
+14628995,2,myxoma virus,oryctolagus cuniculus,infection,0.35,False,susceptible; disease
+14638779,4,vaccinia virus,bos taurus,unknown,0.0,False,
+14671098,1,orf virus,bos taurus,infection,0.0,True,disease
+14671098,1,bovine papular stomatitis virus,bos taurus,infection,0.0,True,disease
+14671098,2,orf virus,ovis aries,unknown,0.0,True,
+14671098,2,orf virus,capra hircus,unknown,0.0,True,
+14671101,3,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection; infection of; replication
+14677686,1,lumpy skin disease virus,bos taurus,infection,0.4,True,cause; disease
+14677686,1,lumpy skin disease virus,ovis aries,infection,0.4,True,cause; disease
+14677686,1,lumpy skin disease virus,capra hircus,infection,0.4,True,cause; disease
+14677686,1,sheeppox virus,bos taurus,infection,0.4,True,cause; disease
+14677686,1,sheeppox virus,ovis aries,infection,0.4,True,cause; disease
+14677686,1,sheeppox virus,capra hircus,infection,0.4,True,cause; disease
+14677686,3,lumpy skin disease virus,bos taurus,infection,0.4,True,causing; disease
+14677686,3,lumpy skin disease virus,ovis aries,infection,0.4,True,causing; disease
+14677686,3,lumpy skin disease virus,capra hircus,infection,0.4,True,causing; disease
+14677686,3,sheeppox virus,bos taurus,infection,0.4,True,causing; disease
+14677686,3,sheeppox virus,ovis aries,infection,0.4,True,causing; disease
+14677686,3,sheeppox virus,capra hircus,infection,0.4,True,causing; disease
+14720564,1,monkeypox virus,homo sapiens,unknown,0.0,False,
+14720564,4,monkeypox virus,homo sapiens,unknown,0.0,False,
+14720564,5,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+14720564,5,variola virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+14720564,6,monkeypox virus,homo sapiens,unknown,0.0,False,
+14734759,5,vaccinia virus,homo sapiens,unknown,0.0,True,
+14734759,5,vaccinia virus,mus musculus,unknown,0.0,True,
+14734759,7,vaccinia virus,mus musculus,infection,0.3,False,inoculated
+14734759,8,vaccinia virus,homo sapiens,unknown,0.0,True,
+14734759,8,vaccinia virus,mus musculus,unknown,0.0,True,
+14734759,9,vaccinia virus,mus musculus,unknown,0.0,False,
+14735404,3,variola virus,homo sapiens,unknown,0.0,False,
+14963153,2,myxoma virus,oryctolagus cuniculus,infection,0.7,False,responsible for
+15019287,2,vaccinia virus,homo sapiens,infection,0.4,True,replication
+15019287,2,vaccinia virus,mus musculus,infection,0.4,True,replication
+15039095,1,vaccinia virus,mus musculus,infection,0.85,False,infect; infection
+15039095,2,vaccinia virus,mus musculus,infection,0.85,False,infect; infection
+15039095,6,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected; infection; virus infection; replication; viral replication
+15039095,6,vaccinia virus,mus musculus,infection,0.55,True,infect; infected; infection; virus infection; replication; viral replication
+15043161,1,cowpox virus,mus musculus,infection,0.55,True,infect; infection; culture
+15043161,1,monkeypox virus,mus musculus,infection,0.55,True,infect; infection; culture
+15043161,1,variola virus,mus musculus,infection,0.55,True,infect; infection; culture
+15043161,8,cowpox virus,mus musculus,infection,0.85,False,infect; infection; infection of
+15051092,9,variola virus,homo sapiens,infection,0.7,False,responsible for; disease
+15084399,1,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection; virus infection
+15105546,4,ectromelia virus,homo sapiens,unknown,0.0,True,
+15105546,4,ectromelia virus,mus musculus,unknown,0.0,True,
+15105546,6,molluscum contagiosum virus,homo sapiens,unknown,0.0,False,
+15105546,7,variola virus,homo sapiens,infection,0.3,False,host range
+15109408,1,monkeypox virus,homo sapiens,unknown,0.0,False,
+15109408,3,monkeypox virus,canis lupus familiaris,unknown,0.0,False,
+15109408,7,monkeypox virus,homo sapiens,infection,0.7,False,transmission
+15109408,8,monkeypox virus,canis lupus familiaris,infection,0.85,False,infect; infection; transmission; susceptible; cause; pathogenesis
+15163726,5,vaccinia virus,mus musculus,infection,0.85,False,induced; induce; immunized
+15166422,6,vaccinia virus,mus musculus,infection,0.85,False,infect; infection; virus infection
+15193916,4,variola virus,homo sapiens,infection,0.4,True,cause
+15193916,4,variola virus,mus musculus,infection,0.4,True,cause
+15196215,2,vaccinia virus,bos taurus,unknown,0.0,True,
+15196215,2,fowlpox virus,bos taurus,unknown,0.0,True,
+15215685,1,sheeppox virus,capra hircus,infection,0.3,False,disease
+15215685,5,sheeppox virus,capra hircus,unknown,0.0,False,
+15215685,6,lumpy skin disease virus,ovis aries,infection,0.0,True,disease
+15215685,6,lumpy skin disease virus,capra hircus,infection,0.0,True,disease
+15218176,4,vaccinia virus,mus musculus,infection,0.3,False,immunized
+15241965,1,sheeppox virus,ovis aries,unknown,0.0,False,
+15280483,5,vaccinia virus,mus musculus,infection,0.3,False,immunized
+15351483,1,orf virus,ovis aries,infection,0.0,True,disease
+15351483,1,orf virus,capra hircus,infection,0.0,True,disease
+15367590,8,vaccinia virus,mus musculus,infection,0.85,False,induced; induce; immunization
+15455686,1,ectromelia virus,rattus norvegicus,unknown,0.0,False,
+15477589,3,variola virus,homo sapiens,infection,0.3,False,disease
+15477589,4,variola virus,macaca fascicularis,unknown,0.0,False,
+15477589,12,variola virus,homo sapiens,unknown,0.0,False,
+15477590,1,variola virus,homo sapiens,unknown,0.0,False,
+15477590,3,variola virus,macaca fascicularis,infection,0.3,False,pathogenesis
+15483462,6,vaccinia virus,mus musculus,infection,0.85,False,infect; infection
+15498157,2,monkeypox virus,ictidomys tridecemlineatus,infection,0.85,False,infect; infected
+15498157,7,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+15498157,7,variola virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+15531037,1,myxoma virus,oryctolagus cuniculus,infection,0.3,False,disease
+15531037,3,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+15531037,5,myxoma virus,oryctolagus cuniculus,infection,0.3,False,disease
+15573951,1,myxoma virus,oryctolagus cuniculus,infection,0.3,False,disease
+15573951,4,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+15643273,1,vaccinia virus,homo sapiens,unknown,0.0,True,
+15643273,1,vaccinia virus,mus musculus,unknown,0.0,True,
+15646056,1,orf virus,ovis aries,infection,0.4,True,causal agent
+15646056,1,orf virus,capra hircus,infection,0.4,True,causal agent
+15647345,7,vaccinia virus,homo sapiens,infection,0.0,True,immunized
+15647345,7,vaccinia virus,mus musculus,infection,0.0,True,immunized
+15647345,10,vaccinia virus,homo sapiens,infection,0.3,False,immunization
+15687020,5,vaccinia virus,homo sapiens,unknown,0.0,False,
+15719613,7,sheeppox virus,ovis aries,unknown,0.0,False,
+15725437,9,lumpy skin disease virus,bos taurus,infection,0.55,False,disease; clinical signs
+15731219,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+15784144,5,sheeppox virus,ovis aries,infection,0.85,False,infect; causes; cause; disease
+15784883,4,vaccinia virus,mus musculus,unknown,0.0,False,
+15811653,5,lumpy skin disease virus,mus musculus,unknown,0.0,False,
+15828843,3,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected
+15828843,3,cowpox virus,homo sapiens,infection,0.55,True,infect; infected
+15829191,1,monkeypox virus,cynomys ludovicianus,infection,0.55,True,infect; infection; infection of; experimental infection
+15829191,1,monkeypox virus,canis lupus familiaris,infection,0.55,True,infect; infection; infection of; experimental infection
+15829191,8,monkeypox virus,canis lupus familiaris,infection,0.85,False,infect; infected; transmit; susceptible; contact
+15849197,3,vaccinia virus,homo sapiens,unknown,0.0,True,
+15849197,3,vaccinia virus,bos taurus,unknown,0.0,True,
+15857991,1,myxoma virus,bos taurus,unknown,0.0,False,
+15857991,2,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; infection of; replication; virus replication; susceptible
+15857991,4,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected
+15857991,5,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected
+15857991,6,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected; infection; pathogenesis; lesion
+15861890,1,sheeppox virus,ovis aries,infection,0.3,False,outbreak
+15881224,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+15914220,3,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; infection of; replication; virus replication; susceptible
+15914220,6,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected
+15914220,7,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; pathogenesis
+15919885,1,vaccinia virus,homo sapiens,infection,0.7,False,replication
+15919938,2,vaccinia virus,homo sapiens,infection,0.4,True,replication
+15919938,2,variola virus,homo sapiens,infection,0.4,True,replication
+15919938,3,monkeypox virus,macaca fascicularis,unknown,0.0,False,
+15919938,4,monkeypox virus,homo sapiens,unknown,0.0,True,
+15919938,4,variola virus,homo sapiens,unknown,0.0,True,
+15931293,1,variola virus,homo sapiens,unknown,0.0,False,
+15931293,3,variola virus,homo sapiens,unknown,0.0,False,
+16023693,2,monkeypox virus,macaca fascicularis,unknown,0.0,False,
+16023693,5,monkeypox virus,homo sapiens,unknown,0.0,False,
+16023693,6,monkeypox virus,homo sapiens,unknown,0.0,False,
+16050510,3,orf virus,homo sapiens,unknown,0.0,True,
+16050510,3,orf virus,meleagris gallopavo,unknown,0.0,True,
+16050510,6,orf virus,homo sapiens,infection,0.3,False,lesion
+16051247,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+16051247,3,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; virus infection
+16051445,2,cowpox virus,homo sapiens,infection,0.55,True,induce; cause; disease
+16051445,2,cowpox virus,bos taurus,infection,0.55,True,induce; cause; disease
+16051445,2,variola virus,homo sapiens,infection,0.55,True,induce; cause; disease
+16051445,2,variola virus,bos taurus,infection,0.55,True,induce; cause; disease
+16104522,1,cowpox virus,mus musculus,infection,0.85,False,infect; infected
+16113600,5,vaccinia virus,mus musculus,unknown,0.0,False,
+16113600,9,vaccinia virus,mus musculus,unknown,0.0,False,
+16137133,1,lumpy skin disease virus,bos taurus,infection,0.3,False,disease
+16140750,1,variola virus,homo sapiens,unknown,0.0,False,
+16140750,2,vaccinia virus,homo sapiens,unknown,0.0,True,
+16140750,2,variola virus,homo sapiens,unknown,0.0,True,
+16140750,5,vaccinia virus,homo sapiens,unknown,0.0,False,
+16140750,6,vaccinia virus,mus musculus,unknown,0.0,False,
+16140750,9,vaccinia virus,mus musculus,infection,0.7,False,pathogenic; immunized
+16140750,11,vaccinia virus,mus musculus,unknown,0.0,False,
+16143041,2,orf virus,ovis aries,infection,0.4,True,cause; disease
+16143041,2,orf virus,capra hircus,infection,0.4,True,cause; disease
+16143041,4,orf virus,ovis aries,infection,0.4,True,cause
+16143041,4,orf virus,capra hircus,infection,0.4,True,cause
+16143041,4,orf virus,rangifer tarandus,infection,0.4,True,cause
+16146796,3,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; viral infection
+16181751,3,swinepox virus,felis catus,unknown,0.0,False,
+16181751,4,swinepox virus,sus scrofa,infection,0.4,True,replication
+16181751,4,swinepox virus,felis catus,infection,0.4,True,replication
+16185739,2,myxoma virus,oryctolagus cuniculus,infection,0.7,False,causing
+16186218,1,variola virus,mus musculus,infection,0.4,True,cause
+16186218,1,monkeypox virus,mus musculus,infection,0.4,True,cause
+16186218,1,ectromelia virus,mus musculus,infection,0.4,True,cause
+16186219,1,monkeypox virus,homo sapiens,infection,0.85,False,infect; infected; outbreak
+16186219,3,monkeypox virus,homo sapiens,infection,0.85,False,pathogenic; pathogenicity; disease; outbreak
+16186219,5,monkeypox virus,homo sapiens,infection,0.85,False,pathogenic; pathogenicity; cause
+16189015,7,vaccinia virus,mus musculus,infection,0.85,False,infect; infection
+16189015,8,vaccinia virus,mus musculus,infection,0.85,False,infect; infection
+16189015,9,ectromelia virus,mus musculus,infection,0.85,False,infect; infection
+16189015,12,vaccinia virus,mus musculus,infection,0.85,False,induced; induce; lesion; inoculated
+16227218,1,vaccinia virus,oryctolagus cuniculus,unknown,0.0,True,
+16227218,1,rabbitpox virus,oryctolagus cuniculus,unknown,0.0,True,
+16246258,2,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection; induced; induce
+16253270,3,camelpox virus,camelus dromedarius,unknown,0.0,False,
+16256161,2,variola virus,homo sapiens,infection,0.85,False,infect; infection; virus infection
+16256161,5,ectromelia virus,mus musculus,infection,0.85,False,infect; infection; virus infection; susceptible
+16275790,1,monkeypox virus,homo sapiens,unknown,0.0,True,
+16275790,1,monkeypox virus,canis lupus familiaris,unknown,0.0,True,
+16306421,1,myxoma virus,oryctolagus cuniculus,infection,0.7,False,induce
+16311730,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+16311731,3,vaccinia virus,mus musculus,unknown,0.0,False,
+16313358,2,vaccinia virus,mus musculus,infection,0.3,False,immunized
+16328132,3,cetacean poxvirus 1,tursiops aduncus,infection,0.0,True,lesion
+16328132,3,cetacean poxvirus 1,stenella coeruleoalba,infection,0.0,True,lesion
+16328132,3,cetacean poxvirus 1,tursiops truncatus,infection,0.0,True,lesion
+16328132,3,cetacean poxvirus 1,steno bredanensis,infection,0.0,True,lesion
+16341204,4,monkeypox virus,macaca fascicularis,infection,0.55,True,infect; infection; infection of
+16341204,4,variola virus,macaca fascicularis,infection,0.55,True,infect; infection; infection of
+16341204,5,monkeypox virus,homo sapiens,infection,0.55,True,causes; cause; disease
+16341204,5,variola virus,homo sapiens,infection,0.55,True,causes; cause; disease
+16341204,7,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection
+16341204,7,variola virus,homo sapiens,infection,0.55,True,infect; infection
+16359238,5,vaccinia virus,homo sapiens,unknown,0.0,False,
+16387342,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+16387677,1,vaccinia virus,mus musculus,infection,0.85,False,induced; induce
+16407491,1,sheeppox virus,ovis aries,infection,0.85,False,infect; infected
+16407491,2,sheeppox virus,ovis aries,infection,0.3,False,lesion
+16409123,1,vaccinia virus,macaca mulatta,infection,0.85,False,infect; infection
+16427982,1,variola virus,homo sapiens,infection,0.55,True,infect; infection
+16427982,1,cowpox virus,homo sapiens,infection,0.55,True,infect; infection
+16430938,8,vaccinia virus,mus musculus,infection,0.85,False,infect; infection
+16437055,1,orf virus,ovis aries,unknown,0.0,True,
+16437055,1,orf virus,capra hircus,unknown,0.0,True,
+16437055,2,orf virus,homo sapiens,infection,0.85,False,infect; infected; infection; lesion; contact
+16437055,3,orf virus,homo sapiens,infection,0.85,False,infect; infection; lesion
+16437055,5,orf virus,homo sapiens,infection,0.85,False,infect; infection; virus infection
+16442580,1,myxoma virus,oryctolagus cuniculus,infection,0.7,False,susceptible; pathogenesis
+16442580,5,myxoma virus,oryctolagus cuniculus,infection,0.5,False,cause
+16386383,1,orf virus,ovis aries,infection,0.85,False,infect; infection; virus infection; disease
+16502284,3,vaccinia virus,homo sapiens,infection,0.7,False,replication
+16513490,2,molluscum contagiosum virus,meleagris gallopavo,infection,0.3,False,lesion
+16304144,1,orf virus,homo sapiens,infection,0.55,True,causes; cause
+16304144,1,orf virus,ovis aries,infection,0.55,True,causes; cause
+16304144,1,orf virus,capra hircus,infection,0.55,True,causes; cause
+16304144,2,orf virus,homo sapiens,infection,0.3,False,culture
+16304144,3,orf virus,homo sapiens,unknown,0.0,True,
+16304144,3,orf virus,ovis aries,unknown,0.0,True,
+16304144,8,orf virus,homo sapiens,unknown,0.0,False,
+16517741,3,monkeypox virus,homo sapiens,infection,0.85,False,infect; infection; natural infection; outbreak
+16595141,2,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection
+16596402,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; virus infection; causes; cause; disease
+16596402,2,myxoma virus,homo sapiens,unknown,0.0,False,
+16054706,1,yaba monkey tumor virus,homo sapiens,infection,0.4,True,infect; disease
+16054706,1,tanapox virus,homo sapiens,infection,0.4,True,infect; disease
+16699145,9,orf virus,cervus elaphus,unknown,0.0,True,
+16699145,9,pseudocowpox virus,cervus elaphus,unknown,0.0,True,
+16699145,9,bovine papular stomatitis virus,cervus elaphus,unknown,0.0,True,
+16458357,2,sheeppox virus,ovis aries,infection,0.7,False,infect; disease
+16782702,3,tanapox virus,homo sapiens,unknown,0.0,True,
+16782702,3,tanapox virus,oryctolagus cuniculus,unknown,0.0,True,
+16782702,5,swinepox virus,sus scrofa,unknown,0.0,False,
+16794222,3,orf virus,homo sapiens,infection,0.0,True,growth
+16794222,3,orf virus,mus musculus,infection,0.0,True,growth
+16809330,2,vaccinia virus,homo sapiens,infection,0.2,True,replication
+16809330,2,vaccinia virus,mus musculus,infection,0.2,True,replication
+16870262,3,myxoma virus,mus musculus,infection,0.55,True,infect; infected; induced; induce
+16870262,3,myxoma virus,oryctolagus cuniculus,infection,0.55,True,infect; infected; induced; induce
+16870262,3,ectromelia virus,mus musculus,infection,0.55,True,infect; infected; induced; induce
+16870262,3,ectromelia virus,oryctolagus cuniculus,infection,0.55,True,infect; infected; induced; induce
+16870311,2,lumpy skin disease virus,mus musculus,infection,0.3,False,disease
+16870311,6,sheeppox virus,ovis aries,unknown,0.0,False,
+16950548,3,vaccinia virus,mus musculus,infection,0.55,True,infect; infection; replicating; induced; induce
+16950548,3,variola virus,mus musculus,infection,0.55,True,infect; infection; replicating; induced; induce
+16968926,1,vaccinia virus,bos taurus,infection,0.7,False,cause; disease; outbreak
+17030850,1,orf virus,ovis aries,infection,0.4,True,infect
+17030850,1,orf virus,capra hircus,infection,0.4,True,infect
+17030850,3,orf virus,homo sapiens,infection,0.85,False,infect; infection; susceptible
+17030850,5,orf virus,homo sapiens,infection,0.55,False,culture; cultured
+17030850,8,orf virus,homo sapiens,unknown,0.0,False,
+17042332,1,cowpox virus,homo sapiens,infection,0.55,True,replication; virus replication
+17042332,1,vaccinia virus,homo sapiens,infection,0.55,True,replication; virus replication
+17062140,3,vaccinia virus,homo sapiens,unknown,0.0,True,
+17062140,3,variola virus,homo sapiens,unknown,0.0,True,
+17070121,2,variola virus,homo sapiens,infection,0.85,False,infect; infecting
+17070121,11,cowpox virus,homo sapiens,unknown,0.0,True,
+17070121,11,cowpox virus,mus musculus,unknown,0.0,True,
+17070121,11,cowpox virus,oryctolagus cuniculus,unknown,0.0,True,
+17070121,11,monkeypox virus,homo sapiens,unknown,0.0,True,
+17070121,11,monkeypox virus,mus musculus,unknown,0.0,True,
+17070121,11,monkeypox virus,oryctolagus cuniculus,unknown,0.0,True,
+17070121,11,variola virus,homo sapiens,unknown,0.0,True,
+17070121,11,variola virus,mus musculus,unknown,0.0,True,
+17070121,11,variola virus,oryctolagus cuniculus,unknown,0.0,True,
+17070121,12,variola virus,mus musculus,infection,0.85,False,induced; induce
+17070121,13,cowpox virus,mus musculus,infection,0.55,True,induced; induce
+17070121,13,monkeypox virus,mus musculus,infection,0.55,True,induced; induce
+17070121,13,variola virus,mus musculus,infection,0.55,True,induced; induce
+17083577,1,cowpox virus,felis catus,infection,0.85,False,infect; infection; virus infection
+17092901,9,cowpox virus,apodemus sylvaticus,unknown,0.0,False,
+17109982,1,parapoxvirus of red deer in new zealand,cervus elaphus,infection,0.85,False,causes; cause; lesion
+17114450,8,ectromelia virus,mus musculus,infection,0.85,False,infect; infection; infection of
+17116683,7,ectromelia virus,mus musculus,infection,0.85,False,infect; infected
+17116683,8,ectromelia virus,mus musculus,infection,0.85,False,infect; infected; replication; viral replication
+17170436,6,ectromelia virus,homo sapiens,unknown,0.0,True,
+17170436,6,ectromelia virus,mus musculus,unknown,0.0,True,
+17170461,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+16618669,2,cowpox virus,mus musculus,infection,0.7,False,infect
+16618669,4,cowpox virus,mus musculus,infection,0.85,False,transmission; transmitted; transmit
+16757136,1,orf virus,ovis aries,infection,0.55,True,infect; infection; lesion
+16757136,1,orf virus,capra hircus,infection,0.55,True,infect; infection; lesion
+17194893,1,orf virus,homo sapiens,unknown,0.0,False,
+17239966,4,vaccinia virus,bos taurus,infection,0.3,False,outbreak
+17268575,1,monkeypox virus,homo sapiens,infection,0.4,True,cause
+17268575,1,variola virus,homo sapiens,infection,0.4,True,cause
+17268575,3,monkeypox virus,homo sapiens,infection,0.3,False,disease
+17268575,4,monkeypox virus,homo sapiens,unknown,0.0,False,
+17268575,6,monkeypox virus,homo sapiens,infection,0.3,False,disease
+17268575,7,monkeypox virus,homo sapiens,unknown,0.0,False,
+17287326,2,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection
+17292434,6,cowpox virus,mus musculus,infection,0.3,False,clinical signs
+17296158,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+17325350,1,bovine papular stomatitis virus,homo sapiens,infection,0.55,True,causes; cause
+17325350,1,bovine papular stomatitis virus,bos taurus,infection,0.55,True,causes; cause
+16777357,1,orf virus,ovis aries,infection,0.4,True,responsible for
+16777357,1,orf virus,capra hircus,infection,0.4,True,responsible for
+16777357,2,orf virus,ovis aries,unknown,0.0,True,
+16777357,2,orf virus,capra hircus,unknown,0.0,True,
+16777357,8,orf virus,bos taurus,unknown,0.0,True,
+16777357,8,pseudocowpox virus,bos taurus,unknown,0.0,True,
+16777357,9,orf virus,ovis aries,unknown,0.0,True,
+16777357,9,orf virus,capra hircus,unknown,0.0,True,
+17367874,4,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected
+17367874,4,cowpox virus,homo sapiens,infection,0.55,True,infect; infected
+17401145,3,vaccinia virus,bos taurus,infection,0.3,False,growth
+17426184,1,monkeypox virus,homo sapiens,infection,0.7,False,transmission; outbreak
+17426184,5,monkeypox virus,homo sapiens,unknown,0.0,True,
+17426184,5,monkeypox virus,canis lupus familiaris,unknown,0.0,True,
+17485526,1,orf virus,homo sapiens,infection,0.85,False,induce; induces; lesion
+17485526,2,orf virus,homo sapiens,unknown,0.0,True,
+17485526,2,orf virus,ovis aries,unknown,0.0,True,
+17485526,3,orf virus,homo sapiens,infection,0.85,False,infect; infection
+17485526,6,orf virus,homo sapiens,unknown,0.0,False,
+17488297,1,vaccinia virus,homo sapiens,infection,0.4,True,induce
+17488297,1,variola virus,homo sapiens,infection,0.4,True,induce
+17499893,4,vaccinia virus,bos taurus,unknown,0.0,False,
+17524510,4,orf virus,ovis aries,infection,0.85,False,infect; infection; infection of; induce
+17554023,3,orf virus,ovis aries,infection,0.7,False,induce; lesion
+17574698,1,yaba monkey tumor virus,homo sapiens,infection,0.4,True,infect
+17574698,1,tanapox virus,homo sapiens,infection,0.4,True,infect
+17049627,2,orf virus,ovis aries,infection,0.85,False,infect; infected
+17579577,1,vaccinia virus,homo sapiens,unknown,0.0,True,
+17579577,1,vaccinia virus,mus musculus,unknown,0.0,True,
+17581986,1,vaccinia virus,homo sapiens,unknown,0.0,True,
+17581986,1,vaccinia virus,pan troglodytes,unknown,0.0,True,
+17581986,3,vaccinia virus,mus musculus,infection,0.4,True,spread
+17581986,3,variola virus,mus musculus,infection,0.4,True,spread
+17581986,6,vaccinia virus,homo sapiens,infection,0.55,True,induced; induce; disease
+17581986,6,vaccinia virus,pan troglodytes,infection,0.55,True,induced; induce; disease
+17581986,6,variola virus,homo sapiens,infection,0.55,True,induced; induce; disease
+17581986,6,variola virus,pan troglodytes,infection,0.55,True,induced; induce; disease
+17585112,1,vaccinia virus,oryctolagus cuniculus,infection,0.3,False,inoculated
+17627446,2,orf virus,ovis aries,infection,0.4,True,infect
+17627446,2,orf virus,capra hircus,infection,0.4,True,infect
+17627446,2,pseudocowpox virus,ovis aries,infection,0.4,True,infect
+17627446,2,pseudocowpox virus,capra hircus,infection,0.4,True,infect
+17651872,1,variola virus,homo sapiens,infection,0.85,False,infect; infection
+17670837,1,orf virus,ovis aries,infection,0.4,True,responsible for
+17670837,1,orf virus,capra hircus,infection,0.4,True,responsible for
+17678467,5,vaccinia virus,homo sapiens,unknown,0.0,True,
+17678467,5,vaccinia virus,mus musculus,unknown,0.0,True,
+17686843,1,sheeppox virus,ovis aries,infection,0.3,False,disease
+17686843,9,sheeppox virus,ovis aries,unknown,0.0,False,
+17709554,7,vaccinia virus,mus musculus,infection,0.55,False,titer; immunized
+17727330,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+17727330,4,myxoma virus,homo sapiens,unknown,0.0,True,
+17727330,4,myxoma virus,oryctolagus cuniculus,unknown,0.0,True,
+17727330,5,myxoma virus,homo sapiens,infection,0.7,False,infect
+17727330,6,myxoma virus,homo sapiens,infection,0.7,False,infect
+17728229,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; causes; cause; disease
+17822323,5,vaccinia virus,mus musculus,unknown,0.0,False,
+17904231,1,monkeypox virus,homo sapiens,unknown,0.0,True,
+17904231,1,variola virus,homo sapiens,unknown,0.0,True,
+17904231,5,ectromelia virus,mus musculus,unknown,0.0,False,
+17928347,4,vaccinia virus,homo sapiens,unknown,0.0,False,
+17936286,2,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+17936286,3,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected; infection
+17185014,1,orf virus,ovis aries,infection,0.7,False,cause; disease; lesion
+17185014,6,orf virus,ovis aries,infection,0.85,False,causes; cause; lesion
+17283185,5,ectromelia virus,mus musculus,infection,0.85,False,infect; infection; virus infection; susceptibility
+17988703,1,sheeppox virus,ovis aries,infection,0.4,True,cause; disease
+17988703,1,sheeppox virus,capra hircus,infection,0.4,True,cause; disease
+17988703,1,goatpox virus,ovis aries,infection,0.4,True,cause; disease
+17988703,1,goatpox virus,capra hircus,infection,0.4,True,cause; disease
+17988703,2,sheeppox virus,ovis aries,infection,0.25,True,pathogenesis; disease
+17988703,2,sheeppox virus,capra hircus,infection,0.25,True,pathogenesis; disease
+17988703,2,goatpox virus,ovis aries,infection,0.25,True,pathogenesis; disease
+17988703,2,goatpox virus,capra hircus,infection,0.25,True,pathogenesis; disease
+17992748,1,variola virus,homo sapiens,infection,0.3,False,disease
+17992748,4,variola virus,macaca fascicularis,infection,0.85,False,infect; infected
+17992748,8,variola virus,homo sapiens,unknown,0.0,False,
+17992748,9,variola virus,homo sapiens,unknown,0.0,False,
+17997134,1,molluscum contagiosum virus,homo sapiens,infection,0.7,False,cause; lesion
+18032617,2,lumpy skin disease virus,bos taurus,infection,0.4,True,cause; disease
+18032617,2,lumpy skin disease virus,ovis aries,infection,0.4,True,cause; disease
+18032617,2,lumpy skin disease virus,capra hircus,infection,0.4,True,cause; disease
+18032617,4,sheeppox virus,ovis aries,infection,0.85,False,infect; infected
+18077063,2,vaccinia virus,homo sapiens,infection,0.3,False,culture
+18077063,3,monkeypox virus,macaca fascicularis,unknown,0.0,False,
+18097020,6,vaccinia virus,mus musculus,unknown,0.0,False,
+18184713,2,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected
+18216095,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+18222052,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,causes; cause; disease
+18240957,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+18248758,1,vaccinia virus,homo sapiens,infection,0.4,True,responsible for; disease
+18248758,1,vaccinia virus,bos taurus,infection,0.4,True,responsible for; disease
+18283712,4,vaccinia virus,homo sapiens,infection,0.4,True,replication; culture; cultured
+18283712,4,variola virus,homo sapiens,infection,0.4,True,replication; culture; cultured
+18283712,5,vaccinia virus,homo sapiens,infection,0.7,False,replication
+17422683,1,sheeppox virus,ovis aries,infection,0.3,False,inoculated
+17422683,12,lumpy skin disease virus,bos taurus,infection,0.55,True,infect; infection; cause; disease
+17422683,12,lumpy skin disease virus,ovis aries,infection,0.55,True,infect; infection; cause; disease
+17422683,12,sheeppox virus,bos taurus,infection,0.55,True,infect; infection; cause; disease
+17422683,12,sheeppox virus,ovis aries,infection,0.55,True,infect; infection; cause; disease
+18318132,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+18318132,2,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected; culture
+18363519,1,vaccinia virus,bos taurus,infection,0.0,True,culture
+18363519,1,variola virus,bos taurus,infection,0.0,True,culture
+18388187,7,vaccinia virus,oryctolagus cuniculus,unknown,0.0,False,
+17578922,2,ectromelia virus,homo sapiens,infection,0.4,True,cause; disease
+17578922,2,variola virus,homo sapiens,infection,0.4,True,cause; disease
+18417590,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+18454298,3,myxoma virus,homo sapiens,infection,0.85,False,infect; replicate
+18468462,1,variola virus,homo sapiens,infection,0.85,False,infect; infection; viral infection
+18500151,1,swinepox virus,sus scrofa,infection,0.85,False,infect; infection; virus infection; lesion
+18503511,2,lumpy skin disease virus,bos taurus,infection,0.55,False,pathogenesis; disease; inoculated
+18507432,3,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected
+18582954,4,orf virus,bos taurus,unknown,0.0,True,
+18582954,4,lumpy skin disease virus,bos taurus,unknown,0.0,True,
+18582954,4,sheeppox virus,bos taurus,unknown,0.0,True,
+18582954,7,sheeppox virus,capra hircus,unknown,0.0,False,
+18602727,6,lumpy skin disease virus,ovis aries,infection,0.3,False,disease
+18606024,1,squirrelpox virus,sciurus vulgaris,infection,0.85,False,causes; cause; disease
+18621489,6,orf virus,bos taurus,infection,0.25,True,disease; culture
+18621489,6,pseudocowpox virus,bos taurus,infection,0.25,True,disease; culture
+18623472,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+17184854,4,orf virus,homo sapiens,unknown,0.0,True,
+17184854,4,orf virus,ovis aries,unknown,0.0,True,
+17184854,7,orf virus,homo sapiens,infection,0.0,True,lesion
+17184854,7,orf virus,ovis aries,infection,0.0,True,lesion
+17184854,7,orf virus,capra hircus,infection,0.0,True,lesion
+18668236,3,ectromelia virus,mus musculus,resistance,0.7,False,resistance
+18725979,1,vaccinia virus,homo sapiens,infection,0.0,True,outbreak
+18725979,1,vaccinia virus,bos taurus,infection,0.0,True,outbreak
+18725979,1,vaccinia virus,mus musculus,infection,0.0,True,outbreak
+18809447,4,vaccinia virus,mus musculus,infection,0.55,False,titer; immunization
+18852271,3,variola virus,macaca fascicularis,infection,0.55,True,infect; infection; infection of
+18852271,3,monkeypox virus,macaca fascicularis,infection,0.55,True,infect; infection; infection of
+18005128,17,cowpox virus,microtus agrestis,infection,0.3,False,disease
+18941230,7,ectromelia virus,mus musculus,infection,0.7,False,replication
+18941230,11,ectromelia virus,mus musculus,infection,0.85,False,infect; infected; infection
+18955096,4,vaccinia virus,homo sapiens,infection,0.3,False,immunization
+18955096,7,vaccinia virus,homo sapiens,unknown,0.0,False,
+18971333,6,vaccinia virus,homo sapiens,unknown,0.0,False,
+18977270,1,variola virus,homo sapiens,unknown,0.0,False,
+18977501,1,monkeypox virus,homo sapiens,unknown,0.0,True,
+18977501,1,variola virus,homo sapiens,unknown,0.0,True,
+18977501,2,monkeypox virus,graphiurus kelleni,infection,0.85,False,infect; infection; infection of; replicate; replicated; susceptible
+18981497,3,variola virus,homo sapiens,infection,0.0,True,lesion
+18981497,3,variola virus,bos taurus,infection,0.0,True,lesion
+18981497,6,variola virus,homo sapiens,infection,0.3,False,disease
+19008383,1,vaccinia virus,homo sapiens,infection,0.0,True,outbreak
+19008383,1,vaccinia virus,bos taurus,infection,0.0,True,outbreak
+19008383,3,vaccinia virus,mus musculus,infection,0.7,False,transmission
+19008383,4,vaccinia virus,mus musculus,infection,0.55,True,infect; infected; infection
+19008383,4,vaccinia virus,gallus gallus,infection,0.55,True,infect; infected; infection
+19008383,6,vaccinia virus,mus musculus,infection,0.85,False,infect; transmission
+19008383,7,vaccinia virus,mus musculus,infection,0.85,False,transmission; spread
+19009196,1,cowpox virus,homo sapiens,infection,0.85,False,infect; infected; infection
+19019281,1,myxoma virus,oryctolagus cuniculus,infection,0.7,False,responsible for; disease
+18177331,15,cowpox virus,microtus agrestis,infection,0.85,False,infect; infection; virus infection; growth
+19029322,5,cowpox virus,mus musculus,infection,0.55,True,infect; infected; infection
+19029322,5,vaccinia virus,mus musculus,infection,0.55,True,infect; infected; infection
+19029322,7,vaccinia virus,mus musculus,infection,0.55,True,infect; infected; titer
+19029322,7,cowpox virus,mus musculus,infection,0.55,True,infect; infected; titer
+19031452,5,vaccinia virus,homo sapiens,infection,0.4,True,pathogenic
+19031452,5,cowpox virus,homo sapiens,infection,0.4,True,pathogenic
+19031452,5,monkeypox virus,homo sapiens,infection,0.4,True,pathogenic
+19031452,5,variola virus,homo sapiens,infection,0.4,True,pathogenic
+19031452,5,ectromelia virus,homo sapiens,infection,0.4,True,pathogenic
+19031452,5,camelpox virus,homo sapiens,infection,0.4,True,pathogenic
+19031452,7,vaccinia virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+19031452,7,cowpox virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+18303918,3,pseudocowpox virus,bos taurus,unknown,0.0,False,
+19073715,1,vaccinia virus,homo sapiens,infection,0.85,False,replication; permissive
+19073715,3,vaccinia virus,mus musculus,unknown,0.0,False,
+19073715,4,vaccinia virus,mus musculus,infection,0.85,False,infect; replication; viral replication
+19073715,5,vaccinia virus,mus musculus,infection,0.85,False,infect; infection
+19073715,6,vaccinia virus,mus musculus,infection,0.85,False,infect; infection; susceptible
+19073715,7,vaccinia virus,mus musculus,infection,0.85,False,infect; infection; permissive; permissiveness
+18391063,4,ectromelia virus,mus musculus,infection,0.3,False,immunization
+19091868,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+19100593,1,ectromelia virus,mus musculus,unknown,0.0,False,
+19100593,3,variola virus,homo sapiens,infection,0.55,True,infect; infection; susceptible
+19100593,3,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; susceptible
+19100593,4,variola virus,mus musculus,infection,0.85,False,infect; infection; infection of
+19100593,8,variola virus,homo sapiens,infection,0.55,True,infect; infection
+19100593,8,ectromelia virus,homo sapiens,infection,0.55,True,infect; infection
+19115976,2,vaccinia virus,bos taurus,infection,0.85,False,infect; infected; infection; virus infection
+19139123,2,vaccinia virus,homo sapiens,infection,0.4,True,replication; culture
+19139123,2,vaccinia virus,mus musculus,infection,0.4,True,replication; culture
+19141441,1,monkeypox virus,homo sapiens,unknown,0.0,False,
+19141441,2,monkeypox virus,cynomys ludovicianus,infection,0.55,True,infect; infection
+19141441,2,monkeypox virus,canis lupus familiaris,infection,0.55,True,infect; infection
+19141441,5,monkeypox virus,homo sapiens,infection,0.3,False,disease
+19186204,2,lumpy skin disease virus,bos taurus,infection,0.85,False,infect; infection; epidemic
+19195492,1,ectromelia virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+19195492,1,ectromelia virus,mus musculus,infection,0.55,True,infect; infection; virus infection
+19195492,1,vaccinia virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+19195492,1,vaccinia virus,mus musculus,infection,0.55,True,infect; infection; virus infection
+19195492,4,vaccinia virus,mus musculus,unknown,0.0,False,
+19214766,3,vaccinia virus,bos taurus,unknown,0.0,False,
+19214766,6,vaccinia virus,bos taurus,infection,0.85,False,infect; infection; replication
+19223621,6,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection
+19223621,6,variola virus,homo sapiens,infection,0.55,True,infect; infection
+19226936,2,vaccinia virus,bos taurus,infection,0.4,True,pathogenic; disease
+19226936,2,vaccinia virus,equus caballus,infection,0.4,True,pathogenic; disease
+19243990,1,vaccinia virus,bos taurus,infection,0.7,False,cause; disease
+19254804,3,myxoma virus,oryctolagus cuniculus,infection,0.5,False,infect
+18666034,1,variola virus,homo sapiens,unknown,0.0,False,
+19279088,1,myxoma virus,homo sapiens,infection,0.55,True,permissive; permissiveness; pathogenic
+19279088,1,myxoma virus,oryctolagus cuniculus,infection,0.55,True,permissive; permissiveness; pathogenic
+19024165,1,sheeppox virus,ovis aries,infection,0.7,False,susceptible; culture; outbreak
+19024165,2,sheeppox virus,ovis aries,infection,0.3,False,culture
+19061942,1,orf virus,capra hircus,infection,0.85,False,infect; infection; outbreak
+19286502,1,sheeppox virus,ovis aries,infection,0.0,True,disease
+19286502,1,sheeppox virus,capra hircus,infection,0.0,True,disease
+19339476,1,lumpy skin disease virus,capra hircus,infection,0.0,True,disease
+19339476,1,sheeppox virus,capra hircus,infection,0.0,True,disease
+19339476,5,lumpy skin disease virus,capra hircus,infection,0.0,True,disease
+19339476,5,sheeppox virus,capra hircus,infection,0.0,True,disease
+19339476,7,lumpy skin disease virus,capra hircus,infection,0.3,False,disease
+19360312,4,vaccinia virus,homo sapiens,unknown,0.0,False,
+19360312,7,vaccinia virus,mus musculus,infection,0.3,False,immunized
+19368787,5,vaccinia virus,equus caballus,infection,0.7,False,induce
+19368787,6,vaccinia virus,equus caballus,infection,0.85,False,induced; induce
+19368787,8,vaccinia virus,equus caballus,infection,0.55,False,disease; clinical disease; immunization
+19381838,7,orf virus,ovis aries,infection,0.85,False,infect; infected
+19382264,1,monkeypox virus,homo sapiens,infection,0.55,True,causes; cause; disease
+19382264,1,variola virus,homo sapiens,infection,0.55,True,causes; cause; disease
+19398648,1,vaccinia virus,mus musculus,infection,0.55,True,infect; infection; disease
+19398648,1,cowpox virus,mus musculus,infection,0.55,True,infect; infection; disease
+19398648,1,ectromelia virus,mus musculus,infection,0.55,True,infect; infection; disease
+19402968,1,cowpox virus,rattus norvegicus,infection,0.55,True,infect; infected; infection; contact
+19402968,1,cowpox virus,homo sapiens,infection,0.55,True,infect; infected; infection; contact
+19409929,1,vaccinia virus,capra hircus,infection,0.55,True,infect; infected; outbreak
+19409929,1,orf virus,capra hircus,infection,0.55,True,infect; infected; outbreak
+19428860,3,sheeppox virus,ovis aries,infection,0.55,False,immunized; immunization
+19454670,3,vaccinia virus,mus musculus,infection,0.85,False,infect; infected; induced; induce
+19477207,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,induce; induces; disease
+19559453,1,goatpox virus,capra hircus,infection,0.7,False,cause; disease
+19583830,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+19587131,2,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected
+19587131,2,variola virus,homo sapiens,infection,0.55,True,infect; infected
+19587131,5,vaccinia virus,mus musculus,unknown,0.0,False,
+19587131,6,vaccinia virus,mus musculus,unknown,0.0,False,
+19587709,4,vaccinia virus,homo sapiens,infection,0.2,False,sensitive
+19203924,2,cowpox virus,homo sapiens,unknown,0.0,False,
+19387592,1,orf virus,ovis aries,infection,0.3,False,contact
+19264645,1,orf virus,homo sapiens,infection,0.55,True,causes; cause; transmissible
+19264645,1,orf virus,ovis aries,infection,0.55,True,causes; cause; transmissible
+19264672,1,orf virus,ovis aries,unknown,0.0,False,
+19264672,6,orf virus,bos taurus,unknown,0.0,True,
+19264672,6,orf virus,ovis aries,unknown,0.0,True,
+19632316,1,rabbitpox virus,homo sapiens,infection,0.55,True,infect; infection; infection of; disease
+19632316,1,rabbitpox virus,oryctolagus cuniculus,infection,0.55,True,infect; infection; infection of; disease
+19632316,1,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; infection of; disease
+19632316,1,monkeypox virus,oryctolagus cuniculus,infection,0.55,True,infect; infection; infection of; disease
+19632316,1,variola virus,homo sapiens,infection,0.55,True,infect; infection; infection of; disease
+19632316,1,variola virus,oryctolagus cuniculus,infection,0.55,True,infect; infection; infection of; disease
+19632316,3,vaccinia virus,oryctolagus cuniculus,unknown,0.0,False,
+19709821,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+19710997,1,vaccinia virus,homo sapiens,infection,0.4,True,causing; lesion; outbreak
+19710997,1,vaccinia virus,bos taurus,infection,0.4,True,causing; lesion; outbreak
+19710997,3,vaccinia virus,mus musculus,infection,0.7,False,transmission
+19710997,4,vaccinia virus,mus musculus,infection,0.85,False,infect; infected
+19710997,7,vaccinia virus,mus musculus,unknown,0.0,False,
+19727399,3,cowpox virus,homo sapiens,infection,0.7,False,cause
+19738346,2,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+19738346,2,monkeypox virus,bos taurus,infection,0.55,True,infect; infection; virus infection
+19738346,2,buffalopox virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+19738346,2,buffalopox virus,bos taurus,infection,0.55,True,infect; infection; virus infection
+19738346,3,cowpox virus,homo sapiens,infection,0.4,True,transmission
+19738346,3,cowpox virus,felis catus,infection,0.4,True,transmission
+19738346,4,vaccinia virus,homo sapiens,infection,0.55,True,infect; infection
+19738346,4,vaccinia virus,bos taurus,infection,0.55,True,infect; infection
+19741603,2,vaccinia virus,macaca mulatta,infection,0.3,False,disease
+19768631,1,myxoma virus,oryctolagus cuniculus,resistance,0.7,False,resistance
+19776120,3,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+19778556,1,vaccinia virus,homo sapiens,infection,0.7,False,replication
+19793826,1,vaccinia virus,homo sapiens,infection,0.3,False,immunized
+19793826,2,vaccinia virus,homo sapiens,unknown,0.0,True,
+19793826,2,variola virus,homo sapiens,unknown,0.0,True,
+19793826,3,vaccinia virus,homo sapiens,unknown,0.0,True,
+19793826,3,vaccinia virus,mus musculus,unknown,0.0,True,
+19793826,5,vaccinia virus,homo sapiens,infection,0.85,False,infect; infected
+19793826,6,variola virus,homo sapiens,unknown,0.0,False,
+19793826,8,variola virus,homo sapiens,infection,0.3,False,immunized
+19818517,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; virus infection
+19822230,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+19822230,4,vaccinia virus,mus musculus,infection,0.85,False,infect; infection; infection of
+19822230,7,vaccinia virus,mus musculus,infection,0.3,False,titer
+19822230,8,vaccinia virus,homo sapiens,unknown,0.0,False,
+19822230,11,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection; immunization
+19833247,6,vaccinia virus,mus musculus,unknown,0.0,False,
+19835585,1,orf virus,capra hircus,infection,0.85,False,infect; infection; virus infection; outbreak
+19836172,1,myxoma virus,sylvilagus audubonii,infection,0.4,True,transmit
+19836172,1,myxoma virus,sylvilagus nuttallii,infection,0.4,True,transmit
+19838293,2,vaccinia virus,bos taurus,infection,0.55,True,infect; infection; outbreak
+19838293,2,variola virus,bos taurus,infection,0.55,True,infect; infection; outbreak
+19851467,2,myxoma virus,oryctolagus cuniculus,infection,0.7,False,pathogenic
+19851467,4,myxoma virus,homo sapiens,infection,0.85,False,infect; infected; induce
+19870458,4,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection
+19870458,6,myxoma virus,oryctolagus cuniculus,infection,0.7,False,infect
+19870643,3,myxoma virus,oryctolagus cuniculus,infection,0.3,False,disease
+19879351,1,variola virus,homo sapiens,infection,0.85,False,infect; infection; cause; disease
+19888798,1,vaccinia virus,homo sapiens,infection,0.55,True,causes; cause; lesion; outbreak
+19888798,1,vaccinia virus,bos taurus,infection,0.55,True,causes; cause; lesion; outbreak
+19888798,3,vaccinia virus,bos taurus,infection,0.3,False,outbreak
+19888798,4,vaccinia virus,gallus gallus,unknown,0.0,False,
+19891005,1,variola virus,homo sapiens,infection,0.85,False,infect; responsible for; disease
+19891005,7,vaccinia virus,homo sapiens,unknown,0.0,False,
+19901387,1,squirrelpox virus,sciurus vulgaris,unknown,0.0,True,
+19901387,1,squirrelpox virus,sciurus carolinensis,unknown,0.0,True,
+19901387,1,squirrel fibroma virus,sciurus vulgaris,infection,0.0,True,disease
+19901387,1,squirrel fibroma virus,sciurus carolinensis,infection,0.0,True,disease
+19917498,1,cowpox virus,homo sapiens,infection,0.85,False,infect; infection; host range
+19939588,3,sheeppox virus,ovis aries,infection,0.0,True,outbreak
+19939588,3,sheeppox virus,capra hircus,infection,0.0,True,outbreak
+19956986,8,vaccinia virus,homo sapiens,infection,0.3,False,outbreak
+20033657,2,ectromelia virus,mus musculus,infection,0.85,False,infect; infection; infection of; culture
+20039877,1,orf virus,homo sapiens,infection,0.55,True,induce; induces; lesion
+20039877,1,orf virus,ovis aries,infection,0.55,True,induce; induces; lesion
+20039877,4,orf virus,mus musculus,unknown,0.0,False,
+20039877,5,orf virus,mus musculus,unknown,0.0,False,
+20078890,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,causes; cause; disease
+20106927,2,myxoma virus,homo sapiens,infection,0.0,True,host range
+20106927,2,myxoma virus,oryctolagus cuniculus,infection,0.0,True,host range
+20106927,3,myxoma virus,homo sapiens,infection,0.85,False,permissive; permissiveness; induce
+20106927,4,myxoma virus,homo sapiens,infection,0.85,False,replicate; permissive
+20106927,6,myxoma virus,homo sapiens,infection,0.85,False,replication; viral replication
+20106927,7,myxoma virus,homo sapiens,infection,0.7,False,replication
+20106927,8,myxoma virus,homo sapiens,infection,0.7,False,replication
+20107016,1,orf virus,bos taurus,infection,0.4,True,cause; disease
+20107016,1,orf virus,ovis aries,infection,0.4,True,cause; disease
+20107016,1,bovine papular stomatitis virus,bos taurus,infection,0.4,True,cause; disease
+20107016,1,bovine papular stomatitis virus,ovis aries,infection,0.4,True,cause; disease
+20124763,1,orf virus,capricornis crispus,infection,0.3,False,outbreak
+20124763,6,orf virus,ovis aries,unknown,0.0,False,
+20147406,1,orf virus,ovis aries,unknown,0.0,True,
+20147406,1,orf virus,capra hircus,unknown,0.0,True,
+20164414,1,vaccinia virus,homo sapiens,unknown,0.0,True,
+20164414,1,vaccinia virus,mus musculus,unknown,0.0,True,
+20164414,5,vaccinia virus,mus musculus,unknown,0.0,False,
+20166167,8,cowpox virus,mus musculus,unknown,0.0,False,
+20166167,9,vaccinia virus,mus musculus,infection,0.3,False,sensitive
+20173754,5,vaccinia virus,macaca mulatta,infection,0.3,False,immunized
+20181359,1,sheeppox virus,ovis aries,infection,0.85,False,infect; infected
+20181359,10,sheeppox virus,ovis aries,infection,0.85,False,induce; induces; disease; lesion
+20207192,2,vaccinia virus,bos taurus,infection,0.4,True,cause; disease
+20207192,2,pseudocowpox virus,bos taurus,infection,0.4,True,cause; disease
+20211013,1,myxoma virus,oryctolagus cuniculus,infection,0.7,False,responsible for; disease
+20211013,10,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; infection of
+20363828,4,variola virus,homo sapiens,unknown,0.0,False,
+20371486,6,vaccinia virus,homo sapiens,infection,0.3,False,titer
+20374968,1,monkeypox virus,homo sapiens,infection,0.0,True,disease
+20374968,1,monkeypox virus,canis lupus familiaris,infection,0.0,True,disease
+20163577,1,orf virus,homo sapiens,infection,0.55,True,infect; infection; causing
+20163577,1,pseudocowpox virus,homo sapiens,infection,0.55,True,infect; infection; causing
+20163577,1,bovine papular stomatitis virus,homo sapiens,infection,0.55,True,infect; infection; causing
+20427629,1,sheeppox virus,ovis aries,infection,0.7,False,cause; disease
+20427629,5,sheeppox virus,ovis aries,unknown,0.0,False,
+20453226,4,myxoma virus,oryctolagus cuniculus,unknown,0.0,True,
+20453226,4,rabbit fibroma virus,oryctolagus cuniculus,unknown,0.0,True,
+20134011,1,monkeypox virus,homo sapiens,infection,0.55,True,causes; cause; disease
+20134011,1,variola virus,homo sapiens,infection,0.55,True,causes; cause; disease
+20134011,2,monkeypox virus,macaca fascicularis,infection,0.55,True,infect; infected
+20134011,2,monkeypox virus,homo sapiens,infection,0.55,True,infect; infected
+20134011,3,monkeypox virus,homo sapiens,unknown,0.0,False,
+20454688,1,variola virus,homo sapiens,unknown,0.0,False,
+20454688,2,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; cause; disease
+20454688,2,cowpox virus,homo sapiens,infection,0.55,True,infect; infection; cause; disease
+20454688,6,cowpox virus,callithrix jacchus,infection,0.85,False,infect; pathogenic; pathogenicity; outbreak
+20454688,7,variola virus,homo sapiens,infection,0.85,False,infect; infected
+20454688,9,variola virus,homo sapiens,infection,0.85,False,infect; infection; disease
+20455466,9,variola virus,homo sapiens,unknown,0.0,False,
+20019241,1,variola virus,homo sapiens,infection,0.7,False,cause; disease
+20019241,2,monkeypox virus,homo sapiens,infection,0.55,True,infect; infecting
+20019241,2,variola virus,homo sapiens,infection,0.55,True,infect; infecting
+20472807,2,cowpox virus,mungos mungo,infection,0.85,False,infect; infection; virus infection; outbreak
+20507750,4,vaccinia virus,bos taurus,infection,0.3,False,outbreak
+20563437,1,vaccinia virus,homo sapiens,infection,0.4,True,responsible for
+20563437,1,vaccinia virus,bos taurus,infection,0.4,True,responsible for
+20594906,1,cowpox virus,homo sapiens,unknown,0.0,False,
+20594906,2,cowpox virus,homo sapiens,infection,0.55,True,infect; infection; cause
+20594906,2,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; cause
+20594906,2,variola virus,homo sapiens,infection,0.55,True,infect; infection; cause
+20598407,1,myxoma virus,oryctolagus cuniculus,infection,0.7,False,responsible for
+20598407,2,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected; pathogenic
+20598407,3,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+20598407,4,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected
+20617651,5,myxoma virus,homo sapiens,infection,0.7,False,spread
+20659519,2,vaccinia virus,homo sapiens,unknown,0.0,True,
+20659519,2,monkeypox virus,homo sapiens,unknown,0.0,True,
+20659519,2,variola virus,homo sapiens,unknown,0.0,True,
+20667104,1,monkeypox virus,homo sapiens,infection,0.85,False,causes; cause; disease
+20405449,1,sheeppox virus,ovis aries,infection,0.3,False,disease
+20673232,2,sheeppox virus,ovis aries,infection,0.0,True,outbreak
+20673232,2,sheeppox virus,capra hircus,infection,0.0,True,outbreak
+20673232,7,sheeppox virus,ovis aries,infection,0.55,True,infect; infection; outbreak
+20673232,7,sheeppox virus,capra hircus,infection,0.55,True,infect; infection; outbreak
+20682806,4,variola virus,macaca fascicularis,infection,0.85,False,induced; induce
+20682806,5,monkeypox virus,macaca fascicularis,infection,0.85,False,induce; induces; causes; cause; disease
+20682806,6,ectromelia virus,mus musculus,infection,0.85,False,infect; infection; viral infection
+20682806,7,vaccinia virus,mus musculus,unknown,0.0,True,
+20682806,7,cowpox virus,mus musculus,unknown,0.0,True,
+20682806,8,rabbitpox virus,homo sapiens,infection,0.55,True,infect; infection; transmitted; transmit; causes; cause
+20682806,8,rabbitpox virus,oryctolagus cuniculus,infection,0.55,True,infect; infection; transmitted; transmit; causes; cause
+20682806,8,variola virus,homo sapiens,infection,0.55,True,infect; infection; transmitted; transmit; causes; cause
+20682806,8,variola virus,oryctolagus cuniculus,infection,0.55,True,infect; infection; transmitted; transmit; causes; cause
+20707725,1,vaccinia virus,bos taurus,infection,0.7,False,cause
+20707725,3,vaccinia virus,bos taurus,infection,0.85,False,infect; transmission; disease; outbreak
+20304450,1,orf virus,ovis aries,unknown,0.0,True,
+20304450,1,orf virus,capra hircus,unknown,0.0,True,
+20832500,1,myxoma virus,oryctolagus cuniculus,infection,0.3,False,pathogenesis
+20832500,3,myxoma virus,homo sapiens,unknown,0.0,False,
+20833245,2,orf virus,mus musculus,infection,0.55,True,infect; infection; disease
+20833245,2,orf virus,oryctolagus cuniculus,infection,0.55,True,infect; infection; disease
+20833245,12,orf virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; susceptible
+20844029,7,vaccinia virus,mus musculus,unknown,0.0,False,
+20854693,1,lumpy skin disease virus,bos taurus,infection,0.4,True,cause; disease
+20854693,1,sheeppox virus,bos taurus,infection,0.4,True,cause; disease
+20861266,5,myxoma virus,oryctolagus cuniculus,infection,0.85,False,induced; induce; disease
+20862223,1,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection
+20862223,1,variola virus,homo sapiens,infection,0.55,True,infect; infection
+20862223,2,monkeypox virus,homo sapiens,infection,0.4,True,transmission; secondary transmission
+20862223,2,variola virus,homo sapiens,infection,0.4,True,transmission; secondary transmission
+20862223,4,monkeypox virus,macaca fascicularis,infection,0.3,False,pathogenesis
+20862223,8,monkeypox virus,homo sapiens,unknown,0.0,False,
+20862223,12,monkeypox virus,homo sapiens,infection,0.25,True,disease; clinical disease
+20862223,12,monkeypox virus,macaca fascicularis,infection,0.25,True,disease; clinical disease
+20862223,13,monkeypox virus,macaca fascicularis,unknown,0.0,False,
+20876312,2,variola virus,homo sapiens,resistance,0.55,True,resistant; resistance
+20876312,2,variola virus,mus musculus,resistance,0.55,True,resistant; resistance
+20876312,2,ectromelia virus,homo sapiens,resistance,0.55,True,resistant; resistance
+20876312,2,ectromelia virus,mus musculus,resistance,0.55,True,resistant; resistance
+20412610,1,squirrelpox virus,sciurus carolinensis,infection,0.0,True,disease
+20412610,1,squirrelpox virus,sciurus vulgaris,infection,0.0,True,disease
+20412610,1,squirrelpox virus,tamiasciurus hudsonicus,infection,0.0,True,disease
+20933565,4,vaccinia virus,mus musculus,infection,0.3,False,titer
+20953322,1,variola virus,homo sapiens,infection,0.85,False,infect; infection; cause; disease
+20953322,2,variola virus,homo sapiens,infection,0.7,False,cause
+20953322,3,variola virus,homo sapiens,infection,0.85,False,infect; infection
+20953322,4,variola virus,homo sapiens,infection,0.3,False,disease
+20953322,5,rabbitpox virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; virus infection; disease
+20953322,6,variola virus,homo sapiens,infection,0.85,False,infect; infection; disease
+20978012,4,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected
+20980501,6,orf virus,ovis aries,infection,0.3,False,pathogenesis
+21029751,1,lumpy skin disease virus,bos taurus,infection,0.0,True,disease
+21029751,1,lumpy skin disease virus,ovis aries,infection,0.0,True,disease
+21029751,1,lumpy skin disease virus,capra hircus,infection,0.0,True,disease
+21029751,1,sheeppox virus,bos taurus,infection,0.0,True,disease
+21029751,1,sheeppox virus,ovis aries,infection,0.0,True,disease
+21029751,1,sheeppox virus,capra hircus,infection,0.0,True,disease
+21073725,1,orf virus,ovis aries,infection,0.55,True,causes; cause
+21073725,1,orf virus,capra hircus,infection,0.55,True,causes; cause
+21073725,2,orf virus,ovis aries,infection,0.0,True,outbreak
+21073725,2,orf virus,capra hircus,infection,0.0,True,outbreak
+21080203,1,vaccinia virus,bos taurus,infection,0.3,False,outbreak
+21080203,3,vaccinia virus,equus caballus,infection,0.3,False,disease
+21080203,5,vaccinia virus,mus musculus,unknown,0.0,False,
+21114790,1,lumpy skin disease virus,bos taurus,infection,0.3,False,disease
+21114790,4,lumpy skin disease virus,bos taurus,infection,0.85,False,infect; infected; disease
+21115310,1,lumpy skin disease virus,bos taurus,infection,0.55,True,causing; responsible for; disease
+21115310,1,lumpy skin disease virus,ovis aries,infection,0.55,True,causing; responsible for; disease
+21115310,1,lumpy skin disease virus,capra hircus,infection,0.55,True,causing; responsible for; disease
+21115310,1,sheeppox virus,bos taurus,infection,0.55,True,causing; responsible for; disease
+21115310,1,sheeppox virus,ovis aries,infection,0.55,True,causing; responsible for; disease
+21115310,1,sheeppox virus,capra hircus,infection,0.55,True,causing; responsible for; disease
+21147922,2,monkeypox virus,homo sapiens,infection,0.85,False,infect; infection; disease
+21147922,4,monkeypox virus,homo sapiens,infection,0.85,False,infect; infection; disease
+21147922,15,monkeypox virus,homo sapiens,infection,0.85,False,infect; infection
+21177808,5,orf virus,ovis aries,infection,0.55,False,pathogenesis; disease
+21183789,4,vaccinia virus,mus musculus,infection,0.85,False,induce; cause
+21209900,5,vaccinia virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+21209900,5,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+21209900,5,variola virus,homo sapiens,infection,0.55,True,infect; infection; virus infection
+21209900,7,monkeypox virus,homo sapiens,unknown,0.0,True,
+21209900,7,monkeypox virus,macaca fascicularis,unknown,0.0,True,
+21221919,1,lumpy skin disease virus,bos taurus,infection,0.0,True,disease
+21221919,1,lumpy skin disease virus,ovis aries,infection,0.0,True,disease
+21221919,2,sheeppox virus,ovis aries,unknown,0.0,False,
+21221919,3,lumpy skin disease virus,oryctolagus cuniculus,infection,0.0,True,disease
+21221919,3,sheeppox virus,oryctolagus cuniculus,infection,0.0,True,disease
+21221919,10,lumpy skin disease virus,bos taurus,unknown,0.0,True,
+21221919,10,sheeppox virus,bos taurus,unknown,0.0,True,
+21248034,4,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+21248034,7,myxoma virus,homo sapiens,infection,0.85,False,replication; permissive
+21248034,8,myxoma virus,homo sapiens,infection,0.85,False,infect; infection; replication; permissive
+21248034,11,myxoma virus,homo sapiens,infection,0.4,True,replication; host range
+21248034,11,myxoma virus,oryctolagus cuniculus,infection,0.4,True,replication; host range
+21314965,1,cowpox virus,homo sapiens,infection,0.55,True,infect; infection; transmission
+21314965,1,cowpox virus,felis catus,infection,0.55,True,infect; infection; transmission
+21314965,1,cowpox virus,rattus norvegicus,infection,0.55,True,infect; infection; transmission
+21344145,1,orf virus,homo sapiens,infection,0.85,False,infect; infection; cause
+21344145,2,orf virus,homo sapiens,infection,0.3,False,lesion
+21344145,6,orf virus,homo sapiens,infection,0.3,False,lesion
+21344145,7,orf virus,homo sapiens,infection,0.3,False,contact
+21346027,1,orf virus,homo sapiens,infection,0.85,False,infect; infection; viral infection; induce; induces
+21352750,1,cowpox virus,microtus agrestis,infection,0.85,False,infect; infection; virus infection
+21354163,8,vaccinia virus,mus musculus,unknown,0.0,True,
+21354163,8,vaccinia virus,rattus norvegicus,unknown,0.0,True,
+21364754,3,vaccinia virus,mus musculus,unknown,0.0,False,
+21369346,4,variola virus,homo sapiens,unknown,0.0,False,
+21369346,5,rabbitpox virus,oryctolagus cuniculus,infection,0.55,True,infect; infection; infection of; disease
+21369346,5,variola virus,oryctolagus cuniculus,infection,0.55,True,infect; infection; infection of; disease
+21375609,1,cowpox virus,felis catus,infection,0.85,False,infect; infection; virus infection; transmission
+21375609,7,cowpox virus,homo sapiens,infection,0.55,True,infect; infection
+21375609,7,cowpox virus,felis catus,infection,0.55,True,infect; infection
+21375609,8,cowpox virus,felis catus,infection,0.85,False,infect; infection; virus infection
+21441198,1,squirrelpox virus,sciurus vulgaris,infection,0.85,False,infect; cause; disease
+20462159,1,orf virus,capra hircus,infection,0.85,False,infect; infection
+20462159,6,orf virus,capra hircus,infection,0.85,False,infect; infected; disease
+20462159,7,orf virus,capra hircus,infection,0.3,False,lesion
+20728526,4,vaccinia virus,homo sapiens,unknown,0.0,True,
+20728526,4,vaccinia virus,mus musculus,unknown,0.0,True,
+20728526,6,monkeypox virus,macaca fascicularis,unknown,0.0,True,
+20728526,6,vaccinia virus,macaca fascicularis,unknown,0.0,True,
+20728526,6,variola virus,macaca fascicularis,unknown,0.0,True,
+20878585,3,cowpox virus,homo sapiens,unknown,0.0,False,
+21069425,1,monkeypox virus,homo sapiens,unknown,0.0,False,
+21069425,3,monkeypox virus,homo sapiens,unknown,0.0,False,
+21069425,4,monkeypox virus,homo sapiens,infection,0.3,False,outbreak
+21069425,5,monkeypox virus,homo sapiens,unknown,0.0,False,
+21214867,1,sheeppox virus,ovis aries,infection,0.4,True,cause; disease
+21214867,1,sheeppox virus,capra hircus,infection,0.4,True,cause; disease
+21214867,3,sheeppox virus,capra hircus,infection,0.3,False,outbreak
+20669546,8,cowpox virus,rattus norvegicus,infection,0.55,True,infect; infected
+20669546,8,cowpox virus,canis lupus familiaris,infection,0.55,True,infect; infected
+21453284,2,vaccinia virus,homo sapiens,unknown,0.0,False,
+21470451,1,cowpox virus,homo sapiens,infection,0.4,True,cause; disease
+21470451,1,cowpox virus,felis catus,infection,0.4,True,cause; disease
+21470451,1,variola virus,homo sapiens,infection,0.4,True,cause; disease
+21470451,1,variola virus,felis catus,infection,0.4,True,cause; disease
+21501639,2,orf virus,camelus dromedarius,unknown,0.0,True,
+21501639,2,orf virus,rangifer tarandus,unknown,0.0,True,
+21538302,3,myxoma virus,oryctolagus cuniculus,infection,0.7,False,pathogenic
+21538302,6,myxoma virus,homo sapiens,infection,0.7,False,infect
+21549084,4,orf virus,homo sapiens,infection,0.55,True,transmitted; transmit; contact
+21549084,4,orf virus,ovis aries,infection,0.55,True,transmitted; transmit; contact
+21549084,4,orf virus,capra hircus,infection,0.55,True,transmitted; transmit; contact
+21571451,1,camelpox virus,homo sapiens,infection,0.55,True,infect; infection; outbreak
+21571451,1,camelpox virus,camelus dromedarius,infection,0.55,True,infect; infection; outbreak
+21571451,5,camelpox virus,homo sapiens,unknown,0.0,False,
+21571451,6,camelpox virus,homo sapiens,unknown,0.0,False,
+21632764,1,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; susceptible; outbreak
+21632764,1,monkeypox virus,canis lupus familiaris,infection,0.55,True,infect; infection; susceptible; outbreak
+21632764,1,monkeypox virus,cynomys ludovicianus,infection,0.55,True,infect; infection; susceptible; outbreak
+21632764,8,variola virus,canis lupus familiaris,unknown,0.0,False,
+21658227,1,myxoma virus,oryctolagus cuniculus,infection,0.7,False,cause
+21658227,2,myxoma virus,oryctolagus cuniculus,infection,0.85,False,transmitted; transmit; causes; cause; disease
+21658227,3,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+21658227,6,myxoma virus,homo sapiens,unknown,0.0,True,
+21658227,6,myxoma virus,oryctolagus cuniculus,unknown,0.0,True,
+21658227,9,myxoma virus,homo sapiens,infection,0.7,False,infect
+21658227,10,myxoma virus,homo sapiens,unknown,0.0,True,
+21658227,10,myxoma virus,oryctolagus cuniculus,unknown,0.0,True,
+21658227,28,myxoma virus,homo sapiens,unknown,0.0,False,
+21814864,1,monkeypox virus,homo sapiens,infection,0.55,True,causes; cause; disease
+21814864,1,variola virus,homo sapiens,infection,0.55,True,causes; cause; disease
+21814864,3,monkeypox virus,macaca fascicularis,infection,0.85,False,replicate; replicated; cause; disease; culture
+21812420,2,vaccinia virus,homo sapiens,unknown,0.0,True,
+21812420,2,cowpox virus,homo sapiens,unknown,0.0,True,
+21801638,1,cowpox virus,lama glama,infection,0.3,False,lesion
+21801638,3,cowpox virus,homo sapiens,unknown,0.0,True,
+21801638,3,cowpox virus,lama glama,unknown,0.0,True,
+21798294,4,orf virus,rangifer tarandus,infection,0.7,False,causing
+21798294,8,orf virus,bos taurus,unknown,0.0,True,
+21798294,8,orf virus,ovis aries,unknown,0.0,True,
+21798294,8,orf virus,rangifer tarandus,unknown,0.0,True,
+21752919,2,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; disease
+21752919,2,variola virus,homo sapiens,infection,0.55,True,infect; infection; disease
+21752919,5,monkeypox virus,macaca mulatta,infection,0.85,False,infect; infection; disease
+21752909,3,vaccinia virus,homo sapiens,infection,0.55,True,infect; infected; replication
+21752909,3,fowlpox virus,homo sapiens,infection,0.55,True,infect; infected; replication
+21816190,3,vaccinia virus,mus musculus,infection,0.85,False,infect; infection; disease
+21829721,1,vaccinia virus,homo sapiens,unknown,0.0,False,
+21835795,2,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+21835795,5,myxoma virus,mus musculus,infection,0.55,True,infect; infection; pathogenic
+21835795,5,vaccinia virus,mus musculus,infection,0.55,True,infect; infection; pathogenic
+21835795,8,myxoma virus,mus musculus,infection,0.55,True,infect; infection; infection of; induce; induces
+21835795,8,vaccinia virus,mus musculus,infection,0.55,True,infect; infection; infection of; induce; induces
+21835795,9,myxoma virus,mus musculus,infection,0.85,False,induced; induce
+21835795,11,myxoma virus,mus musculus,infection,0.85,False,induced; induce
+21835795,12,myxoma virus,mus musculus,unknown,0.0,True,
+21835795,12,vaccinia virus,mus musculus,unknown,0.0,True,
+21734141,1,vaccinia virus,bos taurus,infection,0.7,False,cause; disease
+21733134,8,lumpy skin disease virus,bos taurus,infection,0.3,False,disease
+21715493,1,vaccinia virus,mus musculus,unknown,0.0,False,
+21715493,3,vaccinia virus,homo sapiens,unknown,0.0,False,
+21695582,3,orf virus,bos taurus,infection,0.4,True,susceptibility
+21695582,3,orf virus,ovis aries,infection,0.4,True,susceptibility
+21695582,3,orf virus,sus scrofa,infection,0.4,True,susceptibility
+22001879,3,monkeypox virus,macaca fascicularis,infection,0.7,False,induce
+21931646,3,vaccinia virus,homo sapiens,infection,0.3,False,immunized
+21931646,8,vaccinia virus,homo sapiens,unknown,0.0,True,
+21931646,8,variola virus,homo sapiens,unknown,0.0,True,
+22204292,1,orf virus,capra hircus,unknown,0.0,False,
+22204292,5,orf virus,capra hircus,unknown,0.0,False,
+22204292,6,orf virus,capra hircus,infection,0.7,False,cause; lesion
+22204292,7,orf virus,capra hircus,infection,0.3,False,lesion
+21923268,1,vaccinia virus,homo sapiens,infection,0.0,True,outbreak
+21923268,1,vaccinia virus,bos taurus,infection,0.0,True,outbreak
+21923268,1,vaccinia virus,equus caballus,infection,0.0,True,outbreak
+21923268,4,vaccinia virus,mus musculus,infection,0.85,False,infect; infected
+21923268,6,vaccinia virus,mus musculus,infection,0.85,False,transmission; horizontal transmission
+21923268,7,vaccinia virus,bos taurus,infection,0.85,False,infect; infection; infection of; transmission; spread
+21896287,1,vaccinia virus,bos taurus,infection,0.85,False,infect; infected; causes; cause; disease
+21896287,4,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection; lesion
+22204310,1,orf virus,ovis aries,infection,0.25,True,disease; outbreak
+22204310,1,orf virus,capra hircus,infection,0.25,True,disease; outbreak
+22204310,7,orf virus,mus musculus,infection,0.3,False,titer
+22204310,8,orf virus,mus musculus,infection,0.3,False,inoculated
+22074858,1,orf virus,ovis aries,infection,0.0,True,outbreak
+22074858,1,orf virus,capra hircus,infection,0.0,True,outbreak
+22012194,4,ectromelia virus,mus musculus,unknown,0.0,False,
+22164263,1,variola virus,homo sapiens,unknown,0.0,True,
+22164263,1,monkeypox virus,homo sapiens,unknown,0.0,True,
+22164263,3,monkeypox virus,cynomys ludovicianus,infection,0.55,True,infect; infected; infection; infection of; cause; outbreak
+22164263,3,monkeypox virus,homo sapiens,infection,0.55,True,infect; infected; infection; infection of; cause; outbreak
+22164263,3,monkeypox virus,canis lupus familiaris,infection,0.55,True,infect; infected; infection; infection of; cause; outbreak
+22164263,4,monkeypox virus,homo sapiens,infection,0.0,True,disease
+22164263,4,monkeypox virus,canis lupus familiaris,infection,0.0,True,disease
+22164263,5,monkeypox virus,homo sapiens,infection,0.7,False,transmission
+22164263,7,monkeypox virus,canis lupus familiaris,infection,0.85,False,infect; infected; transmission; transmit
+21946289,6,orf virus,ovis aries,infection,0.0,True,sensitivity
+21946289,6,orf virus,capra hircus,infection,0.0,True,sensitivity
+21840027,2,cowpox virus,macaca fascicularis,infection,0.0,True,disease
+21840027,2,cowpox virus,homo sapiens,infection,0.0,True,disease
+21840027,2,variola virus,macaca fascicularis,infection,0.0,True,disease
+21840027,2,variola virus,homo sapiens,infection,0.0,True,disease
+21917954,2,vaccinia virus,homo sapiens,infection,0.85,False,replication; virus replication; culture
+22041995,1,cowpox virus,homo sapiens,infection,0.85,False,infect; infection; infection of; virus infection; disease
+21993305,1,sheeppox virus,ovis aries,unknown,0.0,False,
+21908324,4,orf virus,capra hircus,unknown,0.0,False,
+21908324,6,orf virus,capra hircus,infection,0.85,False,infect; infection
+21976753,1,bovine papular stomatitis virus,bos taurus,unknown,0.0,False,
+22275401,4,vaccinia virus,pan troglodytes,infection,0.7,False,replication; immunization
+22236452,1,lumpy skin disease virus,bos taurus,infection,0.3,False,disease
+22185831,1,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; cause
+22185831,1,variola virus,homo sapiens,infection,0.55,True,infect; infection; cause
+22185831,4,monkeypox virus,homo sapiens,infection,0.4,True,infect
+22185831,4,variola virus,homo sapiens,infection,0.4,True,infect
+22185831,5,monkeypox virus,homo sapiens,infection,0.3,False,disease
+21998632,1,variola virus,homo sapiens,infection,0.7,False,cause; disease
+21998632,2,variola virus,homo sapiens,unknown,0.0,False,
+21998632,4,variola virus,macaca fascicularis,unknown,0.0,False,
+21998632,10,variola virus,homo sapiens,infection,0.85,False,infect; infection
+21998632,11,variola virus,homo sapiens,infection,0.55,False,disease; lesion
+21994714,3,ectromelia virus,mus musculus,infection,0.7,False,etiological agent
+21994714,4,ectromelia virus,mus musculus,infection,0.25,True,pathogenesis; disease
+21994714,4,monkeypox virus,mus musculus,infection,0.25,True,pathogenesis; disease
+21994714,4,variola virus,mus musculus,infection,0.25,True,pathogenesis; disease
+21994714,6,ectromelia virus,mus musculus,infection,0.85,False,infect; infection; disease
+25757062,2,myxoma virus,oryctolagus cuniculus,infection,0.85,False,causes; cause; disease
+25757062,3,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+25757062,4,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+25705900,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,induce; induces; disease
+25705900,9,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+25455418,2,myxoma virus,oryctolagus cuniculus,infection,0.3,False,disease
+26271277,6,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+24586845,1,squirrelpox virus,sciurus vulgaris,unknown,0.0,True,
+24586845,1,squirrelpox virus,sciurus carolinensis,unknown,0.0,True,
+24586845,1,squirrelpox virus,tamiasciurus hudsonicus,unknown,0.0,True,
+24416155,2,squirrelpox virus,sciurus vulgaris,infection,0.4,True,cause
+24416155,2,squirrelpox virus,sciurus carolinensis,infection,0.4,True,cause
+24416155,2,squirrelpox virus,tamiasciurus hudsonicus,infection,0.4,True,cause
+26903626,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+26903626,2,myxoma virus,oryctolagus cuniculus,resistance,0.7,False,resistance
+26903626,3,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection
+26903626,5,vaccinia virus,homo sapiens,infection,0.55,True,infect; infection; replication
+26903626,5,vaccinia virus,oryctolagus cuniculus,infection,0.55,True,infect; infection; replication
+26903626,5,myxoma virus,homo sapiens,infection,0.55,True,infect; infection; replication
+26903626,5,myxoma virus,oryctolagus cuniculus,infection,0.55,True,infect; infection; replication
+26903626,6,vaccinia virus,oryctolagus cuniculus,unknown,0.0,True,
+26903626,6,myxoma virus,oryctolagus cuniculus,unknown,0.0,True,
+26903626,7,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+26903626,8,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+27299665,1,cowpox virus,rattus norvegicus,unknown,0.0,False,
+26723250,1,buffalopox virus,homo sapiens,infection,0.4,True,responsible for; disease
+26723250,1,buffalopox virus,bos taurus,infection,0.4,True,responsible for; disease
+26723250,1,vaccinia virus,homo sapiens,infection,0.4,True,responsible for; disease
+26723250,1,vaccinia virus,bos taurus,infection,0.4,True,responsible for; disease
+26723250,7,buffalopox virus,mus musculus,infection,0.3,False,immunized
+22085551,1,orf virus,ovis aries,infection,0.85,False,infect; infected; causes; cause; lesion
+22085551,7,orf virus,ovis aries,infection,0.85,False,infect; infection; immunized; immunization
+22085551,8,orf virus,ovis aries,unknown,0.0,False,
+27793645,11,vaccinia virus,bos taurus,infection,0.85,False,infect; infected
+21940414,4,variola virus,macaca fascicularis,infection,0.55,True,infect; infection
+21940414,4,cowpox virus,macaca fascicularis,infection,0.55,True,infect; infection
+21940414,4,monkeypox virus,macaca fascicularis,infection,0.55,True,infect; infection
+21940414,5,cowpox virus,homo sapiens,infection,0.55,True,infect; infection
+21940414,5,variola virus,homo sapiens,infection,0.55,True,infect; infection
+25685494,3,bovine papular stomatitis virus,homo sapiens,unknown,0.0,True,
+25685494,3,bovine papular stomatitis virus,camelus dromedarius,unknown,0.0,True,
+25685494,3,bovine papular stomatitis virus,rangifer tarandus,unknown,0.0,True,
+25685494,4,orf virus,camelus dromedarius,unknown,0.0,False,
+25685494,5,orf virus,bos taurus,unknown,0.0,True,
+25685494,5,orf virus,ovis aries,unknown,0.0,True,
+25685494,5,orf virus,capra hircus,unknown,0.0,True,
+25685494,5,orf virus,camelus dromedarius,unknown,0.0,True,
+22362531,1,bovine papular stomatitis virus,bos taurus,infection,0.3,False,lesion
+28055328,1,camelpox virus,camelus dromedarius,infection,0.85,False,infect; infection
+27544702,1,camelpox virus,camelus dromedarius,infection,0.55,True,infect; cause; disease
+27544702,1,camel contagious ecthyma virus,camelus dromedarius,infection,0.55,True,infect; cause; disease
+27544702,11,camelpox virus,camelus dromedarius,unknown,0.0,False,
+26678878,3,vaccinia virus,camelus dromedarius,unknown,0.0,False,
+27995337,1,orf virus,ovis aries,infection,0.4,True,cause; disease
+27995337,1,orf virus,capra hircus,infection,0.4,True,cause; disease
+28368077,1,cowpox virus,homo sapiens,unknown,0.0,False,
+28368077,2,cowpox virus,felis catus,infection,0.3,False,contact
+27291992,4,cowpox virus,rattus norvegicus,infection,0.85,False,infect; infection; infection of; pathogenic; lesion; culture
+27166137,1,cowpox virus,macaca mulatta,infection,0.85,False,infect; infection; infection of; disease
+27166137,2,cowpox virus,homo sapiens,infection,0.0,True,disease
+27166137,2,cowpox virus,macaca mulatta,infection,0.0,True,disease
+27166137,2,variola virus,homo sapiens,infection,0.0,True,disease
+27166137,2,variola virus,macaca mulatta,infection,0.0,True,disease
+27166137,4,cowpox virus,macaca mulatta,unknown,0.0,False,
+26792410,3,cowpox virus,felis catus,infection,0.85,False,infect; transmitted; transmit
+21947970,1,orf virus,ovis aries,infection,0.3,False,outbreak
+21947970,2,orf virus,ovis aries,unknown,0.0,False,
+25776759,2,cowpox virus,macaca fascicularis,infection,0.0,True,disease
+25776759,2,variola virus,macaca fascicularis,infection,0.0,True,disease
+25776759,8,variola virus,homo sapiens,infection,0.3,False,disease
+25641516,3,cowpox virus,felis catus,infection,0.85,False,infect; infection; virus infection; transmission; clinical signs
+25641516,6,cowpox virus,felis catus,infection,0.55,False,lesion; culture
+23577120,1,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; infection of; pathogenesis
+23577120,1,monkeypox virus,macaca fascicularis,infection,0.55,True,infect; infection; infection of; pathogenesis
+23577120,1,cowpox virus,homo sapiens,infection,0.55,True,infect; infection; infection of; pathogenesis
+23577120,1,cowpox virus,macaca fascicularis,infection,0.55,True,infect; infection; infection of; pathogenesis
+26271828,2,vaccinia virus,procyon lotor,unknown,0.0,False,
+23642871,2,rabbit fibroma virus,oryctolagus cuniculus,unknown,0.0,False,
+25972246,1,cowpox virus,felis catus,infection,0.7,False,cause
+27285415,1,orf virus,ovibos moschatus,unknown,0.0,False,
+27285415,3,orf virus,ovibos moschatus,infection,0.3,False,lesion
+26011073,1,lumpy skin disease virus,bos taurus,infection,0.7,False,infect; disease
+23257396,8,vaccinia virus,mus musculus,infection,0.85,False,infect; infection; infection of; induced; induce; lesion
+27650872,2,vaccinia virus,procyon lotor,infection,0.3,False,disease
+22273579,4,orf virus,homo sapiens,infection,0.85,False,infect; infection; induce; induces; cause
+22273579,5,orf virus,mus musculus,infection,0.85,False,replicating; induce; induces
+22264255,1,sheeppox virus,capra hircus,infection,0.0,True,disease
+22264255,1,goatpox virus,capra hircus,infection,0.0,True,disease
+22264255,2,sheeppox virus,capra hircus,infection,0.7,False,cause
+26147658,4,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; virus infection; susceptible
+26147658,4,variola virus,homo sapiens,infection,0.55,True,infect; infection; virus infection; susceptible
+26311891,3,cowpox virus,microtus arvalis,unknown,0.0,False,
+26311891,4,cowpox virus,rattus norvegicus,unknown,0.0,True,
+26311891,4,orf virus,rattus norvegicus,unknown,0.0,True,
+26311891,6,cowpox virus,rattus norvegicus,infection,0.85,False,infect; infection; experimental infection; cause
+26311891,7,cowpox virus,rattus norvegicus,infection,0.85,False,infect; infected; infection; disease; lesion; clinical signs
+26311891,8,cowpox virus,microtus arvalis,infection,0.85,False,infect; infection; susceptible
+27024916,1,monkeypox virus,marmota bobak,infection,0.85,False,infect; infection; sensitivity
+25462355,1,monkeypox virus,homo sapiens,infection,0.55,True,infect; spread; disease
+25462355,1,variola virus,homo sapiens,infection,0.55,True,infect; spread; disease
+25462355,5,monkeypox virus,mus musculus,unknown,0.0,False,
+22411549,1,cowpox virus,rattus norvegicus,infection,0.85,False,infect; infected; infection; contact
+22411549,3,cowpox virus,rattus norvegicus,infection,0.85,False,infect; infection; infection of; natural infection
+22411549,4,cowpox virus,rattus norvegicus,infection,0.85,False,infect; infection; experimental infection; virus infection
+22411549,11,cowpox virus,rattus norvegicus,infection,0.85,False,infect; infection; experimental infection
+24857667,1,monkeypox virus,cercocebus atys,unknown,0.0,False,
+24779460,1,monkeypox virus,homo sapiens,infection,0.4,True,cause; disease
+24779460,1,variola virus,homo sapiens,infection,0.4,True,cause; disease
+24210113,1,monkeypox virus,macaca mulatta,infection,0.85,False,infect; infected
+24147080,3,monkeypox virus,macaca mulatta,infection,0.85,False,infect; infection
+24147080,9,monkeypox virus,macaca mulatta,infection,0.85,False,infect; infection; infection of
+24147080,12,monkeypox virus,macaca mulatta,infection,0.85,False,infect; infection; pathogenesis
+23658452,1,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection; disease
+23658452,1,monkeypox virus,macaca fascicularis,infection,0.55,True,infect; infection; disease
+23658452,1,variola virus,homo sapiens,infection,0.55,True,infect; infection; disease
+23658452,1,variola virus,macaca fascicularis,infection,0.55,True,infect; infection; disease
+23658452,6,variola virus,homo sapiens,unknown,0.0,True,
+23658452,6,variola virus,macaca fascicularis,unknown,0.0,True,
+26608662,5,lumpy skin disease virus,capra hircus,infection,0.0,True,disease
+26608662,5,sheeppox virus,capra hircus,infection,0.0,True,disease
+26608662,6,lumpy skin disease virus,bos taurus,infection,0.55,False,disease; clinical signs
+23061051,1,monkeypox virus,homo sapiens,unknown,0.0,True,
+23061051,1,monkeypox virus,macaca fascicularis,unknown,0.0,True,
+23061051,10,monkeypox virus,macaca fascicularis,infection,0.85,False,infect; infection; disease
+28253375,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+27892861,4,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infected; disease
+27512059,8,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+26395994,2,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; virus infection; disease
+25655531,6,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+25146599,1,myxoma virus,oryctolagus cuniculus,infection,0.7,False,spread; disease
+24708296,2,myxoma virus,oryctolagus cuniculus,infection,0.3,False,disease
+24589193,6,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; induce; induces
+24300832,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; causes; cause
+24220721,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,causes; cause; disease
+24220721,3,myxoma virus,homo sapiens,resistance,0.7,False,nonpermissive
+24220721,5,myxoma virus,sylvilagus bachmani,infection,0.55,True,susceptible; responsible for
+24220721,5,myxoma virus,oryctolagus cuniculus,infection,0.55,True,susceptible; responsible for
+24067966,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+24067966,4,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+23986601,1,myxoma virus,oryctolagus cuniculus,infection,0.7,False,cause; disease
+23986601,2,myxoma virus,oryctolagus cuniculus,infection,0.7,False,transmission
+23986601,3,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+23986601,4,myxoma virus,sylvilagus bachmani,unknown,0.0,True,
+23986601,4,myxoma virus,oryctolagus cuniculus,unknown,0.0,True,
+23986601,9,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection
+23726825,7,myxoma virus,oryctolagus cuniculus,infection,0.6,False,pathogenic; host range
+23726825,8,myxoma virus,homo sapiens,infection,0.7,False,infect; host range
+23726825,10,myxoma virus,homo sapiens,unknown,0.0,False,
+23307367,4,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; disease
+23307367,6,myxoma virus,oryctolagus cuniculus,infection,0.3,False,disease
+23055928,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+22333483,1,myxoma virus,sylvilagus brasiliensis,infection,0.55,True,causes; cause
+22333483,1,myxoma virus,sylvilagus bachmani,infection,0.55,True,causes; cause
+22333483,1,myxoma virus,oryctolagus cuniculus,infection,0.55,True,causes; cause
+22333483,3,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+27628591,1,orf virus,capricornis crispus,infection,0.55,True,infect; infection; virus infection
+27628591,1,orf virus,capra hircus,infection,0.55,True,infect; infection; virus infection
+27628591,4,orf virus,capra hircus,unknown,0.0,False,
+26341190,3,lumpy skin disease virus,capra hircus,infection,0.0,True,disease
+26341190,3,sheeppox virus,capra hircus,infection,0.0,True,disease
+26341190,4,lumpy skin disease virus,bos taurus,infection,0.7,False,cause; disease; clinical disease
+26341190,6,lumpy skin disease virus,ovis aries,unknown,0.0,True,
+26341190,6,lumpy skin disease virus,capra hircus,unknown,0.0,True,
+26341190,13,lumpy skin disease virus,capra hircus,unknown,0.0,True,
+26341190,13,sheeppox virus,capra hircus,unknown,0.0,True,
+25098267,19,lumpy skin disease virus,bos taurus,unknown,0.0,False,
+25098267,20,lumpy skin disease virus,bos taurus,infection,0.85,False,infect; infection; natural infection; clinical signs
+26517839,1,monkeypox virus,homo sapiens,unknown,0.0,True,
+26517839,1,variola virus,homo sapiens,unknown,0.0,True,
+26517839,6,monkeypox virus,rattus norvegicus,unknown,0.0,True,
+26517839,6,monkeypox virus,cricetomys gambianus,unknown,0.0,True,
+26517839,15,monkeypox virus,homo sapiens,infection,0.55,True,infect; infected; transmission; clinical signs
+26517839,15,monkeypox virus,rattus norvegicus,infection,0.55,True,infect; infected; transmission; clinical signs
+26517839,15,monkeypox virus,cricetomys gambianus,infection,0.55,True,infect; infected; transmission; clinical signs
+24347045,1,orf virus,ovis aries,infection,0.4,True,cause; disease
+24347045,1,orf virus,capra hircus,infection,0.4,True,cause; disease
+24347045,2,orf virus,ovis aries,infection,0.0,True,outbreak
+24347045,2,orf virus,capra hircus,infection,0.0,True,outbreak
+24347045,3,orf virus,capra hircus,infection,0.3,False,culture
+24347045,4,orf virus,ovis aries,unknown,0.0,False,
+24347045,6,orf virus,ovis aries,unknown,0.0,False,
+24347045,7,orf virus,homo sapiens,unknown,0.0,True,
+24347045,7,orf virus,bos taurus,unknown,0.0,True,
+24347045,7,orf virus,ovis aries,unknown,0.0,True,
+24347045,7,orf virus,camelus dromedarius,unknown,0.0,True,
+24347045,7,orf virus,budorcas taxicolor,unknown,0.0,True,
+24347045,7,orf virus,ovibos moschatus,unknown,0.0,True,
+23995221,2,orf virus,ovis aries,unknown,0.0,True,
+23995221,2,orf virus,capra hircus,unknown,0.0,True,
+23995221,7,orf virus,cervus elaphus,unknown,0.0,False,
+23995221,9,orf virus,rupicapra rupicapra,unknown,0.0,False,
+23306428,2,orf virus,camelus dromedarius,unknown,0.0,False,
+23306428,6,orf virus,bos taurus,unknown,0.0,True,
+23306428,6,orf virus,ovis aries,unknown,0.0,True,
+23306428,6,orf virus,camelus dromedarius,unknown,0.0,True,
+26517724,2,monkeypox virus,homo sapiens,infection,0.3,False,disease
+26517724,4,monkeypox virus,cricetomys gambianus,infection,0.55,True,infect; infection
+26517724,4,monkeypox virus,rattus norvegicus,infection,0.55,True,infect; infection
+26517724,5,monkeypox virus,rattus norvegicus,infection,0.85,False,infect; infected
+26517724,9,monkeypox virus,cricetomys emini,infection,0.55,True,infect; infected
+26517724,9,monkeypox virus,cricetomys gambianus,infection,0.55,True,infect; infected
+26517724,10,monkeypox virus,rattus norvegicus,unknown,0.0,False,
+25816930,2,orf virus,camelus dromedarius,unknown,0.0,False,
+25816930,3,orf virus,camelus dromedarius,unknown,0.0,False,
+25816930,4,orf virus,homo sapiens,unknown,0.0,True,
+25816930,4,orf virus,camelus dromedarius,unknown,0.0,True,
+25816930,4,orf virus,rangifer tarandus,unknown,0.0,True,
+25944444,1,monkeypox virus,marmota bobak,infection,0.3,False,sensitivity
+28098542,1,vaccinia virus,felis catus,unknown,0.0,False,
+28098542,2,vaccinia virus,felis catus,unknown,0.0,False,
+27771792,2,vaccinia virus,homo sapiens,infection,0.55,True,infect; infection; causes; cause; lesion
+27771792,2,vaccinia virus,bos taurus,infection,0.55,True,infect; infection; causes; cause; lesion
+27771792,6,vaccinia virus,bos taurus,infection,0.7,False,transmission; outbreak
+25807289,4,vaccinia virus,rattus norvegicus,infection,0.3,False,immunized
+25807289,6,vaccinia virus,macaca fascicularis,unknown,0.0,False,
+23760628,1,vaccinia virus,bos taurus,infection,0.4,True,etiological agent; disease; outbreak
+23760628,1,variola virus,bos taurus,infection,0.4,True,etiological agent; disease; outbreak
+25896687,1,monkeypox virus,macaca fascicularis,infection,0.55,True,infect; infection; virus infection
+25896687,1,variola virus,macaca fascicularis,infection,0.55,True,infect; infection; virus infection
+25653439,3,monkeypox virus,macaca fascicularis,unknown,0.0,False,
+25653439,13,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection
+25653439,13,variola virus,homo sapiens,infection,0.55,True,infect; infection
+25120821,1,monkeypox virus,homo sapiens,infection,0.85,False,infect; infection; causes; cause; pathogenesis
+25120821,2,monkeypox virus,macaca fascicularis,infection,0.85,False,infect; infection; experimental infection
+25120821,3,monkeypox virus,macaca fascicularis,infection,0.85,False,infect; infection; experimental infection
+25754131,1,lumpy skin disease virus,ovis aries,infection,0.0,True,disease
+25754131,1,lumpy skin disease virus,capra hircus,infection,0.0,True,disease
+25754131,2,lumpy skin disease virus,bubalus bubalis,unknown,0.0,True,
+25754131,2,lumpy skin disease virus,bos taurus,unknown,0.0,True,
+25754131,3,lumpy skin disease virus,bos taurus,infection,0.0,True,culture
+25754131,3,lumpy skin disease virus,bubalus bubalis,infection,0.0,True,culture
+25754131,6,lumpy skin disease virus,bos taurus,infection,0.4,True,transmission
+25754131,6,lumpy skin disease virus,bubalus bubalis,infection,0.4,True,transmission
+27366773,4,orf virus,antilope cervicapra,unknown,0.0,False,
+27366773,6,orf virus,antilope cervicapra,unknown,0.0,False,
+25273967,1,orf virus,ovis aries,infection,0.55,True,infect; infection; transmitted; transmit; causing; contact
+25273967,1,orf virus,capra hircus,infection,0.55,True,infect; infection; transmitted; transmit; causing; contact
+25273967,2,orf virus,rupicapra rupicapra,infection,0.3,False,contact
+25273967,3,orf virus,rupicapra rupicapra,unknown,0.0,False,
+23201244,1,orf virus,ovis aries,infection,0.4,True,cause
+23201244,1,orf virus,capra hircus,infection,0.4,True,cause
+23201244,4,orf virus,ovis aries,unknown,0.0,False,
+27260812,1,swinepox virus,sus scrofa,infection,0.85,False,causes; cause; lesion
+26067292,1,variola virus,mus musculus,unknown,0.0,False,
+26067292,2,variola virus,mus musculus,infection,0.55,False,disease; clinical signs
+26067292,7,variola virus,mus musculus,unknown,0.0,False,
+26067292,8,variola virus,homo sapiens,unknown,0.0,True,
+26067292,8,variola virus,mus musculus,unknown,0.0,True,
+26067292,8,variola virus,macaca fascicularis,unknown,0.0,True,
+26067292,9,variola virus,homo sapiens,unknown,0.0,True,
+26067292,9,variola virus,mus musculus,unknown,0.0,True,
+22952799,1,volepox virus,microtus californicus,unknown,0.0,False,
+23135728,3,monkeypox virus,cynomys ludovicianus,infection,0.55,True,infect; infection
+23135728,3,monkeypox virus,homo sapiens,infection,0.55,True,infect; infection
+23135728,3,monkeypox virus,canis lupus familiaris,infection,0.55,True,infect; infection
+23135728,5,variola virus,homo sapiens,infection,0.55,True,induced; induce
+23135728,5,variola virus,canis lupus familiaris,infection,0.55,True,induced; induce
+23135728,6,monkeypox virus,canis lupus familiaris,infection,0.85,False,infect; infection; infection of
+28763036,1,taterapox virus,gerbilliscus kempi,unknown,0.0,True,
+28763036,1,variola virus,gerbilliscus kempi,unknown,0.0,True,
+28808019,2,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+28808019,3,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+28768866,1,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+28768866,8,myxoma virus,oryctolagus cuniculus,infection,0.4,True,responsible for
+28768866,8,myxoma virus,sylvilagus brasiliensis,infection,0.4,True,responsible for
+28558359,9,myxoma virus,oryctolagus cuniculus,unknown,0.0,False,
+29360742,1,vaccinia virus,mus musculus,infection,0.0,True,outbreak
+29360742,1,vaccinia virus,bos taurus,infection,0.0,True,outbreak
+29360742,2,vaccinia virus,mus musculus,infection,0.85,False,infect; infected
+29360742,3,vaccinia virus,oligoryzomys flavescens,infection,0.55,True,infect; infected; infection; spread; induce
+29360742,3,vaccinia virus,sooretamys angouya,infection,0.55,True,infect; infected; infection; spread; induce
+29360742,3,vaccinia virus,oligoryzomys nigripes,infection,0.55,True,infect; infected; infection; spread; induce
+29346277,1,vaccinia virus,homo sapiens,infection,0.0,True,outbreak
+29346277,1,vaccinia virus,bos taurus,infection,0.0,True,outbreak
+29346277,2,vaccinia virus,mus musculus,resistance,0.4,True,not transmission
+29346277,2,vaccinia virus,didelphis albiventris,resistance,0.4,True,not transmission
+29346277,2,vaccinia virus,homo sapiens,resistance,0.4,True,not transmission
+29346277,2,vaccinia virus,bos taurus,resistance,0.4,True,not transmission
+29346277,2,vaccinia virus,canis lupus familiaris,resistance,0.4,True,not transmission
+29346277,3,vaccinia virus,homo sapiens,infection,0.85,False,infect; infection
+29346277,4,vaccinia virus,equus caballus,infection,0.7,False,spread
+28972544,2,monkeypox virus,homo sapiens,infection,0.85,False,infect; infection
+28972544,4,monkeypox virus,homo sapiens,unknown,0.0,False,
+32110704,1,cowpox virus,macaca mulatta,infection,0.7,False,susceptibility
+32717786,2,monkeypox virus,macaca mulatta,infection,0.85,False,induced; induce; lesion
+32426384,9,orf virus,bos taurus,infection,0.55,True,infect; infected; lesion
+32426384,9,orf virus,capra ibex,infection,0.55,True,infect; infected; lesion
+32426384,10,orf virus,bos taurus,infection,0.55,True,induced; induce; lesion
+32426384,10,orf virus,capra ibex,infection,0.55,True,induced; induce; lesion
+32426384,10,orf virus,rupicapra rupicapra,infection,0.55,True,induced; induce; lesion
+31293076,1,myxoma virus,oryctolagus cuniculus,infection,0.55,True,infect; cause; disease
+31293076,1,myxoma virus,lepus europaeus,infection,0.55,True,infect; cause; disease
+31181645,1,myxoma virus,oryctolagus cuniculus,infection,0.85,False,infect; infection; cause; disease
+31181645,2,myxoma virus,oryctolagus cuniculus,infection,0.7,False,transmission
+31181645,3,myxoma virus,lepus europaeus,infection,0.3,False,lesion
+20729517,1,squirrelpox virus,sciurus vulgaris,unknown,0.0,True,
+20729517,1,squirrelpox virus,tamiasciurus hudsonicus,infection,0.55,True,causes; cause
+31574216,1,vaccinia virus,canis lupus familiaris,infection,0.85,False,infect; infection; transmission
+24502745,1,squirrelpox virus,sciurus vulgaris,unknown,0.0,True,
+24502745,1,squirrelpox virus,tamiasciurus hudsonicus,unknown,0.0,True,
+24983354,1,squirrelpox virus,sciurus carolinensis,unknown,0.0,False,
+25614793,2,squirrelpox virus,sciurus vulgaris,unknown,0.0,True,
+25614793,2,squirrelpox virus,sciurus carolinensis,unknown,0.0,True,
+33317132,4,akhmeta virus,mus musculus,infection,0.85,False,infect; infection; infection of
+33317132,10,akhmeta virus,mus musculus,infection,0.85,False,pathogenic; causing
+29536472,2,cowpox virus,bos taurus,infection,0.55,True,infect; infection
+29536472,2,cowpox virus,equus caballus,infection,0.55,True,infect; infection
+29536472,2,cowpox virus,felis catus,infection,0.55,True,infect; infection
+29536472,2,cowpox virus,canis lupus familiaris,infection,0.55,True,infect; infection
+29467004,1,orf virus,ovis aries,infection,0.55,True,transmitted; transmit
+29467004,1,orf virus,capra hircus,infection,0.55,True,transmitted; transmit
+30126058,1,goatpox virus,ovis aries,infection,0.4,True,susceptible; lesion
+30126058,1,goatpox virus,capra hircus,infection,0.4,True,susceptible; lesion
+31327730,2,squirrelpox virus,sciurus carolinensis,infection,0.85,False,infect; infection
+31236243,2,squirrelpox virus,sciurus carolinensis,infection,0.7,False,spread
+31557167,2,monkeypox virus,cynomys ludovicianus,infection,0.55,True,infect; infected; cause
+31557167,2,monkeypox virus,homo sapiens,infection,0.55,True,infect; infected; cause
+31557167,2,monkeypox virus,canis lupus familiaris,infection,0.55,True,infect; infected; cause
+31557167,3,monkeypox virus,canis lupus familiaris,infection,0.3,False,disease
+31557167,4,monkeypox virus,canis lupus familiaris,infection,0.0,True,pathogenesis
+31557167,4,monkeypox virus,cynomys ludovicianus,infection,0.0,True,pathogenesis
+31557167,8,monkeypox virus,canis lupus familiaris,infection,0.85,False,infect; infection
+31142401,1,monkeypox virus,homo sapiens,infection,0.85,False,infect; infected; infection; cause
+31142401,3,monkeypox virus,canis lupus familiaris,unknown,0.0,False,
+33396609,2,vaccinia virus,homo sapiens,infection,0.4,True,infect
+33396609,2,cowpox virus,homo sapiens,infection,0.4,True,infect
+33396609,2,monkeypox virus,homo sapiens,infection,0.4,True,infect
+33396609,2,variola virus,homo sapiens,infection,0.4,True,infect
+30149033,1,orf virus,ovis aries,infection,0.0,True,disease
+30149033,1,orf virus,capra hircus,infection,0.0,True,disease
+30149033,7,orf virus,ovis aries,infection,0.0,True,sensitivity
+30149033,7,orf virus,capra hircus,infection,0.0,True,sensitivity
+30149033,10,orf virus,ovis aries,infection,0.55,True,infect; infection
+30149033,10,orf virus,capra hircus,infection,0.55,True,infect; infection
+1310755,1,fowlpox virus,gallus gallus,infection,0.3,False,disease
+1316798,9,fowlpox virus,meleagris gallopavo,infection,0.85,False,infect; infected; disease
+1319788,1,fowlpox virus,gallus gallus,infection,0.4,True,infect; disease
+1319788,1,fowlpox virus,meleagris gallopavo,infection,0.4,True,infect; disease
+1325725,1,fowlpox virus,gallus gallus,unknown,0.0,False,
+1336657,1,fowlpox virus,gallus gallus,infection,0.7,False,susceptible
+1651609,1,fowlpox virus,gallus gallus,unknown,0.0,False,
+1652784,1,fowlpox virus,gallus gallus,unknown,0.0,False,
+1664717,1,fowlpox virus,gallus gallus,infection,0.55,False,disease; inoculated
+1849916,1,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected; culture; cultured; titer
+2024501,6,vaccinia virus,mus musculus,unknown,0.0,True,
+2024501,6,vaccinia virus,gallus gallus,unknown,0.0,True,
+2024501,6,fowlpox virus,mus musculus,unknown,0.0,True,
+2024501,6,fowlpox virus,gallus gallus,unknown,0.0,True,
+2155997,3,fowlpox virus,gallus gallus,infection,0.55,False,disease; inoculated
+2157037,4,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected
+2164391,1,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected
+2167557,4,fowlpox virus,gallus gallus,infection,0.3,False,inoculated
+2169678,4,fowlpox virus,gallus gallus,infection,0.55,False,disease; inoculated
+2173266,3,fowlpox virus,gallus gallus,infection,0.85,False,infect; infection; immunized
+2174598,2,fowlpox virus,gallus gallus,infection,0.85,False,infect; infection; virus infection; disease; immunization
+2177084,5,fowlpox virus,oryctolagus cuniculus,unknown,0.0,False,
+2546531,1,fowlpox virus,gallus gallus,infection,0.3,False,inoculated
+2821960,1,fowlpox virus,gallus gallus,infection,0.85,False,infect; infection; infection of
+3000336,1,fowlpox virus,gallus gallus,infection,0.3,False,culture
+3000336,5,fowlpox virus,gallus gallus,unknown,0.0,False,
+3003397,1,fowlpox virus,gallus gallus,infection,0.85,False,infect; infection; induce
+4366915,1,fowlpox virus,gallus gallus,infection,0.3,False,sensitivity
+4366915,2,fowlpox virus,gallus gallus,infection,0.55,False,culture; titer
+4366915,4,vaccinia virus,gallus gallus,resistance,0.4,True,failed to replicate
+4366915,4,fowlpox virus,gallus gallus,resistance,0.4,True,failed to replicate
+4366915,8,fowlpox virus,gallus gallus,infection,0.85,False,infect; infection
+6287040,1,fowlpox virus,gallus gallus,infection,0.85,False,infect; infection; culture; cultured
+6315584,1,fowlpox virus,gallus gallus,infection,0.3,False,growth
+7801520,1,fowlpox virus,gallus gallus,infection,0.7,False,infect; disease
+7889464,1,fowlpox virus,gallus gallus,infection,0.3,False,disease
+8388488,4,vaccinia virus,gallus gallus,infection,0.85,False,infect; infected
+8609421,1,fowlpox virus,gallus gallus,infection,0.3,False,growth
+8698401,1,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected; infection; disease
+8698419,1,fowlpox virus,gallus gallus,infection,0.55,False,disease; culture; propagated; outbreak
+8698419,6,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected
+9255932,4,fowlpox virus,gallus gallus,unknown,0.0,False,
+9656454,3,fowlpox virus,gallus gallus,infection,0.3,False,growth
+9658122,2,vaccinia virus,gallus gallus,infection,0.4,True,replication
+9658122,2,fowlpox virus,gallus gallus,infection,0.4,True,replication
+9658122,6,orf virus,homo sapiens,unknown,0.0,False,
+9724883,16,fowlpox virus,meleagris gallopavo,unknown,0.0,False,
+10519931,1,fowlpox virus,gallus gallus,infection,0.3,False,disease
+11191764,1,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected; disease; culture
+11448035,5,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected; culture
+11773382,3,fowlpox virus,gallus gallus,infection,0.7,False,susceptible
+11778701,6,fowlpox virus,gallus gallus,unknown,0.0,False,
+11911587,1,fowlpox virus,gallus gallus,unknown,0.0,False,
+12549399,2,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected; culture
+12557550,2,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected
+12745375,3,fowlpox virus,gallus gallus,infection,0.7,False,pathogenic
+12745375,4,fowlpox virus,gallus gallus,infection,0.7,False,susceptible
+12745375,5,fowlpox virus,gallus gallus,unknown,0.0,False,
+12828873,1,fowlpox virus,gallus gallus,infection,0.3,False,disease
+14559171,1,fowlpox virus,gallus gallus,unknown,0.0,False,
+15290371,4,fowlpox virus,parus major,unknown,0.0,True,
+15290371,4,pigeonpox virus,parus major,unknown,0.0,True,
+15827220,1,turkeypox virus,meleagris gallopavo,infection,0.3,False,disease
+15827220,2,turkeypox virus,meleagris gallopavo,infection,0.85,False,infect; infected
+15936904,5,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected; replication; pathogenesis; lesion
+16107669,5,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected
+16107669,6,fowlpox virus,gallus gallus,infection,0.85,False,infect; infecting
+16191693,3,fowlpox virus,gallus gallus,unknown,0.0,False,
+16252496,1,fowlpox virus,gallus gallus,infection,0.3,False,outbreak
+16252496,9,fowlpox virus,gallus gallus,infection,0.3,False,inoculated
+16275953,1,fowlpox virus,felis catus,unknown,0.0,True,
+16275953,1,fowlpox virus,meleagris gallopavo,unknown,0.0,True,
+16447503,1,fowlpox virus,gallus gallus,unknown,0.0,False,
+16579476,2,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected
+16621199,2,fowlpox virus,gallus gallus,unknown,0.0,False,
+16621199,6,fowlpox virus,gallus gallus,infection,0.3,False,inoculated
+17135511,6,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected
+16108505,1,fowlpox virus,gallus gallus,unknown,0.0,False,
+16108505,2,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected
+17992929,3,fowlpox virus,gallus gallus,infection,0.55,True,pathogenic; pathogenicity; immunized
+17992929,3,fowlpox virus,meleagris gallopavo,infection,0.55,True,pathogenic; pathogenicity; immunized
+17992929,4,fowlpox virus,gallus gallus,infection,0.7,False,cause; immunized
+16029899,3,fowlpox virus,mus musculus,unknown,0.0,False,
+16029899,7,fowlpox virus,mus musculus,infection,0.55,False,inoculated; immunized
+15971601,4,fowlpox virus,mus musculus,infection,0.7,False,induce; inoculated; immunized
+18320824,2,fowlpox virus,gallus gallus,unknown,0.0,False,
+18320824,3,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected
+18320824,4,fowlpox virus,mus musculus,infection,0.85,False,induced; induce; titer; immunized
+18483965,10,fowlpox virus,gallus gallus,infection,0.3,False,lesion
+14769888,9,vaccinia virus,mus musculus,unknown,0.0,False,
+18766601,1,fowlpox virus,gallus gallus,infection,0.85,False,induced; induce
+18766601,4,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected; lesion
+18766601,5,fowlpox virus,gallus gallus,unknown,0.0,False,
+18766637,3,fowlpox virus,gallus gallus,unknown,0.0,False,
+18796713,6,fowlpox virus,gallus gallus,unknown,0.0,True,
+18796713,6,fowlpox virus,meleagris gallopavo,unknown,0.0,True,
+18956750,1,fowlpox virus,gallus gallus,unknown,0.0,False,
+19110002,2,fowlpox virus,gallus gallus,infection,0.85,False,induced; induce
+19442846,3,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected; disease
+9618870,2,fowlpox virus,gallus gallus,infection,0.3,False,immunized
+17036330,2,fowlpox virus,homo sapiens,unknown,0.0,False,
+17036330,5,fowlpox virus,mus musculus,unknown,0.0,False,
+20071494,1,fowlpox virus,gallus gallus,unknown,0.0,False,
+20077933,2,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected
+20390533,2,fowlpox virus,gallus gallus,infection,0.3,False,inoculated
+20390533,7,fowlpox virus,gallus gallus,infection,0.85,False,infect; infection; infection of
+20943972,2,vaccinia virus,gallus gallus,infection,0.55,True,infect; infected
+20943972,2,fowlpox virus,gallus gallus,infection,0.55,True,infect; infected
+20951182,2,fowlpox virus,gallus gallus,unknown,0.0,False,
+20951182,3,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected
+21216313,1,fowlpox virus,gallus gallus,infection,0.7,False,infect
+21216313,2,fowlpox virus,gallus gallus,infection,0.3,False,inoculated
+21248035,2,fowlpox virus,mus musculus,unknown,0.0,True,
+21248035,2,fowlpox virus,gallus gallus,unknown,0.0,True,
+21313840,3,fowlpox virus,gallus gallus,unknown,0.0,False,
+21420255,1,fowlpox virus,gallus gallus,infection,0.3,False,disease
+21549153,2,fowlpox virus,gallus gallus,unknown,0.0,False,
+17058506,5,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected; inoculated; sensitive
+22312999,10,fowlpox virus,meleagris gallopavo,infection,0.85,False,infect; infection
+20080499,1,fowlpox virus,gallus gallus,infection,0.7,False,infect
+16650660,1,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected
+17992932,1,fowlpox virus,gallus gallus,infection,0.85,False,infect; infection; infection of
+17992932,2,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected; infection
+17992932,3,fowlpox virus,gallus gallus,unknown,0.0,False,
+17992932,4,fowlpox virus,gallus gallus,unknown,0.0,False,
+17992932,6,fowlpox virus,meleagris gallopavo,unknown,0.0,False,
+18261729,1,fowlpox virus,gallus gallus,infection,0.85,False,infect; infection
+25270742,6,fowlpox virus,chlamydotis undulata,unknown,0.0,True,
+25270742,6,canarypox virus,chlamydotis undulata,unknown,0.0,True,
+23427153,3,fowlpox virus,gallus gallus,infection,0.7,False,induce
+27610735,1,fowlpox virus,gallus gallus,infection,0.3,False,disease
+27610735,11,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected; lesion; outbreak
+18679975,1,fowlpox virus,gallus gallus,unknown,0.0,False,
+18679975,2,fowlpox virus,gallus gallus,infection,0.85,False,pathogenic; induced; induce
+25317604,1,fowlpox virus,gallus gallus,infection,0.85,False,infect; cause; lesion
+24829337,2,fowlpox virus,meleagris gallopavo,infection,0.3,False,disease
+23707445,2,fowlpox virus,gallus gallus,infection,0.7,False,pathogenic
+22902682,3,fowlpox virus,gallus gallus,unknown,0.0,False,
+19621600,1,fowlpox virus,homo sapiens,unknown,0.0,False,
+19786144,1,fowlpox virus,gallus gallus,infection,0.7,False,infect
+22017031,11,fowlpox virus,gallus gallus,infection,0.85,False,infect; infected; induced; induce
+26478161,3,fowlpox virus,meleagris gallopavo,unknown,0.0,False,
+26473676,3,fowlpox virus,meleagris gallopavo,unknown,0.0,False,
+24963887,1,fowlpox virus,gallus gallus,infection,0.3,False,outbreak
+33525382,5,penguinpox virus,megadyptes antipodes,infection,0.3,False,lesion
