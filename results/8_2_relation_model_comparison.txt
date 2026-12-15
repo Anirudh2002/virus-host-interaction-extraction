@@ -1,0 +1,32 @@
+RELATION EXTRACTION MODEL COMPARISON
+============================================================
+Same config, hyperparameters, seed and split were used for the model comparison.
+
+BioBERT (dmis-lab/biobert-base-cased-v1.2)
+
+  Accuracy: 0.7351
+  Macro F1: 0.4611
+  Weighted F1: 0.7125
+  Per-class F1 -- infection: 0.8093, resistance: 0.0000 (recall=0.0000), unknown: 0.5740
+
+PubMedBERT (microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext)
+
+  Accuracy: 0.7209
+  Macro F1: 0.4823
+  Weighted F1: 0.7248
+  Per-class F1 -- infection: 0.7778, resistance: 0.0000 (recall=0.0000), unknown: 0.6690
+
+SciBERT (allenai/scibert_scivocab_uncased)
+
+  Accuracy: 0.7471
+  Macro F1: 0.4974
+  Weighted F1: 0.7438
+  Per-class F1 -- infection: 0.7817, resistance: 0.0000 (recall=0.0000), unknown: 0.7103
+
+Best macro-F1: SciBERT (0.4974)
+Best resistance F1: BioBERT (0.0000)
+Caveat: resistance support is only 4 rows in the validation split, so differences for this class are not statistically reliable.
+
+IMPORTANT: these numbers come from the weak-label validation split and should not be treated as the headline relation-extraction result.
+The gold-set evaluation is handled separately.
+
