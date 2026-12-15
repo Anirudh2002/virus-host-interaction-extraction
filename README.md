@@ -3,8 +3,8 @@
 **MSc Advanced Data Science and AI dissertation, University of Liverpool (COMP702)**
 Anirudh Bharadwaj Ramesh · [LinkedIn](https://www.linkedin.com/in/anirudh-bharadwaj-ramesh/) · anirudhinuk@gmail.com
 
-> This repository is a public showcase of the project: the approach, results and figures.
-> The source code, trained models and datasets are kept private. Happy to walk through them on request.
+> This repository contains the full pipeline code, results and figures. The corpus, processed
+> datasets and trained model checkpoints are not included (see [Data](#data-and-models)).
 
 ---
 
@@ -95,7 +95,32 @@ NumPy · NetworkX · Matplotlib · Seaborn · Streamlit (interactive dashboard w
 - Transformers could only be scored on test rows where both entities appear literally in the sentence (35 of 54), so the rule-versus-transformer comparison is indicative rather than strictly like-for-like.
 - NER is dictionary-based and scored per sentence, not with entity-level precision and recall.
 
-## Data and code
+## Repository layout
 
-The corpus is PubMed abstract text and is not redistributed here. The code, trained model checkpoints
-and annotation files are private. Contact me if you'd like a walkthrough.
+```
+1_dataset_exploration.py ... 9_4_gold_rule_classifier_evaluation.py   numbered pipeline stages, run in order
+app.py, live_predict.py      Streamlit dashboard with live single-sentence prediction
+prepare_gold_annotation.py   stratified sampling for annotation exports
+src/annotation/              importable annotation tooling (offsets, schemas, sampling, provenance)
+configs/                     one YAML per experiment (BioBERT, PubMedBERT, SciBERT, resistance boost)
+tests/                       pytest suite for the annotation tooling and the virus-name mask
+figures/, results/           figures and summary metrics shown above
+```
+
+## Running it
+
+```bash
+pip install -e ".[dev]"            # Python 3.11+
+python3 2_data_preprocessing.py     # then run the numbered scripts in order
+streamlit run app.py                # dashboard
+python3 -m pytest tests/
+```
+
+The pipeline expects the source corpus `poxviruses_papers.xlsx` in the repo root.
+
+## Data and models
+
+The corpus is PubMed abstract text and is not redistributed here, and neither are the processed
+datasets, annotation files or the fine-tuned model checkpoints (several GB). Fine-tuned models can
+be regenerated with `8_1_biobert_relation_extraction.py` and the matching config. Contact me if you'd
+like a walkthrough.
