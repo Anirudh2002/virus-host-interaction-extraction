@@ -3,8 +3,8 @@
 **MSc Advanced Data Science and AI dissertation, University of Liverpool (COMP702)**
 Anirudh Bharadwaj Ramesh · [LinkedIn](https://www.linkedin.com/in/anirudh-bharadwaj-ramesh/) · anirudhinuk@gmail.com
 
-> This repository contains the full pipeline code, results and figures. The corpus, processed
-> datasets and trained model checkpoints are not included (see [Data](#data-and-models)).
+> This repository contains the full pipeline code, results, figures and the relation labels
+> (identifiers only). The abstract text and trained model checkpoints are not included (see [Data](#data-and-models)).
 
 ---
 
@@ -104,6 +104,7 @@ prepare_gold_annotation.py   stratified sampling for annotation exports
 src/annotation/              importable annotation tooling (offsets, schemas, sampling, provenance)
 configs/                     one YAML per experiment (BioBERT, PubMedBERT, SciBERT, resistance boost)
 tests/                       pytest suite for the annotation tooling and the virus-name mask
+data/labels/                 relation labels with PMIDs, no abstract text
 figures/, results/           figures and summary metrics shown above
 ```
 
@@ -120,7 +121,14 @@ The pipeline expects the source corpus `poxviruses_papers.xlsx` in the repo root
 
 ## Data and models
 
-The corpus is PubMed abstract text and is not redistributed here, and neither are the processed
-datasets, annotation files or the fine-tuned model checkpoints (several GB). Fine-tuned models can
+[`data/labels/`](data/labels/) holds the relation labels: all 2,481 rule-labelled virus-host pairs and
+the 178 reviewed evaluation labels, keyed by PubMed ID and sentence number, with no abstract text.
+
+The corpus itself is PubMed abstract text, which may be under publisher copyright, so it is not
+redistributed here. Neither are the processed datasets or the fine-tuned model checkpoints (several GB). Fine-tuned models can
 be regenerated with `8_1_biobert_relation_extraction.py` and the matching config. Contact me if you'd
 like a walkthrough.
+
+## Licence
+
+Code is released under the [MIT Licence](LICENSE). PubMed records referenced by PMID remain subject to their original publishers' terms.
