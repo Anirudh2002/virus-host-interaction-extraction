@@ -1,0 +1,3 @@
+entity_type,total_samples,reviewed,not_applicable,excluded_invalid_value,scored,fully_correct,partial,incorrect,proportion_fully_correct,proportion_partial,proportion_incorrect
+virus,150,150,55,0,95,74,13,8,0.7789473684210526,0.1368421052631579,0.08421052631578947
+host,150,150,49,0,101,81,16,4,0.801980198019802,0.15841584158415842,0.039603960396039604
