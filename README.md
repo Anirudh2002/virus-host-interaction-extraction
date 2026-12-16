@@ -1,4 +1,4 @@
-# Virus-Host Interaction Extraction from Biomedical Literature
+# A BioBERT-Based NLP Framework for Extracting Virus-Host Interactions and Resistance Signals from Biomedical Literature
 
 **MSc Advanced Data Science and AI dissertation, University of Liverpool (COMP702)**
 Anirudh Bharadwaj Ramesh · [LinkedIn](https://www.linkedin.com/in/anirudh-bharadwaj-ramesh/) · anirudhinuk@gmail.com
