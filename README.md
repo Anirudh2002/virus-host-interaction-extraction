@@ -102,6 +102,7 @@ NumPy · NetworkX · Matplotlib · Seaborn · Streamlit (interactive dashboard w
 app.py, live_predict.py      Streamlit dashboard with live single-sentence prediction
 prepare_gold_annotation.py   stratified sampling for annotation exports
 src/annotation/              importable annotation tooling (offsets, schemas, sampling, provenance)
+src/evaluation/              metric helpers and a checker that verifies the result tables
 configs/                     one YAML per experiment (BioBERT, PubMedBERT, SciBERT, resistance boost)
 tests/                       pytest suite for the annotation tooling and the virus-name mask
 data/labels/                 relation labels with PMIDs, no abstract text
@@ -115,6 +116,7 @@ pip install -e ".[dev]"            # Python 3.11+
 python3 2_data_preprocessing.py     # then run the numbered scripts in order
 streamlit run app.py                # dashboard
 python3 -m pytest tests/
+python3 -m src.evaluation.check_results   # recompute F1 and macro-F1 from results/ and confirm they match
 ```
 
 The pipeline expects the source corpus `poxviruses_papers.xlsx` in the repo root.
