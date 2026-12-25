@@ -68,7 +68,7 @@ Dev set: rule-based 73.4% accuracy, 0.717 macro-F1, 0.714 RESISTANCE F1. Full ta
 ## Key findings
 
 - **A well-engineered rule-based classifier beat every fine-tuned transformer** on the class that matters, reaching 0.75 RESISTANCE F1 where all transformers reached 0.00.
-- **The bottleneck is the data, not the encoder.** RESISTANCE is only 1.4% of the weak labels (35 of 2,481 pairs). After de-duplication and splitting, only 17 examples reach transformer training, so no encoder or loss re-weighting learned the class.
+- **The bottleneck is the data, not the encoder.** RESISTANCE is only 1.4% of the weak labels (35 of 2,481 pairs). After de-duplication and splitting, only 26 of 1,306 training examples were RESISTANCE for PubMedBERT, SciBERT and the re-weighted BioBERT (worked out from the saved run sizes). The count for the plain BioBERT model scored above was not saved. A later BioBERT run on the cleaned labels had 17, which is the run shown in the figure below. None of these runs learned the class.
 - **Error analysis drove the gains.** Fixing keyword rules that fired on unrelated phrases (a bare "failed", MHC restriction, assay jargon) and adding missing infection vocabulary lifted RESISTANCE F1 from 0.48 to 0.71 on dev, with the test set touched only once at the end.
 
 ![RESISTANCE attrition](figures/resistance_attrition.png)
