@@ -184,6 +184,44 @@ class TestStratifiedSample:
         )
         assert (sampled["relation_type"] == "unknown").sum() == 0
 
+    def test_empty_class_list_raises(self):
+        df = make_synthetic_relations(REALISTIC_COUNTS)
+        with pytest.raises(ValueError, match="classes must be non-empty"):
+            stratified_sample(
+                df, label_column="relation_type", classes=(),
+                seed=42, total_target=60,
+            )
+
+    def test_no_matching_rows_returns_empty_frame_with_same_columns(self):
+        df = make_synthetic_relations({"infection": 5})
+        sampled = stratified_sample(
+            df, label_column="relation_type", classes=("resistance", "unknown"),
+            seed=42, total_target=10,
+        )
+        assert sampled.empty
+        assert list(sampled.columns) == list(df.columns)
+
+    def test_rows_grouped_in_class_order(self):
+        df = make_synthetic_relations(REALISTIC_COUNTS)
+        classes = ("unknown", "resistance", "infection")
+        sampled = stratified_sample(
+            df, label_column="relation_type", classes=classes,
+            seed=42, total_target=30,
+        )
+        labels = sampled["relation_type"].tolist()
+        first_seen = list(dict.fromkeys(labels))
+        assert first_seen == list(classes)
+        assert labels == sorted(labels, key=classes.index)
+
+    def test_does_not_mutate_input(self):
+        df = make_synthetic_relations(REALISTIC_COUNTS)
+        before = df.copy()
+        stratified_sample(
+            df, label_column="relation_type", classes=RELATION_CLASSES,
+            seed=42, total_target=60, class_oversample_multipliers={RESISTANCE_CLASS: 3.0},
+        )
+        pd.testing.assert_frame_equal(df, before)
+
 
 class TestAssignDoubleAnnotationSlots:
     def test_fraction_of_rows_appear_twice(self):
@@ -217,3 +255,23 @@ class TestAssignDoubleAnnotationSlots:
         df = pd.DataFrame({"id": ["s1"]})
         with pytest.raises(ValueError):
             assign_double_annotation_slots(df, fraction=1.5, seed=42, id_column="id")
+
+    def test_missing_id_column_raises(self):
+        df = pd.DataFrame({"id": ["s1", "s2"]})
+        with pytest.raises(ValueError, match="id_column 'sentence_id' not found"):
+            assign_double_annotation_slots(df, fraction=0.5, seed=42, id_column="sentence_id")
+
+    def test_full_fraction_doubles_every_row(self):
+        df = pd.DataFrame({"id": [f"s{i}" for i in range(6)]})
+        result = assign_double_annotation_slots(df, fraction=1.0, seed=42, id_column="id")
+        assert len(result) == 12
+        assert result["is_double_annotated"].all()
+        for sid in df["id"]:
+            assert result.loc[result["id"] == sid, "annotator_slot"].tolist() == ["A", "B"]
+
+    def test_does_not_mutate_input(self):
+        df = pd.DataFrame({"id": [f"s{i}" for i in range(8)]})
+        before = df.copy()
+        assign_double_annotation_slots(df, fraction=0.5, seed=42, id_column="id")
+        pd.testing.assert_frame_equal(df, before)
+        assert "annotator_slot" not in df.columns
